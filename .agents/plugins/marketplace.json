@@ -1,0 +1,151 @@
+{
+  "name": "fuelmyagent",
+  "interface": {
+    "displayName": "FuelMyAgent"
+  },
+  "plugins": [
+    {
+      "name": "trackbuddy-parcel-tracker",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/trackbuddy-parcel-tracker.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "local-business-leads",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/local-business-leads.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "social-media-ad-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/social-media-ad-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "ecommerce-product-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/ecommerce-product-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "ai-visibility-geo-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/ai-visibility-geo-audit.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "real-estate-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/real-estate-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "business-verification",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/business-verification.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "job-market-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/job-market-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "travel-fare-finder",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/travel-fare-finder.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "vehicle-equipment-market",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/vehicle-equipment-market.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "resale-classifieds",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/resale-classifieds.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

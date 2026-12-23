@@ -1,0 +1,345 @@
+{
+  "name": "fuelmyagent",
+  "description": "All FuelMyAgent plugins: free, open-source plugins that give your AI agent live web data.",
+  "owner": {
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com",
+    "url": "https://fuelmyagent.com"
+  },
+  "plugins": [
+    {
+      "name": "trackbuddy-parcel-tracker",
+      "displayName": "Package Tracker: DHL, FedEx, UPS, USPS & 17TRACK",
+      "description": "Package Tracker: DHL, FedEx, UPS, USPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani couriers and 1,000+ more via 17TRACK, plus Maersk containers. Pay per record on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/trackbuddy-parcel-tracker.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "package tracking",
+        "parcel tracking",
+        "dhl",
+        "fedex",
+        "ups",
+        "17track",
+        "amazon shipping",
+        "gofo",
+        "spx",
+        "maersk",
+        "aramex",
+        "pakistan couriers",
+        "shipping locations",
+        "logistics",
+        "ecommerce"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/trackbuddy-parcel-tracker",
+      "repository": "https://github.com/FuelMyAgent/trackbuddy-parcel-tracker",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "local-business-leads",
+      "displayName": "Local Business Leads: Google Maps, Yellow Pages & BBB",
+      "description": "Local Business Leads: Google Maps, Yellow Pages, Gelbe Seiten, Yelp and BBB. Any niche and city, business emails, dedupe, email validation, CSV export. Pay per record on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/local-business-leads.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "lead generation",
+        "local business",
+        "google maps",
+        "yellow pages",
+        "yelp",
+        "gelbe seiten",
+        "bbb",
+        "b2b leads",
+        "sales",
+        "prospecting"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/local-business-leads",
+      "repository": "https://github.com/FuelMyAgent/local-business-leads",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "social-media-ad-research",
+      "displayName": "Social Media & Ad Library Research",
+      "description": "Social Media & Ad Library Research: Meta, TikTok, LinkedIn and Google ad libraries, YouTube, Instagram Reels, Threads, LinkedIn posts, Reddit and Google News. Competitor ads, content benchmarks, audience pain points, CSV export. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/social-media-ad-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "ad library",
+        "competitor ads",
+        "social media",
+        "youtube",
+        "reddit",
+        "threads",
+        "marketing",
+        "audience research",
+        "linkedin",
+        "news monitoring"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/social-media-ad-research",
+      "repository": "https://github.com/FuelMyAgent/social-media-ad-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "ecommerce-product-research",
+      "displayName": "E-commerce Product & Price Research",
+      "description": "E-commerce Product & Price Research: Amazon, Walmart, Target, Lowe's, Menards, eBay, Google Shopping, TikTok Shop, Shopify stores, regional marketplaces, AliExpress and Alibaba. Price checks, competitor store audits, product sourcing. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/ecommerce-product-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "ecommerce",
+        "product research",
+        "price comparison",
+        "amazon",
+        "shopify",
+        "sourcing",
+        "competitor analysis",
+        "marketplaces",
+        "home improvement"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/ecommerce-product-research",
+      "repository": "https://github.com/FuelMyAgent/ecommerce-product-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "ai-visibility-geo-audit",
+      "displayName": "AI Visibility Tracker & GEO Audit",
+      "description": "AI Visibility Tracker & GEO Audit: brand mentions, rank and citations in ChatGPT, Gemini, Perplexity and Claude, Google AI Overview and AI Mode checks, page and store audits. Pay per check on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/ai-visibility-geo-audit.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "ai visibility",
+        "geo",
+        "aeo",
+        "brand monitoring",
+        "ai search",
+        "ai overview",
+        "seo",
+        "content audit",
+        "agentic commerce",
+        "marketing"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/ai-visibility-geo-audit",
+      "repository": "https://github.com/FuelMyAgent/ai-visibility-geo-audit",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "real-estate-research",
+      "displayName": "Real Estate Research: Listings, Sold Prices & Neighborhoods",
+      "description": "Real Estate Research: listings for sale and to rent in 11 countries, sold prices and comparables, property records, agent and broker contacts, and US neighborhood reports. Pay per record on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/real-estate-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "real estate",
+        "property search",
+        "sold prices",
+        "comparable sales",
+        "property records",
+        "neighborhood report",
+        "real estate agents",
+        "commercial real estate",
+        "rentals",
+        "market research"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/real-estate-research",
+      "repository": "https://github.com/FuelMyAgent/real-estate-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "business-verification",
+      "displayName": "Business Verification: Contractor Licenses, Company Records & Sanctions",
+      "description": "Business Verification: contractor and professional license checks, company registry records and filings, UK sanctions screening and vendor due-diligence reports. Public records only. Pay per record on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/business-verification.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "license verification",
+        "contractor license",
+        "professional license",
+        "company records",
+        "business registry",
+        "sanctions screening",
+        "vendor due diligence",
+        "kyb",
+        "supplier onboarding",
+        "compliance"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/business-verification",
+      "repository": "https://github.com/FuelMyAgent/business-verification",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "job-market-research",
+      "displayName": "Job Market Research: Job Search, Hiring & Salary Data",
+      "description": "Job Market Research: job search on 13 boards, company hiring checks on Greenhouse and Ashby, salary and demand research, job digests and course suggestions. Job and company data only. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/job-market-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "job search",
+        "remote jobs",
+        "hiring",
+        "salary benchmark",
+        "salary data",
+        "job alerts",
+        "company hiring",
+        "recruiting research",
+        "labor market",
+        "career"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/job-market-research",
+      "repository": "https://github.com/FuelMyAgent/job-market-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "travel-fare-finder",
+      "displayName": "Travel Fare Finder: Train, Bus & Flight Fares and Trip Plans",
+      "description": "Travel Fare Finder: compare train, bus and flight fares across European rail operators, FlixBus, US buses, Google Flights and Momondo, find the cheapest day, and plan trips with stays, restaurants, events, EV charging and disaster alerts. Finds and compares only; never books. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/travel-fare-finder.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "travel",
+        "train tickets",
+        "bus tickets",
+        "flight prices",
+        "fare comparison",
+        "cheapest day",
+        "trip planner",
+        "hostels",
+        "ev charging",
+        "itinerary"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/travel-fare-finder",
+      "repository": "https://github.com/FuelMyAgent/travel-fare-finder",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "vehicle-equipment-market",
+      "displayName": "Vehicle & Equipment Market: Used Cars, Auctions & Equipment Prices",
+      "description": "Vehicle & Equipment Market: search used car listings in the US, Europe, New Zealand and the Gulf, check a fair price against comparable listings, look up Cars & Bids, Bring a Trailer and Copart auctions, compare EV specs, price heavy equipment and find junkyard cars. Finds and compares only; never bids or buys. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/vehicle-equipment-market.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "used cars",
+        "car prices",
+        "fair price",
+        "car auctions",
+        "copart",
+        "ev specs",
+        "heavy equipment",
+        "machinery",
+        "junkyard",
+        "price comparison"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/vehicle-equipment-market",
+      "repository": "https://github.com/FuelMyAgent/vehicle-equipment-market",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "resale-classifieds",
+      "displayName": "Resale & Classifieds: Second-Hand and Collectibles Price Finder",
+      "description": "Resale & Classifieds: search second-hand listings on local classifieds in the US, Canada, the UK, Australia, New Zealand, Spain, Switzerland and Vietnam, compare used phone prices on Swappa, check Grailed sold prices and Vestiaire Collective listings, look up LiveAuctioneers lots and price results, find rare books on viaLibri and US estate sales. Finds and compares only; never buys, bids or contacts sellers. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/resale-classifieds.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "second-hand",
+        "resale prices",
+        "classifieds",
+        "craigslist",
+        "used phones",
+        "designer resale",
+        "collectibles",
+        "rare books",
+        "estate sales",
+        "price comparison"
+      ],
+      "homepage": "https://fuelmyagent.com/plugins/resale-classifieds",
+      "repository": "https://github.com/FuelMyAgent/resale-classifieds",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    }
+  ]
+}
