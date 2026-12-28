@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "trackbuddy-parcel-tracker",
-      "displayName": "Package Tracker: DHL, FedEx, UPS, USPS & 17TRACK",
-      "description": "Package Tracker: DHL, FedEx, UPS, USPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani couriers and 1,000+ more via 17TRACK, plus Maersk containers. Pay per record on Apify.",
+      "displayName": "Package Tracker: DHL, FedEx, UPS & 17TRACK",
+      "description": "Package Tracker: DHL, FedEx, UPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani couriers and 1,000+ more via 17TRACK, plus Maersk containers. Pay per record on Apify.",
       "source": {
         "source": "url",
         "url": "https://github.com/FuelMyAgent/trackbuddy-parcel-tracker.git"
