@@ -130,17 +130,29 @@ The server address:
 
 ### Then connect Apify
 
-Connect the plugin's server and sign in to Apify, or create a free account, in the browser window that opens. The server of `fuelmyagent` is called `fuelmyagent`; a single plugin's server name is in [the table below](#plugins).
+Connect the plugin's server. Your browser opens, and you sign in to Apify there. The server of `fuelmyagent` is called `fuelmyagent`; a single plugin's server name is in [the table below](#plugins).
 
 | Agent | Connect the server |
 |---|---|
-| Claude Code | run `/mcp` and choose `fuelmyagent` |
+| Claude Code | run `/mcp`, choose `fuelmyagent`, then **Authenticate** |
 | Claude app | open the plugin's **Connectors** tab |
 | OpenAI Codex | `codex mcp login fuelmyagent` |
 | GitHub Copilot CLI | run `/mcp auth fuelmyagent` in a session |
 | Gemini CLI and Qwen Code | run `/mcp auth fuelmyagent` in a session |
 | Grok Build | open `/mcps`, select `fuelmyagent` and press `i` |
 | Other agents | open the agent's MCP servers and sign in to `fuelmyagent` |
+
+In the browser:
+
+1. If you are not signed in to Apify yet, sign in or create a free account.
+2. On the page **Sign in with Apify**, click your account.
+3. On the next page, **Claude Code asks for permission** (or the name of your AI app), click **Allow access**.
+
+What you will see on the way:
+
+- Both pages ask for full access to your Apify account. This access goes to your AI app, not to FuelMyAgent. You can remove it at any time in Apify, under **Settings > API & Integrations**.
+- With Claude Code, the second page has an orange notice: Apify has not verified the application, and you should allow access only if you trust `claude.ai`. The notice is about Claude Code, not about the plugin. Other AI apps can show the same notice with their own address.
+- Before you sign in, Claude Code shows "couldn't load tools" beside the server. That is normal.
 
 Free Apify accounts include monthly usage credit, so you can try a plugin without adding a card.
 
