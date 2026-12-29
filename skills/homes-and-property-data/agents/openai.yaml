@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Real estate research"
+  short_description: "Homes, sold prices, records and neighborhoods"
+  brand_color: "#F26A21"
+  default_prompt: "Use $homes-and-property-data. Find 3-bed homes under 500,000 dollars in Austin, TX and compare the price per square foot."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

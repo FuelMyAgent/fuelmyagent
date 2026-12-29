@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Job market research"
+  short_description: "Open jobs, company hiring and pay ranges"
+  brand_color: "#F26A21"
+  default_prompt: "Use $jobs-and-salaries. Find 20 remote Python jobs posted this week, with pay where it is published."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

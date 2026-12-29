@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Business verification"
+  short_description: "Licenses, company records and UK sanctions"
+  brand_color: "#F26A21"
+  default_prompt: "Use $license-and-company-checks. Is this contractor licensed in California? License 1000001."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

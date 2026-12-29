@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "AI visibility and GEO audit"
+  short_description: "See if AI assistants mention your brand, and fix it"
+  brand_color: "#F26A21"
+  default_prompt: "Use $ai-search-visibility. Does ChatGPT mention my brand when people ask for the best tools in my category?"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

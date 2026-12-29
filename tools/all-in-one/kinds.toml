@@ -1,0 +1,123 @@
+# The kinds of data in the catalog of the live-web-data skill: one file skills/live-web-data/catalog/<key>.md per kind.
+# covers  what the kind is about, shown in the table of kinds
+# main    general tools of the kind, shown first and in this order
+
+[[kind]]
+key = "local-business"
+covers = "any shop, practice, restaurant, tradesperson, office or other place in a town: address, phone, website, opening hours, rating"
+main = ["google-maps-scraper", "google-maps-restaurant-scraper", "contractor-lead-scraper"]
+
+[[kind]]
+key = "product"
+covers = "anything a person buys, new or second-hand, in shops, marketplaces, classifieds or auctions: price, stock, offers"
+main = ["google-shopping-scraper", "amazon-product-offers-bestsellers-scraper"]
+
+[[kind]]
+key = "supplier"
+covers = "manufacturers, wholesalers, trade catalogs, business equipment and materials"
+main = ["alibaba-products-suppliers-scraper", "google-maps-scraper", "google-shopping-scraper"]
+
+[[kind]]
+key = "vehicle"
+covers = "cars, motorcycles, boats, trucks, machines: for sale, auctions, specifications, charging"
+main = ["autoscout24-scraper", "cars-for-sale-scraper"]
+
+[[kind]]
+key = "property"
+covers = "homes, flats, offices, land, storage space: for sale, for rent, sold prices, agents"
+main = []
+
+[[kind]]
+key = "business-for-sale"
+covers = "buying a business or a franchise: asking prices, start-up costs"
+main = []
+
+[[kind]]
+key = "job"
+covers = "job ads, salaries, employers"
+main = ["glassdoor-jobs-scraper"]
+
+[[kind]]
+key = "travel"
+covers = "flights, trains, buses, hotels, hostels, sights"
+main = ["google-flights-scraper-api", "momondo-flight-prices-scraper", "tripadvisor-review-hospitality-leads", "google-maps-scraper"]
+
+[[kind]]
+key = "company-check"
+covers = "official business and license registers, trust ratings, complaints, bankruptcies, ownership"
+main = []
+
+[[kind]]
+key = "finance"
+covers = "shares, funds, crypto, interest rates, economic figures"
+main = ["yahoo-finance"]
+
+[[kind]]
+key = "government"
+covers = "laws, permits, courts, public contracts and tenders, open data, official statistics, crime, inspections"
+main = []
+
+[[kind]]
+key = "health"
+covers = "doctors, clinics, hospitals, medicines, health insurance"
+main = ["google-maps-scraper", "whatclinic-clinic-scraper"]
+
+[[kind]]
+key = "education-research"
+covers = "schools, courses, research papers"
+main = ["google-scholar-scraper", "semantic-scholar-scraper", "openalex-scholarly-works-scraper"]
+
+[[kind]]
+key = "opinion"
+covers = "what people say: posts, comments, forums and reviews"
+main = ["reddit-buyer-intent-brand-monitor", "reddit-comment-scraper"]
+
+[[kind]]
+key = "social-media"
+covers = "videos, channels, posts, creators, trends, ads of a brand"
+main = ["youtube-video-channel-scraper", "facebook-ads-library-scraper"]
+
+[[kind]]
+key = "news-events"
+covers = "news, press, public events, disasters"
+main = ["google-news-scraper", "google-events", "eventbrite-event-scraper"]
+
+[[kind]]
+key = "entertainment"
+covers = "sports results, games, films, series, anime, books, music"
+main = ["flashscore-match-results-scraper"]
+
+[[kind]]
+key = "recipe"
+covers = "cooking recipes"
+main = ["allrecipes-search-scraper"]
+
+[[kind]]
+key = "software"
+covers = "apps, app reviews, software comparisons, code, start-ups, websites and their technology"
+main = ["apple-app-store-review-intelligence", "google-play-reviews-scraper", "alternativeto-scraper"]
+
+[[kind]]
+key = "search-ai"
+covers = "search results and rankings, search trends, answers of AI assistants"
+main = ["google-trends-api", "ai-answers-scraper"]
+
+[[kind]]
+key = "convert"
+covers = "read or turn a given web page, picture, video or file into text or a table; make or repair pictures"
+main = ["ai-web-extractor", "rag-web-browser", "image-ocr-scraper", "youtube-transcript-extractor"]
+
+[[kind]]
+key = "parcel"
+covers = "parcel and container tracking"
+main = ["17track-package-tracking-scraper", "multi-carrier-package-tracking"]
+
+[[kind]]
+key = "contact"
+covers = "email addresses and contacts of companies or professionals, checking emails"
+main = ["hunter-io-api-actor"]
+
+[[kind]]
+key = "other"
+covers = "nothing above fits"
+main = []

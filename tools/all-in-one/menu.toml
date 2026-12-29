@@ -1,0 +1,53 @@
+# Ready-made workflows: one job with several scrapers, written in workflows/<name>.md.
+# name    the file name
+# title   its heading
+# when    "When the user wants ..." in the list of the skills named in topics
+# topics  the skills (names of jobs.toml) that list it; the file is written into the folder of the first one
+
+[[workflow]]
+name = "contractor-leads-with-license-check"
+title = "Contractor leads with a license check"
+when = "Contractors in a US place and their state licenses checked, as one job"
+topics = ["local-business-leads", "license-and-company-checks"]
+
+[[workflow]]
+name = "local-lead-list-checked-emails"
+title = "Local lead list with checked emails"
+when = "Local businesses with phone, website and email, and every email checked before outreach, as one job"
+topics = ["local-business-leads"]
+
+[[workflow]]
+name = "businesses-without-a-website"
+title = "Businesses without a website"
+when = "Local businesses whose Google listing shows no website, checked on the web, for example as web design prospects"
+topics = ["local-business-leads"]
+
+[[workflow]]
+name = "ai-visibility-audit"
+title = "Audit a prospect's AI visibility"
+when = "Before a sales call: which AI answers name a prospect, and a score of its pages for AI answers, as one job"
+topics = ["ai-search-visibility"]
+
+[[workflow]]
+name = "ai-visibility-report"
+title = "Monthly AI visibility report"
+when = "A client's monthly report: how many AI answers name the client and cite its site, compared with last month"
+topics = ["ai-search-visibility"]
+
+[[workflow]]
+name = "competitor-ads-report"
+title = "Report on competitors' ads"
+when = "The active ads of several competitor brands in the Meta, Google, LinkedIn and TikTok ad libraries, compared in one report"
+topics = ["competitor-ads-and-social-trends"]
+
+[[workflow]]
+name = "customer-language-brief"
+title = "Customer language brief for ad copy"
+when = "What buyers say about a product in Reddit threads and YouTube reviews, grouped, counted and quoted for ad copy"
+topics = ["competitor-ads-and-social-trends"]
+
+[[workflow]]
+name = "reddit-brand-watch"
+title = "Watch Reddit for a client's brand"
+when = "A weekly list of Reddit posts about a brand, without the noise, with posts that need a reply first"
+topics = ["competitor-ads-and-social-trends", "ai-search-visibility"]

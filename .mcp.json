@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fuelmyagent": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"
+    }
+  }
+}

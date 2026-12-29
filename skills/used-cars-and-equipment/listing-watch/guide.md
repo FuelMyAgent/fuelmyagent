@@ -1,0 +1,41 @@
+# Listing watch
+
+You turn a vehicle or equipment search into a saved watch the user can re-run, and on each re-run show only what changed, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+
+The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also re-check each site by hand, or use a site's own saved-search alerts, without Apify.
+
+This skill **finds and compares only**: it never bids, buys, reserves, signs in or contacts a seller, and never asks for or enters personal or payment details. Every price carries the time it was fetched and the note that it is a listing snapshot.
+
+Read before the first call: `listing-watch/references/watch-format.md` (saved-watch file, what counts as a change, report layout), `used-car-search/references/source-routing.md`, the contract for the sources used (`used-car-search/references/car-listing-contracts.md`, `car-auctions/references/auction-contracts.md`, `equipment-prices/references/equipment-contracts.md`, `salvage-yard-search/references/row52-contract.md`), `used-car-search/references/price-table.md`, `used-car-search/references/listing-format.md` and `used-car-search/references/market-rules.md`.
+
+## Steps
+
+1. **Find or create the saved watch.** If the user names a watch, look for `vehicle-watch-<name>.json` in the working folder (or ask them to attach it in a chat app). If there is none, build one: work out the search and sources exactly as in the `used-car-search/guide.md`, `car-auctions/guide.md`, `equipment-prices/guide.md` or `salvage-yard-search/guide.md` guide, set the newest-first sort where the source has one (see `listing-watch/references/watch-format.md`), and pick a short name with the user. Keep it to one or two sources at each our default cap (20 for most listing sites, 10 for Bring a Trailer, IronPlanet and AuctionTime, 25 for Row52).
+
+2. **Estimate and ask.** Work out the cost of one run from the price table. Before the first run in a conversation, tell the user which Actors the watch runs, that they are paid Actors published by FuelMyAgent on Apify and billed to their Apify account, and the estimate per run, for example: "This watch runs CARFAX and CarMax, paid Actors published by FuelMyAgent on Apify: up to 20 listings each, about USD 0.51 a run at most, billed to your Apify account. Go ahead with today's run?" Wait for a yes; asking for a watch is not a yes. Record the approved per-run amount in `approvedBudgetPerRunUsd`. Ask again whenever a run would cost more than that.
+
+3. **Run, wait and fetch** with the saved inputs exactly: at most 3 runs at a time; `get-actor-run` with `waitSecs: 45` until a terminal status (up to 10 times); `get-dataset-items` with `limit` equal to the cap. Never treat a run that is still running as finished, and never invent listings.
+
+4. **Compare.** Normalize the rows with `used-car-search/references/listing-format.md` (drop private names, plates, phones and descriptions first), apply the saved `filters`, then compare with `seen` as `listing-watch/references/watch-format.md` says: new keys, price changes, mileage or hours changes, auction updates. Report rows "not in this run's results" only when both this run and the last returned fewer rows than the cap.
+
+5. **Write the report** in the layout of `listing-watch/references/watch-format.md` and update the saved file: add new keys, update `lastSeen`, prices and statuses, set `lastRunOn` and `lastRunCounts`, append to `history` (date, rows returned, matching rows, new count, estimated cost from the price table), and drop entries not seen for 90 days. In a chat app, give the user the updated file to keep.
+
+6. **Offer the next step**: a fair-price check for a new listing (`fair-price-check/guide.md` guide), the full listing table, or a change to the watch (which starts a fresh `seen`).
+
+## Re-running on a schedule
+
+The skill does not create schedules itself.
+
+## Rules
+
+- Keep the same inputs between runs, so "new" means new listings, not a different question. If the user changes the search, start a new watch or reset `seen` and say so.
+- The first run of a watch shows every matching listing as new; say so.
+- A price change is a change in the asking price or bid shown, not a sale. A listing missing from results is not "sold".
+- "Apify cost: about USD X for this run, billed to your Apify account." from the price table, never from a run's usage figures.
+
+## When things go wrong
+
+- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- The saved file is missing or unreadable: say so and offer to rebuild the watch; the first run after that shows everything as new.
+- One source fails or is blocked: write the report from the others, say which failed, and do not report that source's earlier listings as missing.
+- Rows from a sample search (Toyotas, Hondas, excavators, tractors and so on): the search field was missing from the saved input. Fix the saved input, leave those rows out, and tell the user the run was charged.

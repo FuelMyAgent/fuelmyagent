@@ -1,0 +1,1438 @@
+{
+  "17track-package-tracking-scraper": {
+    "title": "17TRACK Package Tracking Scraper",
+    "gives": "Track up to 10 packages per run on 17TRACK: status, carriers, route, days in transit and checkpoint history for postal and cross-border parcels. A delivery estimate is rarely available."
+  },
+  "6sense-tech-insights": {
+    "title": "6sense Tech Insights Export Processor",
+    "gives": "Transform an authorized 6sense Technographics Data Pack CSV into normalized company technology records. Filter by technology, category, domain, and confidence."
+  },
+  "academy-sports-outdoors-scraper": {
+    "title": "Academy Sports + Outdoors Scraper",
+    "gives": "Scrape public Academy product listings for names, brands, SKUs, prices, availability, ratings, images, and URLs for catalog research and price monitoring."
+  },
+  "agentic-commerce-readiness-index": {
+    "title": "Agentic Commerce Readiness Audit — UCP, ACP & Product Schema",
+    "gives": "Audit stores for agentic commerce readiness: UCP profile, ACP discovery file, Product JSON-LD, policies and crawlability, scored out of 100."
+  },
+  "ai-answers-scraper": {
+    "title": "AI Answers Scraper — ChatGPT, Gemini & Google AI Mode",
+    "gives": "Scrape ChatGPT, Gemini and Google AI Mode answers with citations: answer text, markdown and cited sources for each prompt, plus related queries from Gemini. Free plan: 5 answers in total."
+  },
+  "ai-lead-enrichment": {
+    "title": "AI Lead Enrichment — Firmographic Data, ICP Score & Openers",
+    "gives": "Enrich B2B leads with AI: firmographic data, role, a 0-100 ICP fit score, an outreach opener and source URLs per company or contact."
+  },
+  "ai-readiness-auditor": {
+    "title": "AI SEO Audit — AI Crawler Access, llms.txt & Schema",
+    "gives": "Audit any site for AI SEO: AI crawler access, llms.txt, JSON-LD, metadata, crawlability, accessibility and page weight, scored 0-100."
+  },
+  "ai-readiness-checker": {
+    "title": "AI Readiness Checker — AEO Checker for Web Pages",
+    "gives": "Check pages for AEO: AI crawler access in robots.txt, llms.txt, JSON-LD, answer-ready content and trust signals, scored 0-100."
+  },
+  "ai-search-visibility-audit": {
+    "title": "AI Visibility Audit — AI Search & AEO Audit for Websites",
+    "gives": "Run an AI visibility audit of a website: AI crawler access, llms.txt, sitemap, schema, answer blocks and authors, scored per page."
+  },
+  "ai-visibility-rank-tracker": {
+    "title": "AI Visibility Tracker — Brand Rank & Share of Voice",
+    "gives": "Track AI visibility in ChatGPT, Claude, Gemini and Perplexity: brand mentions, rank vs competitors, share of voice, cited domains, sentiment, a GEO score with fixes, and changes between runs. citations and sentiment each, optional."
+  },
+  "ai-web-extractor": {
+    "title": "AI Web Scraper — Extract Website Data to Structured JSON",
+    "gives": "Extract data from websites into structured JSON with AI: name the fields in plain English, no CSS selectors. For analysts and AI agents."
+  },
+  "alibaba-products-suppliers-scraper": {
+    "title": "Alibaba Scraper — Product Search, Price Tiers & Suppliers",
+    "gives": "Scrape Alibaba search results and product pages: price tiers, MOQ, specs, lead times and verified suppliers. product links add 2.00/1,000."
+  },
+  "aliexpress-products-reviews-sellers": {
+    "title": "AliExpress Scraper — Product Prices, Ratings & Sold Counts",
+    "gives": "Scrape AliExpress search results into JSON: product ID, title, sale price, discount, star rating and sold count, for product research."
+  },
+  "allegro-product-offers-scraper": {
+    "title": "Allegro Scraper — Offer Prices, Delivery & Sellers",
+    "gives": "Scrape Allegro offers by search phrase, offer ID or link: price, condition, seller, delivery estimate, Smart!. and stock as allegro.pl shows them."
+  },
+  "allrecipes-search-scraper": {
+    "title": "AllRecipes Search Scraper",
+    "gives": "Search public AllRecipes recipe cards and return structured recipe metadata, timing, nutrition, ingredients, and instructions for data workflows and AI agents."
+  },
+  "alltrails-scraper": {
+    "title": "AllTrails Scraper — Hiking Trail Data API",
+    "gives": "Scrape AllTrails hiking trail data by keyword, park, city or URL: name, link, length, elevation, rating and location as JSON."
+  },
+  "alternativeto-scraper": {
+    "title": "AlternativeTo Scraper — Software Alternatives & Likes",
+    "gives": "Scrape AlternativeTo software alternatives for any product: names, likes, licenses, platforms and origin for competitor research."
+  },
+  "amazon-product-offers-bestsellers-scraper": {
+    "title": "Amazon Scraper — Products, Offers & Bestsellers",
+    "gives": "Scrape Amazon product details, all offers and sellers, search results, seller profiles and Best Sellers ranks on 23 marketplaces."
+  },
+  "amazon-shipping-tracking-scraper": {
+    "title": "Amazon Shipping Tracking Scraper — TBA Status & Scans",
+    "gives": "Track Amazon Shipping and MCF packages by tracking number (TBA, UK and more): status, ETA, delivery date and scan history."
+  },
+  "analyze-agency-reviews": {
+    "title": "Agency Review Analysis — Client Pain Points & Emails",
+    "gives": "Analyze agency client reviews you are allowed to use: ranked pain points, strengths, dealbreakers and agency-site emails. per agency analyzed."
+  },
+  "angi-scraper": {
+    "title": "Angi (Angie's List) Scraper",
+    "gives": "Scrape public Angi (Angie's List) home-service providers by US state, city and category, or from Angi URLs. Returns name, rating, review count, phone, address, services, Approved status, years in business and recent reviews. Public pages only."
+  },
+  "apple-app-store-review-intelligence": {
+    "title": "App Store Reviews Scraper — iOS Sentiment & Themes",
+    "gives": "Scrape Apple App Store reviews for any iOS app and country, with ratings, sentiment counts, themes and excerpts in one report. per app report."
+  },
+  "aramex-australia-nz-tracking-scraper": {
+    "title": "Aramex Australia & NZ Tracking Scraper (Fastway)",
+    "gives": "Track Aramex Australia and New Zealand (Fastway) parcels in bulk: status, delivery time, depots and scan history. misses are free."
+  },
+  "aramex-tracking-scraper": {
+    "title": "Aramex Tracking Scraper — Bulk Shipment Status & Events",
+    "gives": "Track Aramex shipment tracking numbers in bulk: status, delivery time, last scan, route and full scan history. misses are free."
+  },
+  "asc-global-mro-scraper": {
+    "title": "ASC Global MRO Scraper — Part Prices & Availability",
+    "gives": "Look up ASC Global MRO parts by part number, keyword or product URL: title, USD price, stock status, product link and, for most parts, a description. No manufacturer, technical specifications or product photos. For MRO procurement teams."
+  },
+  "ashby-jobs-api": {
+    "title": "Ashby Jobs API Scraper — Job Boards & Salaries",
+    "gives": "Export Ashby jobs from any company job board: titles, departments, locations, remote status, salaries and apply links."
+  },
+  "atico-export-laboratory-equipment-scraper": {
+    "title": "Atico Export Laboratory Equipment Catalog Scraper",
+    "gives": "Export the Atico Export laboratory equipment catalog: product names, specifications, categories and images for tenders and supplier research."
+  },
+  "auctiontime-scraper": {
+    "title": "AuctionTime Equipment Auction Scraper",
+    "gives": "Scrape public AuctionTime equipment auctions such as tractors and construction equipment: title, year, category and location, plus auction date, current bid, hours and photos where shown, with enrichDetails on. No make, model or seller. No login or bidding."
+  },
+  "auto-dealer-lead-scraper": {
+    "title": "Auto Dealer Leads Scraper — Car Dealership List & Emails",
+    "gives": "Build car dealership leads from Google Maps for any city: dealer name, address, website, rating, review count and emails found on dealer sites."
+  },
+  "autoscout24-scraper": {
+    "title": "AutoScout24 Scraper — Cars, Prices & Specs",
+    "gives": "Scrape AutoScout24 vehicle listings with prices, mileage, specifications, sellers, locations, images, and URLs for automotive research."
+  },
+  "az-roc-contractor-license-scraper": {
+    "title": "AZ ROC Contractor License Scraper — Arizona Lookup",
+    "gives": "Look up Arizona ROC contractor licenses by license number, business name, qualifying party or city: status, classification and phone."
+  },
+  "baseball-reference-stats-scraper": {
+    "title": "Baseball Reference Stats Scraper",
+    "gives": "Extract authorized Baseball Reference player batting, pitching, fielding, WAR, team, season, and career-total statistics for sports research and analytics."
+  },
+  "basketball-reference-scraper": {
+    "title": "Basketball Reference Scraper — NBA Stats Tables",
+    "gives": "Extract Basketball Reference stats tables (per game, totals, advanced, rosters, box scores) as JSON rows for NBA analysis."
+  },
+  "bbb-business-scraper": {
+    "title": "BBB Business Scraper — Ratings, Accreditation & Contacts",
+    "gives": "Scrape BBB business profiles by keyword and city or profile URL: BBB rating, accreditation, phone, website, address and management contacts."
+  },
+  "bedbathandbeyond-products-scraper": {
+    "title": "Bed Bath & Beyond Product Scraper & Price Tracker",
+    "gives": "Track Bed Bath & Beyond prices by keyword, category, product ID or link: sale price, MSRP or was price, discount, rating and review count. Stock and variants come only with product IDs or links."
+  },
+  "bestbuy-products-scraper": {
+    "title": "Best Buy Price Checker & Product Scraper (US and Canada)",
+    "gives": "Check Best Buy prices on bestbuy.com and bestbuy.ca: price, regular price, savings, UPC, model, seller, rating and availability by SKU, link or keyword."
+  },
+  "bidnet-direct-government-bids-scraper": {
+    "title": "BidNet Direct Scraper — Government Bids & RFPs",
+    "gives": "Scrape public BidNet Direct government bids and RFPs by keyword and state: title, notice ID, publication and closing dates, summary and URL."
+  },
+  "bing-search-results-scraper": {
+    "title": "Bing Search Results API — Rankings, URLs & Snippets",
+    "gives": "Bing search results API: rank, title, URL, displayed URL and snippet for each organic result, 12 markets, up to 5 pages per keyword."
+  },
+  "bio-link-scraper": {
+    "title": "Linktree Scraper — Link-in-Bio Links, Socials & Emails",
+    "gives": "Scrape Linktree, Beacons, Komi and 8 more link-in-bio pages: bio, outbound links, social profiles and published emails."
+  },
+  "bizbuysell-scraper": {
+    "title": "BizBuySell Scraper",
+    "gives": "Scrape public BizBuySell business-for-sale listings with asking price, cash flow, revenue, EBITDA, location, category, descriptions, images and more."
+  },
+  "bizquest-scraper": {
+    "title": "BizQuest Scraper — Business-for-Sale Listings",
+    "gives": "Collect public BizQuest business-for-sale search cards with title, asking price, location, description, and source URL."
+  },
+  "blind-by-guidepoint-scraper": {
+    "title": "Blind Company Reviews & Salary Scraper (Teamblind)",
+    "gives": "Scrape Blind (Teamblind) company reviews, ratings, pros and cons, posts, and salary submissions for compensation and employer research."
+  },
+  "blooms-by-the-box-flower-scraper": {
+    "title": "Blooms by the Box Scraper — Wholesale Flower Prices & Stock",
+    "gives": "Export Blooms by the Box wholesale flower prices: per-stem price, quantity tiers, pack price, stock, stems per bunch and vase life."
+  },
+  "bon-appetit-recipes-scraper": {
+    "title": "Bon Appétit Recipes Scraper — Ingredients & Steps",
+    "gives": "Scrape Bon Appétit recipes by URL or keyword into JSON: ingredients, steps, total time, yield, author and keywords. For recipe apps."
+  },
+  "bonanza-marketplace-scraper": {
+    "title": "Bonanza Marketplace Scraper",
+    "gives": "Scrape public Bonanza marketplace listings, prices, shipping, seller data, item traits, images, and descriptions by keyword or URL."
+  },
+  "bring-a-trailer-auctions-scraper": {
+    "title": "Bring a Trailer Scraper — Live Auctions & Bids",
+    "gives": "Scrape Bring a Trailer live auctions and listing URLs: current or final bids, end times, No Reserve flags, make and model."
+  },
+  "building-permit-lead-scraper": {
+    "title": "Building Permits Scraper — Construction Leads & Permit Data",
+    "gives": "Export recent building permits from Chicago, Austin, Seattle, NYC and San Francisco as construction leads with value, address and contractor."
+  },
+  "california-cannabis-license-scraper": {
+    "title": "DCC License Search — California Cannabis License Lookup",
+    "gives": "Search California DCC cannabis licenses by number, business, status, type or county and export status, expiry, owner and address."
+  },
+  "california-dca-professional-license-scraper": {
+    "title": "California DCA License Search — Bulk License Lookup",
+    "gives": "Search California DCA license files by board, name, number, city, county or status and export license records with dates."
+  },
+  "canada-open-data-catalog-scraper": {
+    "title": "Canada Open Data Scraper — Open Government Datasets",
+    "gives": "Search Canada's Open Government portal and export dataset titles, publishers, licences, formats and download URLs in English or French."
+  },
+  "carfax-used-cars-scraper": {
+    "title": "CARFAX Used Car Listings Scraper",
+    "gives": "Scrape public CARFAX used-car listings with prices, mileage, VINs, dealer details, images, vehicle specifications, and CARFAX history signals for automotive research and inventory analysis."
+  },
+  "carmax-scraper": {
+    "title": "CarMax Scraper — Used Car Inventory, VIN & Prices",
+    "gives": "Scrape CarMax used car inventory with VIN, price, mileage, trim, body style and store for pricing and comps."
+  },
+  "cars-and-bids-scraper": {
+    "title": "Cars and Bids Scraper — Sold Prices, Results & VINs",
+    "gives": "Scrape Cars & Bids auctions: sold prices, live bids, VIN, mileage, specs, location and photos from search or auction URLs."
+  },
+  "cars-for-sale-scraper": {
+    "title": "Cars For Sale Scraper",
+    "gives": "Extract public CarsForSale.com vehicle listings with price, mileage, VIN, specifications, dealer details, location, images, features, and source URLs."
+  },
+  "caterpillar-catalog-scraper": {
+    "title": "Caterpillar Equipment Specs Scraper — Cat.com Product Data",
+    "gives": "Scrape Cat equipment specs from cat.com product pages: model, key specs, grouped spec tables, standard and optional equipment, images."
+  },
+  "checkatrade-tradespeople-scraper": {
+    "title": "Checkatrade Tradespeople Scraper",
+    "gives": "Find UK tradespeople from Checkatrade directory URLs: business name, rating, review count, services and profile link, plus area and description from some profile pages. No phone numbers, because Checkatrade hides them behind a button."
+  },
+  "chefstore-wholesale-food-price-scraper": {
+    "title": "CHEF’STORE Price Scraper — Wholesale Food & Case Prices",
+    "gives": "Scrape CHEF’STORE wholesale food prices by store: unit and case prices, sale flags, pack size, brand and stock."
+  },
+  "chemist-warehouse-scraper": {
+    "title": "Chemist Warehouse Scraper — Product Data",
+    "gives": "Extract structured Chemist Warehouse Australia product data from product URLs, category or brand pages, and search queries."
+  },
+  "chicago-311-complaints-scraper": {
+    "title": "Chicago 311 Complaints & Service Requests Scraper",
+    "gives": "Export Chicago 311 complaints and service requests by date, type, status, ward or ZIP, with addresses and coordinates."
+  },
+  "chicago-building-violations-scraper": {
+    "title": "Chicago Building Violations Scraper — Search by Address",
+    "gives": "Export City of Chicago building code violations by address, status, code or date from the official data portal, 2006 to today."
+  },
+  "chotot-com-scraper": {
+    "title": "Chotot & Nhatot Scraper — Vietnam Classifieds & Property",
+    "gives": "Scrape Chotot.com and Nhatot.com search pages into listings with VND price, category, location, seller, images and attributes."
+  },
+  "clutch-agency-leads-intelligence": {
+    "title": "Clutch Scraper — Agency Leads, Reviews & Pricing",
+    "gives": "Scrape Clutch.co agency profiles and reviews: website, hourly rate, minimum project size, team size, services and rating. per agency lead."
+  },
+  "cms-nursing-home-ratings-scraper": {
+    "title": "CMS Nursing Home Ratings Scraper",
+    "gives": "Search CMS Care Compare nursing-home records by location, ratings, ownership, beds, staffing, quality measures, and special-focus status. Returns one current Medicare-certified facility per result. For US nursing-home research, not patient data. /result + start."
+  },
+  "co-ct-or-business-entity-registry": {
+    "title": "Colorado, Oregon & Connecticut Business Entity Search",
+    "gives": "Search Colorado, Oregon and Connecticut business registries by company name or ID: status, formation date, addresses, registered agents."
+  },
+  "colorado-contractor-leads": {
+    "title": "Colorado Contractor License Lookup — Electrical & Plumbing",
+    "gives": "Look up Colorado electrical and plumbing contractor licenses in bulk: status, dates, city, ZIP and business standing from DORA."
+  },
+  "coloring-book-generator": {
+    "title": "Coloring Page Generator — Printable SVG Coloring Book",
+    "gives": "Generate printable coloring book pages as black-and-white SVG line art: 33 distinct animals and objects, up to 50 different pages per book, page size, complexity and seed."
+  },
+  "comparis-ch-scraper": {
+    "title": "Comparis.ch Scraper — Swiss Car & Real Estate Listings",
+    "gives": "Scrape Comparis.ch car listings into JSON: title, CHF price, location, seller name, phone where published, description, image and URL. Year and mileage are inside the description text. Real estate links return only title (rooms, area, floor), price, image and URL."
+  },
+  "compass-scraper": {
+    "title": "Compass Real Estate Scraper — Homes for Sale & Rentals",
+    "gives": "Scrape Compass.com real estate listings by city or URL: price, beds, baths, sq ft, address, ZIP and photos."
+  },
+  "congress-gov-bills-scraper": {
+    "title": "Congress Bills Scraper — Bill Status, Sponsors & Actions",
+    "gives": "Scrape U.S. Congress bills by keyword or Congress.gov URL: bill status, sponsor, cosponsors, committees and text links for legislative tracking and policy work."
+  },
+  "connecticut-contractor-directory-leads-scraper": {
+    "title": "CT Contractor License Lookup — Connecticut Contractor Leads",
+    "gives": "Look up Connecticut contractor licenses in bulk: home improvement, electrical, plumbing and more, with status, dates and address."
+  },
+  "contractor-lead-scraper": {
+    "title": "Contractor Leads Scraper — Contractor List from Google Maps",
+    "gives": "Contractor leads from Google Maps for HVAC, plumbing, electrical, roofing and other trades in many cities per run: phone, website, address, rating, plus emails from the website (domain checked, mailbox not), services, license number and service areas."
+  },
+  "contractor-license-leads": {
+    "title": "Contractor License Leads — Licensed Contractors WA, CA, TX",
+    "gives": "Export licensed contractors from Washington, California and Texas license searches: trade, license number, status, city, ZIP."
+  },
+  "copart-public-search-scraper": {
+    "title": "Copart Public Search Scraper — Auction Lots",
+    "gives": "Scrape public Copart search and lot pages for auction vehicles, bids, damage, values, locations, and images. Built for inventory research and automation."
+  },
+  "county-property-records-api": {
+    "title": "County Property Records API — Owner, Assessor & Tax Data",
+    "gives": "Search county property records by address, parcel or owner: owner, mailing address, assessed and appraised value, tax area."
+  },
+  "courtlistener-rss-scraper": {
+    "title": "CourtListener RSS & Atom Feed Scraper",
+    "gives": "Scrape public CourtListener RSS and Atom feeds for legal research, docket monitoring, citation alerts, and case-law discovery. Returns unique IDs, titles, URLs, timestamps, authors, summaries, content, categories, and feed metadata."
+  },
+  "craigslist-scraper": {
+    "title": "Craigslist Scraper — Listing Titles, Prices & Locations",
+    "gives": "Scrape Craigslist search results in 26 US metros by category and keyword: listing title, asking price, neighborhood and photo URL."
+  },
+  "crexi-commercial-real-estate-scraper": {
+    "title": "Crexi Scraper & API: Commercial Real Estate Listings",
+    "gives": "Export Crexi commercial real estate listings for sale or lease: price or lease rate, square feet, lot size, address, coordinates, description, broker name and company. Cap rates are not returned. For CRE investors and brokers."
+  },
+  "cslb-california-scraper": {
+    "title": "California CSLB Scraper — Contractor Licenses",
+    "gives": "Scrape California CSLB contractor licenses, classifications, status, business details, personnel, bonds, and public compliance data."
+  },
+  "daraz-product-scraper": {
+    "title": "Daraz Product Scraper — Product Data, Prices & Images",
+    "gives": "Scrape Daraz search results and product pages in Pakistan, Bangladesh, Sri Lanka and Nepal: title, sale price, currency, rating, reviews, sold count, seller, stock and images; product pages add description and categories."
+  },
+  "daycare-license-lookup-scraper": {
+    "title": "Daycare License Lookup — Licensed Daycare & Child Care Data",
+    "gives": "Daycare license lookup across six US states: licensed daycare and child care providers from official state open data, with license status, capacity, address, phone, license dates and Texas inspection counts in one record shape."
+  },
+  "dcard-posts-scraper": {
+    "title": "Dcard Scraper — Search Posts by Keyword, Forum & Sort",
+    "gives": "Search Dcard posts by keyword, forum and sort: title, excerpt, forum, likes, comments and link, for Taiwan social listening."
+  },
+  "deutsche-bahn-train-tickets-connections-scraper": {
+    "title": "Deutsche Bahn Train Tickets Scraper - Fares & Timetables",
+    "gives": "Scrape Deutsche Bahn train tickets: connections, ICE and regional timetables, Sparpreis fares, BahnCard prices and delays."
+  },
+  "devrant-scraper": {
+    "title": "devRant Scraper — Developer Rants, Tags & Scores",
+    "gives": "Scrape devRant rants from the Recommended, Recent and Top feeds or the all-time archive: text, tags, score, author and links."
+  },
+  "dhl-package-tracking-scraper": {
+    "title": "DHL Tracking Scraper — Package Status & Checkpoints",
+    "gives": "Track up to 10 DHL packages per run: status, current location, origin, destination and checkpoint history, plus a delivery estimate when DHL gives one. No DHL API key needed."
+  },
+  "dice-jobs-scraper": {
+    "title": "Dice Jobs Scraper — Tech Jobs, Salaries & Skills",
+    "gives": "Scrape Dice jobs by keyword, location or URL: tech job titles, companies, salaries, skills, remote mode and descriptions."
+  },
+  "disposable-email-domains-scraper": {
+    "title": "Disposable Email Domains List & Checker — Blocklist Export",
+    "gives": "Export the disposable email domains list (about 98,500 domains, refreshed every run) or check emails and domains to screen sign-ups."
+  },
+  "djinni-co-jobs-scraper": {
+    "title": "Djinni.co Jobs Scraper — Remote Tech Jobs",
+    "gives": "Scrape public Djinni.co job listings by keyword, country, city, or saved search URL. Return structured titles, companies, locations, remote status, salary, experience, English level, descriptions, and job URLs for recruiting and labor-market research."
+  },
+  "doab-open-access-books-scraper": {
+    "title": "Open Access Books Scraper — DOAB Metadata, ISBN & DOI",
+    "gives": "Export open access books from the Directory of Open Access Books (DOAB): titles, authors, ISBNs, DOIs and PDF links for libraries."
+  },
+  "domain-scraper": {
+    "title": "Domain.com.au Scraper — Property Listings",
+    "gives": "Scrape Domain.com.au sale, rent, and sold listings with prices, property features, addresses, agents, images, and real estate data."
+  },
+  "dubizzle-search-detail-brokers": {
+    "title": "Dubizzle Scraper — UAE Property, Cars & Brokers",
+    "gives": "Scrape Dubizzle UAE property and used-car listings with price, size, agent contacts and photos, or broker profiles."
+  },
+  "dumpsters-com-rental-locator-scraper": {
+    "title": "Dumpster Rental Prices Scraper — Dumpsters.com Locator",
+    "gives": "Scrape dumpster rental prices from Dumpsters.com by ZIP, city or state: price range and average, 10 to 40 yard sizes, local phone and FAQs."
+  },
+  "ebay-scraper": {
+    "title": "eBay Scraper — Products, Prices & Sellers",
+    "gives": "Scrape eBay listings with prices, shipping, condition, sellers, images, bids, and product URLs for ecommerce and competitor research."
+  },
+  "edx-course-scraper": {
+    "title": "edX Courses Scraper — Course Titles, Links & Descriptions",
+    "gives": "Scrape edX courses by topic or course URL into title, link, course ID, description and image records for course research."
+  },
+  "email-address-validator": {
+    "title": "Email Validator — Bulk Syntax, Domain & MX Record Checks",
+    "gives": "Validate email addresses in bulk: syntax, domain DNS, MX records, role and free-provider flags, with a valid, risky or invalid status."
+  },
+  "estate-sale-garage-sale-finder": {
+    "title": "Estate Sale & Garage Sale Finder — US Listings by City",
+    "gives": "Find upcoming US estate sales, moving sales and auctions by city from EstateSales.NET: dates, ZIP, distance, photo, type."
+  },
+  "ev-database-scraper": {
+    "title": "EV Database Scraper — Electric Vehicle Specs, Range & Prices",
+    "gives": "Export EV Database electric vehicle specs for Europe and the UK: real range, battery, charging, efficiency and prices."
+  },
+  "eventbrite-event-scraper": {
+    "title": "Eventbrite Scraper — Events, Dates, Venues & Organizers",
+    "gives": "Scrape public Eventbrite events by keyword and city or by URL: dates, venues, addresses and organizers, no API key."
+  },
+  "facebook-ads-library-scraper": {
+    "title": "Facebook Ads Library Scraper — Meta Ad Library API",
+    "gives": "Scrape the Facebook Ads Library (Meta Ad Library) by keyword, Page or URL: ad copy, creatives, CTA, dates, winner score. For ad research."
+  },
+  "fast-realtor-agents-api-scraper": {
+    "title": "Realtor.com Agents Scraper — Real Estate Agent Leads",
+    "gives": "Scrape Realtor.com agents by US city, ZIP or URL for real estate agent leads: brokerage, rating, reviews, 12-month sales, phone."
+  },
+  "fbi-crime-data-scraper": {
+    "title": "FBI Crime Data Scraper — Crime Statistics & NIBRS",
+    "gives": "Export FBI crime data from the Crime Data Explorer: yearly crime statistics by state, nation or agency, plus NIBRS offense counts."
+  },
+  "fda-drug-approvals-scraper": {
+    "title": "FDA Drug Approvals Scraper — Drugs@FDA Approval History",
+    "gives": "Export FDA drug approvals from Drugs@FDA by drug, sponsor, NDA/ANDA/BLA number or date, with review priority and label links."
+  },
+  "fedex-location-finder-scraper": {
+    "title": "FedEx Locations Scraper — Location Finder by ZIP or City",
+    "gives": "Export FedEx locations near any ZIP code, city or address: name, location type, street address, phone and FedEx page URL."
+  },
+  "fedex-package-tracking-scraper": {
+    "title": "FedEx Tracking Scraper — Package Status & Scans",
+    "gives": "When FedEx answers, you get status, dates, service and scans."
+  },
+  "finra-brokercheck-scraper": {
+    "title": "FINRA BrokerCheck Scraper — Broker & CRD Lookup",
+    "gives": "Look up FINRA BrokerCheck brokers and firms by name or CRD number and export CRD, name, registration status, current firm, disclosure flag and count."
+  },
+  "fisher-scientific-product-scraper": {
+    "title": "Fisher Scientific Product Scraper",
+    "gives": "Look up Fisher Scientific products by catalog number or product URL for lab supply procurement and price checks. Returns name, brand, list price per unit with promotions, specifications, GSA/VA and Greener Choice claims, and discontinued status. No category crawling."
+  },
+  "flashscore-match-results-scraper": {
+    "title": "Flashscore API Scraper — Match Results, Scores & Fixtures",
+    "gives": "Scrape Flashscore match results and fixtures into JSON: teams, final scores, status, kick-off time, competition and match URL."
+  },
+  "flixbus-route-price-scraper": {
+    "title": "FlixBus Tickets Scraper - Schedules, Prices & Seats",
+    "gives": "Scrape FlixBus tickets for any route: schedules, stations, fee-inclusive prices, seats and bike slots over 1-14 days."
+  },
+  "florida-dbpr-contractor-directory": {
+    "title": "Florida Contractor License Lookup — DBPR Directory & Leads",
+    "gives": "Look up Florida contractor licenses in bulk from the official DBPR extract: license type, status, business name and mailing address."
+  },
+  "fmcsa-carrier-safety-scraper": {
+    "title": "DOT Number Lookup — FMCSA Carrier Safety Scraper",
+    "gives": "Run DOT number lookups in bulk by USDOT, MC number or carrier name: authority, fleet size, inspections, crashes and safety rating."
+  },
+  "food-network-recipes-scraper": {
+    "title": "Food Network Recipes Scraper — Ingredients & Nutrition",
+    "gives": "Scrape Food Network recipes by keyword or URL into JSON: ingredients, steps, nutrition, ratings, cook times and yield. For recipe apps."
+  },
+  "franchise-direct-scraper": {
+    "title": "Franchise Direct Scraper — Franchise List & Investment Data",
+    "gives": "Export a franchise list from Franchise Direct with category, franchise fee, minimum cash and investment range for investors and brokers."
+  },
+  "franchise-resale-scraper": {
+    "title": "Franchise Resale Scraper — Listings & Prices",
+    "gives": "Extract public FranchiseRESALES.com resale listings for acquisition sourcing. Returns one listing per row with brand, location, asking price, description, image, and source URL."
+  },
+  "fraser-yachts-scraper": {
+    "title": "Fraser Yachts Scraper — Superyachts for Sale & Charter",
+    "gives": "Scrape Fraser Yachts sale and charter listings: asking price or weekly charter rate, builder, length, guests, cabins and crew."
+  },
+  "fred-economic-data-scraper": {
+    "title": "FRED Data Scraper — Economic Series Without API Key",
+    "gives": "Download FRED economic data by series ID with no API key: dated values, units, frequency, source and notes for GDP, CPI, rates."
+  },
+  "freightwaves-news-scraper": {
+    "title": "FreightWaves News Scraper — Logistics & Trucking News",
+    "gives": "Scrape FreightWaves news into JSON: headline, author, dates, section, tags, and full article text for freight and logistics news monitoring."
+  },
+  "gdacs-disaster-alerts-scraper": {
+    "title": "GDACS Disaster Alerts Scraper — GeoJSON & Filters",
+    "gives": "Extract official GDACS alerts for earthquakes, floods, cyclones, volcanoes, droughts, and wildfires. Use for crisis monitoring, research, newsrooms, and automation. Not for official warnings. Returns typed alerts with severity, country, dates, coordinates, sources, and report URLs."
+  },
+  "gelbe-seiten-scraper": {
+    "title": "Gelbe Seiten Scraper — German Business Leads & Emails",
+    "gives": "Export German business leads from Gelbe Seiten: name, phone, email, website, address and opening hours by branch and city."
+  },
+  "geo-content-auditor": {
+    "title": "GEO Content Auditor — GEO Audit & AI Answerability Score",
+    "gives": "Run a GEO audit on any web page: AI answerability score 0-100, five sub-scores, quick wins, missing schema and Q&A ideas."
+  },
+  "github-repo-search-stars-language-topics": {
+    "title": "GitHub Repository Search Scraper — Stars, Language, Topics",
+    "gives": "Search GitHub repositories by keyword, language, topic, stars or owner and export stars, forks, license and activity dates."
+  },
+  "glassdoor-jobs-scraper": {
+    "title": "Glassdoor Scraper — Jobs, Salaries & Company Ratings",
+    "gives": "Scrape Glassdoor jobs by keyword and location with pay ranges, employer star ratings, company size, industry and job links."
+  },
+  "gofo-package-tracking-scraper": {
+    "title": "GOFO Tracking Scraper — Bulk Package Status & Events",
+    "gives": "Track GOFO and GOFO Express tracking numbers in bulk: status, delivery time, last scan and full scan history. misses are free."
+  },
+  "goodreads-scraper": {
+    "title": "Goodreads Scraper — Book Ratings, Authors & Metadata",
+    "gives": "Scrape Goodreads books by search or URL: ratings, rating counts, authors, pages, genres and descriptions. Goodreads API alternative."
+  },
+  "google-ads-library-scraper": {
+    "title": "Google Ads Library Scraper — Transparency Center Ads & Reach",
+    "gives": "Scrape the Google Ads Library (Ads Transparency Center): ads by brand, website or advertiser with dates, images, regions and reach."
+  },
+  "google-ai-overviews-scraper": {
+    "title": "Google AI Overview Checker — Text, Bullets & Cited Sources",
+    "gives": "Check which Google searches trigger an AI Overview and export its text, bullets and cited sources for each query."
+  },
+  "google-events": {
+    "title": "Google Events API & Scraper — Local Event Listings",
+    "gives": "Search Google Events by topic and city: event title, start date and time, venue and a Google search link for each event, as JSON. No event description, street address, ticket link or image. For event apps and local calendars."
+  },
+  "google-flights-scraper-api": {
+    "title": "Google Flights Scraper API — Fares, Airlines & Stops",
+    "gives": "Extract Google Flights fare cards for one-way, round-trip, and multi-city searches: prices, airlines, flight numbers, times, stops, and durations."
+  },
+  "google-maps-restaurant-scraper": {
+    "title": "Google Maps Restaurant Scraper — Reviews, Phones & Leads",
+    "gives": "Scrape restaurants from Google Maps with phones, websites, ratings, hours and top reviews to build a restaurant database or lead list."
+  },
+  "google-maps-scraper": {
+    "title": "Google Maps Scraper — Business Leads, Phones & Ratings",
+    "gives": "Scrape Google Maps for local business leads, such as plumbers or dentists across many cities in one run: name, phone, website, address, rating, review count, hours and coordinates."
+  },
+  "google-news-scraper": {
+    "title": "Google News Scraper & API — Headlines, Publishers & Dates",
+    "gives": "Scrape Google News by keyword, topic or RSS feed into JSON: headline, publisher, publish date and article link. Topic sections also list related headlines. Basic rows have no summary or image; article text is a paid option. Google News API alternative for monitoring."
+  },
+  "google-play-reviews-scraper": {
+    "title": "Google Play Reviews Scraper — Play Store Reviews & Ratings",
+    "gives": "Export Google Play reviews by app ID or URL: rating, text, date, app version, thumbs-up, developer reply. Google Play scraper for ASO teams."
+  },
+  "google-scholar-scraper": {
+    "title": "Google Scholar Scraper",
+    "gives": "Scrape Google Scholar results with paper titles, authors, publication details, citation counts, related links, and research metadata."
+  },
+  "google-shopping-scraper": {
+    "title": "Google Shopping Scraper — Prices & Products",
+    "gives": "Scrape Google Shopping products, prices, merchants, ratings, delivery details, and links for ecommerce monitoring and comparison research."
+  },
+  "google-trends-api": {
+    "title": "Google Trends API — Trending Searches & Keywords",
+    "gives": "Google Trends API: interest over time, by region and related queries for up to 100 keywords or 5-term comparisons, plus Trending now searches by country with volume and growth. Accepts Google Trends URLs."
+  },
+  "grailed-fashion-scraper": {
+    "title": "Grailed Scraper — Listings, Sold Prices & Sellers",
+    "gives": "Scrape Grailed listings and sold prices with designer, size, condition, seller rating and images for resale research."
+  },
+  "grainger-scraper": {
+    "title": "Grainger Scraper: Catalog Prices & Part Number Lookup",
+    "gives": "Scrape Grainger catalog prices by item number or keyword: web price, brand, manufacturer part number, specifications and category for MRO price monitoring."
+  },
+  "great-guys-move-scraper": {
+    "title": "Moving Company Leads Scraper — Great Guys Ratings & USDOT",
+    "gives": "Scrape moving company leads from Great Guys Moving: ranked movers with phone, email, website, score and USDOT status by city or state."
+  },
+  "greatschools-nces-directory": {
+    "title": "NCES School Lookup — US School Directory & Locations",
+    "gives": "Look up US public schools by NCES ID for name, address, coordinates, district, grade span and website from the NCES public directory."
+  },
+  "greatschools-scraper": {
+    "title": "GreatSchools Scraper — School Ratings, Reviews & Demographics",
+    "gives": "Scrape GreatSchools ratings for every school in a US city: test scores, enrollment, address, phone, principal, demographics and reviews."
+  },
+  "greenhouse-jobs-scraper": {
+    "title": "Greenhouse Job Board Scraper — Jobs & Pay Ranges",
+    "gives": "Export public jobs from Greenhouse job boards: titles, locations, departments, dates, full descriptions and pay ranges."
+  },
+  "guidestar-propublica-nonprofit-scraper": {
+    "title": "ProPublica Nonprofit Explorer Scraper — 990 Data by EIN",
+    "gives": "Look up US nonprofits by EIN or name in ProPublica Nonprofit Explorer and export Form 990 revenue, expenses, assets and filing PDFs."
+  },
+  "gumtree-scraper-au-uk-nz-za": {
+    "title": "Gumtree Scraper — Australia, UK & Trade Me NZ",
+    "gives": "Search public Gumtree listings in Australia and the UK, plus Trade Me New Zealand, by URL or keyword. Returns title, price, location, seller, images and posted date. For price monitoring and market research, not for posting ads. Gumtree South Africa is not available."
+  },
+  "har-texas-real-estate-scraper": {
+    "title": "HAR.com Real Estate Scraper — Houston & Texas Listings",
+    "gives": "Extract Houston MLS listings from HAR.com with this real estate scraper: price, address, beds, baths, sq ft, MLS number, agent and brokerage for investors."
+  },
+  "hdl-municipal-business-license-lookup": {
+    "title": "HdL Business License Lookup — City License Records",
+    "gives": "Look up city business licenses on HdL portals by business name, address or category: account number, address, start and expiration dates."
+  },
+  "healthcare-gov-plan-scraper": {
+    "title": "Healthcare.gov Plans Scraper — ACA Premiums & Subsidies",
+    "gives": "Export Healthcare.gov plans by ZIP: ACA marketplace premiums, subsidized prices, deductibles, out-of-pocket max, benefits."
+  },
+  "healthcare-gov-scraper": {
+    "title": "Healthcare.gov Scraper — Glossary, Articles & State Pages",
+    "gives": "Export Healthcare.gov glossary terms, help articles, English and Spanish state pages and the site index as JSON from the official content API."
+  },
+  "healthline-medical-providers-directory-scraper": {
+    "title": "Healthline Medical Provider Directory Scraper",
+    "gives": "Export Healthline doctors by specialty and city: NPI, phone, address, insurance accepted, telehealth and ratings. A doctor database."
+  },
+  "hgnc-gene-symbols-scraper": {
+    "title": "HGNC Gene Symbols Scraper",
+    "gives": "Search the public HGNC complete gene set by symbol, name, identifier, alias, status, locus group, or locus type and return structured gene records for bioinformatics and research pipelines."
+  },
+  "hockey-reference-nhl-stats-scraper": {
+    "title": "Hockey-Reference NHL Stats Scraper — Skaters & Goalies",
+    "gives": "Scrape Hockey-Reference NHL stats for any season: skater points, goalie save percentage and GAA, or standings as JSON rows."
+  },
+  "hostelz-hostel-listings-scraper": {
+    "title": "Hostelz Hostel Listings Scraper",
+    "gives": "Scrape public Hostelz.com hostel listings by city or URL. Extract hostel names, ratings, reviews, prices, addresses, coordinates, descriptions, photos, and source links for travel research, accommodation discovery, price comparison, and hostel market analysis."
+  },
+  "houzz-home-pro-directory-reviews-scraper": {
+    "title": "Houzz Contractors Scraper — Pro Directory & Ratings",
+    "gives": "Scrape Houzz contractors, interior designers and architects: name, profile URL, star rating, review count and badges for lead lists."
+  },
+  "houzz-scraper": {
+    "title": "Houzz Scraper",
+    "gives": "Extract Houzz professionals such as contractors, architects and interior designers: name, location, service categories, rating, review count, badges, description and profile link. Professionals only: no photo galleries, products or projects."
+  },
+  "html-to-json-smart-parser": {
+    "title": "HTML to JSON Smart Parser — Pages, Tables & Links",
+    "gives": "Convert HTML to JSON from URLs, pasted HTML or files: headings, links, tables, JSON-LD and custom fields. No API key needed."
+  },
+  "hunter-io-api-actor": {
+    "title": "Hunter.io Email Finder, Verifier & Enrichment",
+    "gives": "Find, verify, enrich, and analyze professional email data with Hunter.io's API for sales, lead generation, and agent workflows."
+  },
+  "idealista-scraper": {
+    "title": "Idealista Scraper — Property Listings & Agents",
+    "gives": "Scrape Idealista property listings: price, price per m2, size, rooms, floor, features, photos, description and agency name where shown. The street or area is part of the title, not a separate field."
+  },
+  "illinois-license-scraper": {
+    "title": "IDFPR License Lookup — Illinois Professional Licenses",
+    "gives": "Verify Illinois professional licenses in bulk from IDFPR data: search by name, license number, profession or city for status and expiry."
+  },
+  "illinois-roofing-contractor-directory-leads-scraper": {
+    "title": "Illinois Roofing Contractors — IDFPR License Lookup & List",
+    "gives": "Export Illinois roofing contractors from IDFPR license data: business name, license number, status, expiration, county and discipline."
+  },
+  "image-ocr-scraper": {
+    "title": "Extract Text from Image URLs — Image OCR Scraper",
+    "gives": "Extract text from image URLs in bulk: screenshots, receipts, menus and scans. Returns recognized text and a confidence score."
+  },
+  "imf-world-economic-outlook-scraper": {
+    "title": "IMF World Economic Outlook Scraper — GDP & Inflation Data",
+    "gives": "Export IMF World Economic Outlook data by country, region and year: GDP growth, inflation, debt, unemployment and projections."
+  },
+  "immobiliare-it-scraper": {
+    "title": "Immobiliare.it Scraper — Search, Details & Agencies",
+    "gives": "Extract public Immobiliare.it listings, property details, and real-estate agencies into structured data for research, lead generation, and AI workflows."
+  },
+  "immowelt-property-listings-scraper": {
+    "title": "Immowelt Scraper — German Rental & Sale Listings",
+    "gives": "Scrape Immowelt search results: rent or price, rooms, living area, floor, postcode, photos and exposé URL for German property research."
+  },
+  "importyeti-scraper": {
+    "title": "ImportYeti Scraper — US Importers, Suppliers & Shipments",
+    "gives": "Scrape ImportYeti US import data: importers, overseas suppliers, company profiles and bill of lading shipments. No ImportYeti API key."
+  },
+  "impressum-eu-legal-notice-extractor": {
+    "title": "Impressum Scraper — EU Legal Notice, VAT ID & Company Data",
+    "gives": "Extract Impressum data from company websites: legal name, VAT ID, register number, address, directors, phone and email."
+  },
+  "industrial-hardware-components-catalog-scraper": {
+    "title": "Industrial Hardware & Components Catalog Scraper",
+    "gives": "Extract product data from supplier product or category page URLs: name, SKU, MPN, price, availability, category, description and images. Tested on Uline, where manufacturer and specifications stay empty. For procurement teams."
+  },
+  "infojobs-spain-jobs": {
+    "title": "InfoJobs Spain Jobs, Salaries & Company Data",
+    "gives": "Search public InfoJobs Spain jobs by keyword and location: title, company name and link, city, contract type, working hours, salary where published, description and publication date. No remote-work flag, requirements or company ratings. Not for candidate profiles."
+  },
+  "instagram-trending-reels-research-scraper": {
+    "title": "Instagram Trending Reels Scraper — Viral Reels Research",
+    "gives": "Collect Instagram trending Reels: captions, hashtags, creators, likes, plays and an engagement-per-hour rank for viral content research."
+  },
+  "internet-providers-by-zip-scraper": {
+    "title": "Internet Providers by ZIP Code Scraper — ISPs, Speeds & Prices",
+    "gives": "List the internet providers available in any US ZIP code or city: provider, connection type (fiber, cable, 5G, satellite), coverage percentage, download speed range, monthly price range and user rating."
+  },
+  "ipad-app-store-scraper": {
+    "title": "iPad App Store Scraper — Prices, Ratings & App Data",
+    "gives": "Search the iPad App Store by keyword or app ID and export prices, ratings, versions, genres and developers per country storefront."
+  },
+  "iron-planet-scraper": {
+    "title": "IronPlanet Scraper — Equipment Auction Listings",
+    "gives": "Scrape IronPlanet equipment auction listings from search URLs: title, category, auction type (sealed or online), closing time and price where shown, year, meter reading, location, photo and link. Upcoming lots have no price yet."
+  },
+  "italo-scraper": {
+    "title": "Italo Train Scraper - High-Speed Fares, Classes & Times",
+    "gives": "Scrape Italo train fares for any Italian route: train numbers, times, Smart, Prima and Club Executive prices in EUR and seats left."
+  },
+  "iti-nyc-scraper": {
+    "title": "ITI NYC Scraper — Jewelry Findings, Chains & Prices",
+    "gives": "Scrape the ITI NYC jewelry supply catalog: findings, chains and mountings with SKU, USD price, stock, metal, size and images."
+  },
+  "jamesedition-real-estate-scraper": {
+    "title": "JamesEdition Real Estate Scraper — Luxury Listings",
+    "gives": "Scrape JamesEdition luxury real estate listings: price, currency, beds, baths, living area, location, photos and agency."
+  },
+  "jobspresso-remote-jobs-scraper": {
+    "title": "Jobspresso Remote Jobs Scraper — Jobs API & Apply Links",
+    "gives": "Scrape Jobspresso remote jobs by keyword, location, and category: title, company, description, apply link. A remote jobs API for job boards."
+  },
+  "justia-lawyer-directory-scraper": {
+    "title": "Justia Lawyer Scraper — Attorney Leads",
+    "gives": "Scrape Justia lawyer and law firm profiles with practice areas, locations, contact details, ratings, and structured attorney lead data."
+  },
+  "justjoin-it-scraper": {
+    "title": "JustJoin.it Scraper — IT Jobs in Poland & Salaries",
+    "gives": "Scrape JustJoin.it IT jobs in Poland with salary ranges per contract, required skills, city, work mode, seniority and job URL."
+  },
+  "kakao-map-scraper": {
+    "title": "Kakao Map Scraper — Korea Business Data & Reviews",
+    "gives": "Scrape Kakao Map places in Korea by keyword or URL: name, category, address, phone, website, rating and visit reviews."
+  },
+  "kijiji-ca-scraper": {
+    "title": "Kijiji.ca Scraper — Canadian Classified Listings",
+    "gives": "Get Kijiji.ca listings from any search URL, one row each: title, price, location, dealer or private seller, posting date, short description, photos and category attributes. Reads up to 20 result pages per search."
+  },
+  "king-arthur-baking-recipe-scraper": {
+    "title": "King Arthur Recipes Scraper — Ingredients, Steps & Ratings",
+    "gives": "Scrape King Arthur Baking recipes to JSON: ingredients, ordered steps, prep and bake times, author and star rating."
+  },
+  "la-business-licenses-scraper": {
+    "title": "LA Business License Lookup — Los Angeles Active Businesses",
+    "gives": "Search Los Angeles business license records: active City registrations by name, ZIP, NAICS, district or start date, with addresses."
+  },
+  "labx-laboratory-equipment-scraper": {
+    "title": "LabX Laboratory Equipment Scraper — Used Lab Listings",
+    "gives": "Scrape LabX used lab equipment listings with price, condition, manufacturer, model, seller and location for lab buyers and resellers."
+  },
+  "lapd-crime-data-scraper": {
+    "title": "LAPD Crime Data Scraper — Los Angeles Crime Records",
+    "gives": "Export LAPD crime data from the Los Angeles open-data portal: NIBRS offenses, dates, areas, hundred-block coordinates and status."
+  },
+  "lawyer-lead-scraper": {
+    "title": "Lawyer Leads Scraper — Law Firm Emails & Phones",
+    "gives": "Build law firm lead lists from Google Maps by practice area and city: phone, website, email, practice areas and social links."
+  },
+  "lazada-products-scraper": {
+    "title": "Lazada Scraper — Prices, Ratings, Sold Counts & Sellers",
+    "gives": "Scrape Lazada search results and item IDs in 6 countries: price, discount, rating, reviews, units sold, seller and location."
+  },
+  "linkedin-ads-library-scraper": {
+    "title": "LinkedIn Ads Library Scraper — Ad Copy & Creatives",
+    "gives": "Search the LinkedIn Ads Library by keyword, advertiser or ad URL. Export ad copy, headlines, formats, payer labels and media links."
+  },
+  "linkedin-company-posts-scraper": {
+    "title": "LinkedIn Post Scraper — Company Page Posts, No Cookies",
+    "gives": "Scrape public LinkedIn company page posts: post text, URL, ID and publish date for competitor and brand monitoring. No cookies or login."
+  },
+  "linkedin-people-company-lead-suite": {
+    "title": "LinkedIn People & Company Lead Suite",
+    "gives": "Extract public LinkedIn company and people records from profile URLs. Companies: name, location, followers, industry, website, employee count and description. People: name, location, followers and about text where public, without a headline."
+  },
+  "linkedin-profile-data-extractor": {
+    "title": "LinkedIn Profile Scraper — No Cookies or Login",
+    "gives": "Scrape public LinkedIn profiles from URLs or handles without cookies or login. Returns name, location, about, followers, and the experience and education entries LinkedIn shows to signed-out visitors. Text that LinkedIn hides comes back as null, never as asterisks."
+  },
+  "linktree-profile-details-scraper": {
+    "title": "Linktree Profile Details Scraper",
+    "gives": "Extract public Linktree profile bios, avatars, outbound URLs, and social links for creator research and link audits."
+  },
+  "liveauctioneers-scraper": {
+    "title": "LiveAuctioneers Scraper — Auction Lots, Bids & Price Results",
+    "gives": "Scrape LiveAuctioneers auction lots by keyword or URL: estimates, leading bids, sold price results, auction house and images."
+  },
+  "local-business-lead-scraper": {
+    "title": "Local Business Lead Scraper — Emails, Phones & Ratings",
+    "gives": "Find local business leads by trade and city, mostly from Google Maps: phone, website, address, Google rating and review count, plus email and social links where found. License status only for some contractor trades and states."
+  },
+  "lokaleportalen-dk-scraper": {
+    "title": "Lokaleportalen.dk Scraper — Danish Commercial Property",
+    "gives": "Scrape Lokaleportalen.dk commercial property in Denmark: rent or sale, DKK price, m² area, city, premises type and description."
+  },
+  "loom-video-downloader": {
+    "title": "Loom Video Downloader & Transcript Extractor",
+    "gives": "Extract Loom video transcripts with timestamps, SRT and WebVTT captions, title, creator and duration from public links; MP4 when the owner allows."
+  },
+  "louisiana-contractor-license-lookup": {
+    "title": "Louisiana Contractor License Lookup: LSLBC Status & Contacts",
+    "gives": "Verify Louisiana contractor licenses in the LSLBC registry by number, company, name, phone or city: status, expiration, phone, email."
+  },
+  "lowes-products-scraper": {
+    "title": "Lowe's Price Checker & Scraper - Store Price, Stock, Aisle",
+    "gives": "Check Lowe's prices, store stock, pickup, aisle and UPC for your store by product ID, product link or keyword."
+  },
+  "luxuryestate-scraper": {
+    "title": "LuxuryEstate Scraper — Luxury Property Listings",
+    "gives": "Scrape LuxuryEstate.com search pages: price, location, m², bedrooms, agency, Elite flag and listing URL for luxury property research."
+  },
+  "machinery-trader-scraper": {
+    "title": "Machinery Trader Scraper — Equipment Listings & Prices",
+    "gives": "Scrape Machinery Trader equipment for sale: price, year, make, model, hours, serial number, dealer and phone for buyers and dealers."
+  },
+  "machineryzone-scraper": {
+    "title": "MachineryZone Scraper — Used Heavy Equipment Listings",
+    "gives": "Scrape MachineryZone used heavy equipment listings: make, model, year, hours, price and location for dealers and appraisers."
+  },
+  "machineseeker-scraper": {
+    "title": "Machineseeker Scraper — Used Machinery Listings & Prices",
+    "gives": "Scrape Machineseeker used machinery listings: price, currency, year, condition, manufacturer, model, specifications and images."
+  },
+  "maersk-container-tracking-scraper": {
+    "title": "Maersk Container Tracking — B/L, Status & ETA",
+    "gives": "Track Maersk containers, bills of lading and bookings in bulk. Get status, latest event, vessel, planned events and arrival date (ETA) as JSON."
+  },
+  "magazineluiza-products-scraper": {
+    "title": "Magazine Luiza Price Checker & Product Scraper (Magalu)",
+    "gives": "Check Magazine Luiza (Magalu) prices: price, list price, Pix price, installments, seller, rating, specifications and stock by product code, link, keyword or category."
+  },
+  "maker-electronics-store-scraper": {
+    "title": "Raspberry Pi Stock & Electronics Price Tracker",
+    "gives": "Track Raspberry Pi stock and electronics prices across 19 maker and IoT stores: SparkFun, Seeed Studio, Arduino, The Pi Hut, Pimoroni, Adafruit, DFRobot, Pololu and more. Search by product name or SKU, or paste product URLs. Returns price, stock, SKU, GTIN and variants."
+  },
+  "manga-colorizer": {
+    "title": "Manga Colorizer — AI Comic Page Coloring",
+    "gives": "Colorize black-and-white manga and comic pages with AI while preserving panels, line art, speech bubbles, text, and composition."
+  },
+  "marketwatch-scraper": {
+    "title": "MarketWatch News Scraper — Headlines, Authors & Dates",
+    "gives": "Scrape MarketWatch news from its public feeds into structured records: headlines, descriptions, authors, publish dates, images and URLs."
+  },
+  "massachusetts-construction-license-lookup": {
+    "title": "Massachusetts Construction Supervisor License Lookup (CSL)",
+    "gives": "Look up Massachusetts construction supervisor license (CSL) status, type and expiration by license number or last name."
+  },
+  "medicare-hospital-compare-scraper": {
+    "title": "Medicare Hospital Compare Scraper — CMS Hospital Ratings",
+    "gives": "Export CMS Hospital Compare data for 5,400+ US hospitals: overall star rating, type, ownership, emergency services and address."
+  },
+  "menards-products-scraper": {
+    "title": "Menards Price Checker & Scraper - Store Price, Rebate, Stock",
+    "gives": "Check Menards prices at your store: store price, sale price, units in stock, pickup and delivery by item ID, SKU, product link or keyword. Rebate and value after rebate where Menards shows them; the aisle, if shown, only with an item ID, SKU or link."
+  },
+  "mental-health-professionals-email-scraper": {
+    "title": "Therapist Email List Scraper — Mental Health Professionals",
+    "gives": "Build therapist email lists by specialty and city: published emails, practice names, phone numbers, websites and source pages for psychologists and counselors, plus an address where found. Credentials are not verified."
+  },
+  "mercadolibre-product-seller-scraper": {
+    "title": "MercadoLibre Product & Seller Data Scraper",
+    "gives": "Scrape MercadoLibre products, prices, specifications, images, and public seller profiles for catalog monitoring and market research."
+  },
+  "michigan-contractor-license-lookup": {
+    "title": "Michigan Contractor License Lookup: LARA Status Check",
+    "gives": "Verify Michigan contractor and builder licenses in LARA's public lookup by number, business or name: status, type, issue and expiry dates."
+  },
+  "minnesota-franchise-registrations-scraper": {
+    "title": "Minnesota Franchise Registration Scraper — FDD Search",
+    "gives": "Search Minnesota CARDS franchise registrations and Franchise Disclosure Documents (FDDs) by franchisor: types, dates, file numbers, links."
+  },
+  "momondo-flight-prices-scraper": {
+    "title": "Momondo Flight Prices Scraper — Fares & Airlines",
+    "gives": "Scrape Momondo published flight route deals by airport or city pair: fare, currency, airlines, dates, times, duration, stops, and itinerary links as JSON."
+  },
+  "mood-fabrics-product-scraper": {
+    "title": "Mood Fabrics Product Scraper — Catalog & Fabric Details",
+    "gives": "Scrape public Mood Fabrics products from collection pages, product URLs, and product searches. Returns stable catalog records with prices, availability, images, variants, tags, descriptions, and parsed fabric attributes."
+  },
+  "morningstar-fund-etf-scraper": {
+    "title": "Morningstar Fund & ETF Scraper — Quote Data API",
+    "gives": "Get Morningstar ETF and mutual fund data by ticker: category, star rating, expense ratio, yield, assets and price as JSON."
+  },
+  "mourjan-scraper": {
+    "title": "Mourjan Scraper — UAE Jobs, Property & Car Listings",
+    "gives": "Scrape Mourjan classifieds for UAE jobs, rentals and cars: ad title, description, category, city, publish date and ad URL, plus price and images where the ad shows them. No phone numbers."
+  },
+  "multi-carrier-package-tracking": {
+    "title": "Multi-Carrier Package Tracking — UPS & USPS Status",
+    "gives": "Track mixed lists of up to 25 UPS, USPS and FedEx International Connect numbers. Returns carrier, normalized status, ship date and dated scan events: full history for USPS and FedEx International Connect, status only for UPS. Standard FedEx is not tracked or charged."
+  },
+  "municode-records-scraper": {
+    "title": "Municode Records Scraper",
+    "gives": "Search a city or county's Municode Library for code sections and ordinances, such as zoning or short-term rental rules. Returns source URLs, titles, sections, excerpts and optional code-section full text for legal research and compliance. No minutes or agendas."
+  },
+  "myanimelist-scraper": {
+    "title": "MyAnimeList Scraper: Top Anime & Manga Data API",
+    "gives": "Export MyAnimeList top anime, manga and search results: scores, ranks, members, genres, synopsis and episode counts. No API key."
+  },
+  "nasa-technical-reports-scraper": {
+    "title": "NASA Technical Reports Scraper: NTRS Search & PDF Links",
+    "gives": "Search NASA NTRS technical reports and export titles, abstracts, authors, centers, report and funding numbers, and PDF links."
+  },
+  "nasba-cpa-directory-scraper": {
+    "title": "CPA License Lookup — NASBA CPAverify Scraper",
+    "gives": "Look up CPA licenses in NASBA CPAverify by name, license number and state. Get status, issue and expiration dates and disciplinary notes."
+  },
+  "national-rail-train-ticket-connection-scraper": {
+    "title": "National Rail Tickets Scraper - UK Train Times & Fares",
+    "gives": "Scrape National Rail tickets and UK train times for any GB route: duration, changes, operators and every fare in GBP. Future dates show planned times."
+  },
+  "naukri-jobs-scraper": {
+    "title": "Naukri Jobs Scraper — Batch Search & Dedup",
+    "gives": "Scrape public Naukri jobs across role and location searches. Use for recruiting, salary research, and alerts. Not for candidate profiles, private data, login, or applications. Returns unique jobs with company, location, salary, experience, skills, description, rating, date, and URL."
+  },
+  "nc-licensing-board-general-contractors-scraper": {
+    "title": "NC Contractor License Lookup & Verify — North Carolina",
+    "gives": "Verify North Carolina general contractor licenses in the NCLBGC portal by number, name, qualifier, city or ZIP: status, limitation, qualifiers."
+  },
+  "nevada-contractor-license-lookup": {
+    "title": "Nevada Contractor License Lookup & Check (NSCB)",
+    "gives": "Check Nevada NSCB contractor licenses by number, company or principal: status, expiration, classifications, monetary limit and bonds."
+  },
+  "nj-property-tax-assessment-lookup": {
+    "title": "NJ Property Tax Records — MOD-IV Block & Lot Lookup",
+    "gives": "Look up NJ property tax records by block and lot, address or PAMS PIN. Get assessed values, prior-year tax, deed and last sale from MOD-IV."
+  },
+  "nofluffjobs-scraper": {
+    "title": "NoFluffJobs Scraper — IT Jobs & Salary Data API",
+    "gives": "Export NoFluffJobs job offers with salary ranges per contract, must-have skills, seniority, locations, benefits and recruitment steps."
+  },
+  "ny-business-entity-scraper": {
+    "title": "New York Business Entity Search Scraper — NY DOS",
+    "gives": "Search active New York corporations and LLCs by name, former name or DOS ID, up to 50 at once. Get entity type, filing date, county, agent and recent filings."
+  },
+  "nyc-property-sales-scraper": {
+    "title": "NYC Property Sales Scraper — Rolling Sales Records",
+    "gives": "Export NYC property sales records from the official rolling sales file. Filter by borough, ZIP, neighborhood, price and date."
+  },
+  "nyt-cooking-recipe-scraper": {
+    "title": "NYT Cooking Recipe Scraper & Extractor",
+    "gives": "Extract public NYT Cooking recipes with ingredients, instructions, timing, nutrition, ratings, authors, and source URLs for research and AI workflows."
+  },
+  "offerup-us-marketplace-scraper": {
+    "title": "OfferUp Scraper — US Marketplace Listings & Prices",
+    "gives": "Scrape OfferUp US marketplace listings by keyword or URL: title, price, location, photo and link for resale and price research."
+  },
+  "onthemarket-scraper": {
+    "title": "OnTheMarket Scraper — Listings & Agent Contacts",
+    "gives": "Scrape public OnTheMarket UK sale, rental, new-home, and auction listings for research, comparables, monitoring, and agent leads. Returns one stable record per property with price, address, beds, coordinates, photos, EPC, broadband, and agent contacts. Not for private data."
+  },
+  "open-citations-scraper": {
+    "title": "Citation Count & DOI Citations Scraper — OpenCitations",
+    "gives": "Get citation counts, citing papers, references and metadata by DOI, PMID or OMID from the OpenCitations open index, for bibliometrics."
+  },
+  "open-targets-platform-scraper": {
+    "title": "Open Targets Platform Scraper",
+    "gives": "Search Open Targets for targets, diseases, drugs, variants, studies, credible sets, and API metadata through its public GraphQL API."
+  },
+  "openalex-scholarly-works-scraper": {
+    "title": "OpenAlex Scholarly Works Scraper — Search & Filter",
+    "gives": "Search OpenAlex scholarly works by topic, date, type, citations, author, institution, source, and open-access status. Returns one traceable work record per item for literature reviews and bibliometric research. it does not download full text."
+  },
+  "openchargemap-ev-station-scraper": {
+    "title": "EV Charging Station Locations — OpenChargeMap Scraper",
+    "gives": "Export EV charging station locations from Open Charge Map by country, radius or map box: operator, connectors, power kW and status."
+  },
+  "opentable-scraper": {
+    "title": "OpenTable Scraper & API — Restaurants and Reviews",
+    "gives": "Scrape OpenTable restaurants and diner reviews by city, cuisine or URL: rating, price band, address, phone and online ordering link, plus the website where OpenTable shows one."
+  },
+  "oregon-ccb-contractor-directory-leads-scraper": {
+    "title": "Oregon CCB Contractor License Scraper — Leads & Lookup",
+    "gives": "Export active Oregon CCB contractor licenses by type, city, county or ZIP: license number, phone, address, bond and insurance details."
+  },
+  "ourairports-global-airport-database-scraper": {
+    "title": "Airport Database Scraper — OurAirports IATA, ICAO & Runways",
+    "gives": "Download the OurAirports airport database with IATA and ICAO codes, coordinates, runways, frequencies and navaids, filtered by country."
+  },
+  "pakistan-courier-tracking": {
+    "title": "Pakistan Courier Tracking: TCS, Leopards, PostEx, M&P",
+    "gives": "Track Pakistani parcels in bulk by CN or tracking number on TCS, Leopards, M&P, Trax, Blue-Ex, PostEx, Call Courier, Pakistan Post, DEX and Speedaf. Returns status, delivery time, route and scan history, with the courier detected automatically."
+  },
+  "pest-control-license-scraper": {
+    "title": "Pest Control License Lookup Scraper — Texas Licenses",
+    "gives": "Export pest control license records in bulk: license number, business name, issue and expiry dates from the Texas state report."
+  },
+  "petco-product-scraper": {
+    "title": "Petco Product Scraper — Prices, Autoship & Ratings",
+    "gives": "Track Petco prices with this Petco product scraper: list, sale and autoship prices, ratings, review counts and SKUs for pet brands, sellers and analysts."
+  },
+  "pharmacychecker-scraper": {
+    "title": "PharmacyChecker Scraper — Drug Price Comparison",
+    "gives": "Compare drug prices on PharmacyChecker: international pharmacy offers with unit and package prices, shipping and ships-from country."
+  },
+  "phemex-crypto-tickers-scraper": {
+    "title": "Phemex Crypto Tickers Scraper",
+    "gives": "Scrape public Phemex 24-hour spot and perpetual tickers for market monitoring, quantitative research, dashboards, and AI agents. Returns normalized prices, spreads, 24h change, volume, funding, mark/index price, and open interest. Not for trading or historical data."
+  },
+  "planning-permission-uk-scraper": {
+    "title": "Planning Permission UK Scraper — Applications & Constraints",
+    "gives": "Search UK planning applications and constraints: England's national planning datasets by postcode, UPRN, coordinates or date, plus Cardiff and Northern Ireland council portals by keyword."
+  },
+  "poland-krs-financial-statements-scraper": {
+    "title": "KRS Financial Statements Scraper — Poland Company Filings",
+    "gives": "Get Polish KRS financial statement filings by KRS number: company name, NIP, REGON, document type, reporting period and filing date."
+  },
+  "poland-krz-national-debtor-registry-scraper": {
+    "title": "Poland Debtor Registry Check: KRS Bankruptcy by NIP/KRS",
+    "gives": "Check Polish companies by KRS or NIP for bankruptcy, restructuring, liquidation and enforcement entries in the official KRS extract."
+  },
+  "practo-doctors-scraper": {
+    "title": "Practo Doctors Scraper — India Doctor List & Fees",
+    "gives": "Export Practo doctors for any Indian city and specialty: clinic, address, consultation fee, experience and recommendation %."
+  },
+  "prescription-drug-prices-scraper": {
+    "title": "Prescription Drug Prices Scraper — Cost Plus Drugs & NADAC",
+    "gives": "Look up US prescription drug prices by drug name, strength, form, NDC or treatment category: Cost Plus Drugs per-unit and per-fill prices with fees and stock, plus optional Medicaid NADAC pharmacy acquisition cost per NDC."
+  },
+  "propertyfinder-brokers-emails": {
+    "title": "Property Finder Broker Email Scraper",
+    "gives": "Get public Property Finder broker emails and phone numbers: real estate brokers in Dubai and the UAE, Egypt, Bahrain, Qatar and Saudi Arabia. Returns brokerage name, email, phone, profile URL and market. Brokerages only, no agent contacts."
+  },
+  "propertypal-scraper": {
+    "title": "PropertyPal Real Estate Scraper",
+    "gives": "Scrape property listings, prices, room sizes, EPC ratings, agent details, and coordinates from PropertyPal in Northern Ireland and Ireland."
+  },
+  "psa-population-report-lookup": {
+    "title": "PSA OpenSTAT Population Tables — Philippines Census",
+    "gives": "Find official Philippine Statistics Authority census tables in PSA OpenSTAT: title, table ID, dimensions, update date and link."
+  },
+  "public-storage-unit-prices-scraper": {
+    "title": "Public Storage Prices Scraper — Storage Unit Rates by ZIP",
+    "gives": "Export Public Storage unit prices by ZIP code or city: every available unit size with web rate, in-store rent, promotion, fees, features and units left, plus facility address, phone, coordinates and rating."
+  },
+  "rag-web-browser": {
+    "title": "RAG Chunking Crawler — Web Pages to Text Chunks",
+    "gives": "Crawl public web pages into RAG-ready text chunks with your chunk size and overlap, plus source URL, title and headings."
+  },
+  "rakuten-japan-product-scraper": {
+    "title": "Rakuten Japan Product Scraper",
+    "gives": "Extract public Rakuten Ichiba product listings by keyword or search URL: title, product link, shop name, JPY price, rating, review count, images and shipping label. Search results carry no stock status."
+  },
+  "realestate-au-nz-search": {
+    "title": "NZ Real Estate Scraper — realestate.co.nz Listings",
+    "gives": "Scrape New Zealand real estate listings from realestate.co.nz by region or URL: price, beds, baths, land size, agent and agency."
+  },
+  "realtor-lead-scraper": {
+    "title": "Realtor Leads Scraper — Agent Emails & Phones",
+    "gives": "Find real estate agent and brokerage leads on Google Maps by city and business type. Returns name, category, address, phone, website, rating, social links and the emails found on the business website. Emails are collected, not mailbox-verified."
+  },
+  "reddit-buyer-intent-brand-monitor": {
+    "title": "Reddit Buyer Intent & Brand Monitor",
+    "gives": "Search public Reddit for buyer intent and brand mentions. Return posts with text, subreddit, engagement, matched terms, intent score, signals, source, and URL. Direct Reddit first, with a fallback data route when blocked. No Reddit login or cookies."
+  },
+  "reddit-comment-scraper": {
+    "title": "Reddit Comment Scraper",
+    "gives": "Scrape public Reddit comments from post URLs for research, moderation analysis, and AI-agent workflows. Returns comment text, author, score, timestamps, thread depth, parent IDs, permalinks, and post metadata."
+  },
+  "remax-real-estate-listings-scraper": {
+    "title": "RE/MAX Real Estate Listings Scraper",
+    "gives": "Scrape public RE/MAX search and property pages into structured real estate listings with prices, addresses, beds, baths, area, images, agents, and descriptions. Use it for market research, lead generation, and AI workflows. It does not log in or bypass access challenges."
+  },
+  "revival-animal-health-scraper": {
+    "title": "Revival Animal Health Scraper",
+    "gives": "Extract Revival Animal Health products, prices, availability, brands, images, SKUs and variants for pet supply catalog research and price tracking."
+  },
+  "revzilla-product-scraper": {
+    "title": "RevZilla Scraper — Motorcycle Gear Prices & Stock",
+    "gives": "Scrape RevZilla motorcycle gear prices and stock: SKU variants, part numbers, ratings and images from product or category URLs."
+  },
+  "ricardo-ch-scraper": {
+    "title": "Ricardo.ch Scraper — Listings, Prices & Sellers",
+    "gives": "Scrape public Ricardo.ch listings with prices, auction type, condition, seller ratings, images, shipping, and location. Use for Swiss price monitoring and resale research. Not for login-only or private account data. Returns one flat record per listing. /listing + detailed."
+  },
+  "rightmove-market-intelligence": {
+    "title": "Rightmove Scraper — Sale, Rent & Sold Prices + Yields",
+    "gives": "Scrape Rightmove sale listings, rents and sold house prices for any UK town or postcode, plus a rental-yield report."
+  },
+  "roblox-games-scraper": {
+    "title": "Roblox Game Stats Scraper — Player Counts, Visits & Votes",
+    "gives": "Get live Roblox game stats from game URLs or universe IDs: current player count, visits, favorites, votes, creator and genre."
+  },
+  "rock-and-dirt-scraper": {
+    "title": "Rock & Dirt Scraper — Heavy Equipment Listings & Prices",
+    "gives": "Scrape RockAndDirt.com heavy equipment listings: price, hours, year, make, model, specs, photos and dealer location for sourcing."
+  },
+  "roofing-contractor-lead-scraper": {
+    "title": "Roofing Contractor Lead Scraper — Emails & Phones",
+    "gives": "Find roofing contractor leads in any US city: phone, website, address, rating, public email with a mail check and roofing services."
+  },
+  "row52-scraper": {
+    "title": "Pick-n-Pull Inventory Scraper — Row52 Junkyard Vehicles",
+    "gives": "Export Pick-n-Pull junkyard inventory from Row52: VIN, make, model, yard row, date added, specs, photos and yard locations."
+  },
+  "royal-lepage-canada-scraper": {
+    "title": "Royal LePage Listings Scraper — Canada MLS & Photos",
+    "gives": "Scrape Royal LePage listings across Canada: CAD price, MLS number, address, beds, baths, photos, rooms and brokerage."
+  },
+  "rxlist-drug-information-scraper": {
+    "title": "RxList Drug Information Scraper — Monographs & Side Effects",
+    "gives": "Extract RxList drug monographs as JSON: generic name, drug class, uses, dosage, side effects, interactions and warnings."
+  },
+  "seattle-restaurant-inspections-scraper": {
+    "title": "Seattle & King County Restaurant Inspections Scraper",
+    "gives": "Export King County restaurant inspections for Seattle: scores, results, food safety ratings and RED/BLUE violations from public health data."
+  },
+  "sec-13f-holdings-scraper": {
+    "title": "SEC 13F Holdings Scraper",
+    "gives": "Parse official SEC EDGAR Form 13F information tables into structured institutional holdings records for investment research and AI-agent workflows."
+  },
+  "sec-edgar-scraper": {
+    "title": "SEC EDGAR Scraper — 10-K, 8-K, Form 4 & 13F",
+    "gives": "Scrape official SEC EDGAR 10-K annual reports, 8-K material events, Form 4 insider trading transactions, and 13F institutional holdings with full URLs and CIK lookup."
+  },
+  "sec-form-d-scraper": {
+    "title": "SEC Form D Scraper — Offering Data",
+    "gives": "Scrape SEC EDGAR Form D and Form D/A filings by CIK or keyword: issuer, offering amount, amount sold, investors, exemptions, fund type and related persons, as JSON. No SEC API key needed."
+  },
+  "seeking-alpha-articles-scraper": {
+    "title": "Seeking Alpha Articles Scraper & API — Tickers, Authors",
+    "gives": "Export public Seeking Alpha articles from RSS or URLs: title, author, primary tickers, date, summary bullets and premium flag."
+  },
+  "semantic-scholar-scraper": {
+    "title": "Semantic Scholar Scraper — Papers, Authors & Citations",
+    "gives": "Search Semantic Scholar papers and authors, retrieve abstracts, TLDRs, citation counts, references, citing papers, external IDs, and open-access PDF metadata for literature reviews and AI-agent research workflows. Uses the public Academic Graph API."
+  },
+  "seo-site-checkup": {
+    "title": "SEO Site Checkup — Technical Website Audit",
+    "gives": "Audit public website pages for on-page SEO, technical signals, structured data, social metadata, security headers, and prioritized issues."
+  },
+  "sheffield-pottery-scraper": {
+    "title": "Sheffield Pottery Scraper — Catalog & Prices",
+    "gives": "Scrape public Sheffield Pottery product catalogs with product names, prices, stock, variants, images, categories, and descriptions."
+  },
+  "shiply-com-freight-marketplace-scraper": {
+    "title": "Shiply Freight Marketplace Scraper — Transport Job Listings",
+    "gives": "Collect public Shiply transport job listings from 11 country marketplaces: title, listing ID, URL, thumbnail and urgent flags."
+  },
+  "shipping-location-finder": {
+    "title": "USPS, UPS & FedEx Locations — Shipping Location Finder",
+    "gives": "Find USPS, UPS and FedEx locations near any US ZIP code: address, phone, hours, services, coordinates, distance and carrier page."
+  },
+  "shopify-product-scraper": {
+    "title": "Shopify Product Scraper — Prices, Variants & CSV Export",
+    "gives": "Export Shopify products from any public store: prices, compare-at discounts, variants, SKUs, stock flags, images and ratings."
+  },
+  "shopify-store-scraper": {
+    "title": "Shopify Store Scraper — Products, Contacts & Installed Apps",
+    "gives": "Scrape Shopify stores for products, collections, reviews, merchant emails, social links and installed apps for lead generation."
+  },
+  "sj-train-tickets-connections-scraper": {
+    "title": "SJ Train Tickets and Connections Scraper",
+    "gives": "Scrape public SJ train connections, departure and arrival times, changes, live from-prices, travel classes, train services, numbers, and onboard amenities."
+  },
+  "skool-content-scraper": {
+    "title": "Skool Scraper — Community Posts, Comments & Classroom",
+    "gives": "Scrape public Skool community posts, nested comments and classroom lessons with authors, upvotes and media links. For research and RAG."
+  },
+  "slashdot-scraper": {
+    "title": "Slashdot Scraper — Tech News Stories & Comment Counts",
+    "gives": "Scrape Slashdot tech news stories into JSON: title, source link, topic, department, posted time, comment count and summary."
+  },
+  "smart-article-extractor": {
+    "title": "Article Scraper — Extract Article Text & Metadata",
+    "gives": "Scrape article text and metadata from public URLs: title, author, dates, headings, images, word count and reading time."
+  },
+  "sncf-train-ticket-connection-scraper": {
+    "title": "SNCF Scraper - French Train Schedules & Prices",
+    "gives": "Scrape SNCF Connect train connections, schedules, displayed ticket prices, operators, seat availability hints, and onboard services."
+  },
+  "spx-express-package-tracking-scraper": {
+    "title": "SPX Tracking Scraper — Shopee Express Parcel Status & Events",
+    "gives": "Track SPX Express (Shopee Express) parcels in bulk in the Philippines, Malaysia, Indonesia, Vietnam, Singapore and Brazil: status, delivery time, transit days, failed-attempt reasons and hub events in English. unknown numbers are free. Not for SpeedX or SPX Thailand."
+  },
+  "stack-overflow-questions-scraper": {
+    "title": "Stack Overflow Questions Scraper — Tags, Scores & Views",
+    "gives": "Export Stack Overflow questions by search text, tags or URL with titles, tags, scores, views, answer counts and authors for dev research."
+  },
+  "stepstone-jobs-scraper": {
+    "title": "StepStone Jobs Scraper — Listings & Companies",
+    "gives": "Scrape StepStone job listings with titles, employers, locations, descriptions, employment types, dates, and application links for job research."
+  },
+  "street-easy-scraper": {
+    "title": "StreetEasy Scraper — NYC Apartments for Sale & Rent",
+    "gives": "Scrape StreetEasy sale and rental listings across NYC: address, price or rent, beds, baths, sq ft, neighborhood, brokerage."
+  },
+  "student-com-housing-scraper": {
+    "title": "Student Housing Scraper — Student.com Prices & Reviews",
+    "gives": "Scrape student housing near US universities from Student.com: price with its billing period, type, address, distance, rating, reviews."
+  },
+  "stuller-jewelry-product-scraper": {
+    "title": "Stuller Jewelry Product Scraper — Catalog Specs & Images",
+    "gives": "Extract Stuller jewelry product data from product URLs: item number, metal, stone, weight, specifications, options and images."
+  },
+  "sunbiz-florida-business-scraper": {
+    "title": "Sunbiz Scraper — Florida Business Search & Officers",
+    "gives": "Search Sunbiz Florida business records by name, officer, FEI/EIN, address or ZIP. Get status, filing date, registered agent and officers."
+  },
+  "swappa-listings-scraper": {
+    "title": "Swappa Scraper — Used Phone Prices, Listings & Sellers",
+    "gives": "Scrape Swappa listings for used phones and tech: price, condition, carrier, model, seller rating and location from any listing URL."
+  },
+  "swiss-rentals-scraper": {
+    "title": "Swiss Rentals Scraper — Flatfox Rental Listings",
+    "gives": "Export Flatfox rental listings in Switzerland, newest first or for one town or postal code: rent, price as shown, rooms, living area, address, photos and link. Covers flats, shared rooms, offices, storage and parking. Newhome and Homegate returned nothing in recent runs."
+  },
+  "sysco-food-service-scraper": {
+    "title": "Sysco Products Scraper — Catalog, SUPC Codes & Brands",
+    "gives": "Export Sysco products from the public catalog: SUPC item codes, names, brands, pack sizes and images for sourcing research."
+  },
+  "tabelog-japan-restaurant-scraper": {
+    "title": "Tabelog Japan Restaurant Scraper",
+    "gives": "Scrape public Tabelog Japan restaurant search and detail pages into normalized ratings, prices, address, phone, cuisine, hours, reservation, and map fields. MCP-ready per restaurant."
+  },
+  "target-price-checker-scraper": {
+    "title": "Target Price Checker & Product Scraper",
+    "gives": "Check Target prices, store pickup and delivery stock, UPC, DPCI and ratings by TCIN, link, keyword or category, per store and ZIP."
+  },
+  "tasty-recipe-scraper": {
+    "title": "Tasty Recipe Scraper — Ingredients, Nutrition & Videos",
+    "gives": "Scrape Tasty recipes by URL into JSON: ingredients, steps, cook times, servings, nutrition, rating and video link. For recipe apps."
+  },
+  "tdlr-texas-scraper": {
+    "title": "TDLR License Scraper — Texas Contractor License Lookup",
+    "gives": "Look up Texas TDLR licenses by program, name, city, county or ZIP: license number, class, status and expiration date, plus address, phone and sponsor where TDLR prints them."
+  },
+  "techmeme-scraper": {
+    "title": "Techmeme Scraper — Tech News Headlines, Sources & Links",
+    "gives": "Scrape Techmeme homepage and River stories to JSON: headline, publisher, article URL, summary, image and related coverage links."
+  },
+  "tennessee-contractor-license-lookup": {
+    "title": "Tennessee Contractor License Lookup: TDCI Status & Limits",
+    "gives": "Verify Tennessee contractor licenses in the TDCI registry by company, name or number: status, expiration, classification, monetary limit."
+  },
+  "the-restaurant-warehouse-equipment-scraper": {
+    "title": "Restaurant Equipment Scraper — The Restaurant Warehouse",
+    "gives": "Scrape restaurant equipment from The Restaurant Warehouse: prices, list prices, SKUs, brands, stock and images by category, URL or keyword."
+  },
+  "threads-posts-profiles-search-scraper": {
+    "title": "Threads Scraper — Posts, Profiles & Search, No Login",
+    "gives": "Scrape public Threads posts, profiles, keyword search and user search: text, likes, replies, reposts, media and followers."
+  },
+  "thumbtack-scraper": {
+    "title": "Thumbtack Scraper — Professionals by Service & ZIP",
+    "gives": "Export Thumbtack professionals for any service and US ZIP code: name, profile URL, rating, review count, categories and location."
+  },
+  "tiktok-ads-library-scraper": {
+    "title": "TikTok Ads Library Scraper — Ad Reach, Dates & Creatives",
+    "gives": "Search the TikTok Ads Library by keyword or advertiser. Export reach ranges, first and last shown dates, captions, landing pages and media."
+  },
+  "tiktok-shop-product-scraper": {
+    "title": "TikTok Shop Products Scraper — Prices, Sold Counts & SKUs",
+    "gives": "Export TikTok Shop products and seller stats by keyword, product URL or store, up to 20 at once: price, sold count, rating, followers, SKU stock."
+  },
+  "trade-me-motors-scraper": {
+    "title": "Trade Me Motors Scraper — Cars, Prices & Dealer Data",
+    "gives": "Scrape Trade Me Motors for New Zealand cars, dealer inventory, prices, mileage, photos, and specs without requiring private API keys. Returns normalized vehicle data with pay-per-event pricing."
+  },
+  "tradingview-ideas-scraper": {
+    "title": "TradingView Ideas Scraper",
+    "gives": "Scrape public TradingView ideas from a feed or chart URL: title, analysis text, symbol, Long or Short label, author, boosts, comment count, chart image and link, for market research. No publication time, and hashtags only rarely."
+  },
+  "trenitalia-train-ticket-connection-scraper": {
+    "title": "Trenitalia Train Tickets Scraper - Fares & Timetables",
+    "gives": "Scrape Trenitalia train tickets: Frecciarossa, Intercity and regional connections, timetables, fares by class and seats left."
+  },
+  "tripadvisor-review-hospitality-leads": {
+    "title": "Tripadvisor Review & Hospitality Leads",
+    "gives": "Export Tripadvisor hotels, restaurants and attractions by city search or listing URL: name, type, street address, city, rating, review count, rating breakdown and link, with newest reviews when turned on. No phone, website or email."
+  },
+  "trulia-scraper": {
+    "title": "Trulia Scraper — Property Listings & Details",
+    "gives": "Scrape public Trulia property listings and details: address, price, beds, baths, area, status, MLS, broker, images, coordinates, and source URL."
+  },
+  "truth-social-scraper": {
+    "title": "Truth Social Scraper — Posts, Profiles & Engagement",
+    "gives": "Scrape public Truth Social posts and profiles: text, likes, reposts, replies, media and follower counts, with timeline pagination."
+  },
+  "ucp-profile-validator": {
+    "title": "UCP Profile Validator — Universal Commerce Protocol",
+    "gives": "Validate Universal Commerce Protocol (UCP) profiles from a URL or JSON: official schema, namespaces, JWK safety and remote URLs."
+  },
+  "uk-food-hygiene-ratings-scraper": {
+    "title": "UK Food Hygiene Ratings Scraper — FSA Open Data",
+    "gives": "Check UK food hygiene ratings in bulk from official FSA data: rating, inspection date, address, postcode and council."
+  },
+  "uk-hm-treasury-sanctions-scraper": {
+    "title": "UK Sanctions List Scraper — Names, Aliases, Regimes & Ships",
+    "gives": "Export the official UK Sanctions List (successor to the OFSI list) as JSON: names, aliases, regimes, measures, IDs and ships."
+  },
+  "uk-land-registry-prices-scraper": {
+    "title": "Land Registry Sold Prices Scraper — UK Price Paid Data",
+    "gives": "Get HM Land Registry sold prices for England and Wales by postcode, date, price, type and tenure as clean JSON rows."
+  },
+  "uk-ofsted-inspections-scraper": {
+    "title": "Ofsted Reports Scraper — Ratings, Inspection History & PDFs",
+    "gives": "Scrape Ofsted reports for schools, nurseries and childminders in England: URN, rating, inspection history and PDF links."
+  },
+  "ups-package-tracking-scraper": {
+    "title": "UPS Tracking Scraper — Bulk Package Status Lookup",
+    "gives": "Track up to 25 UPS packages per run on the public UPS tracking page, with no UPS developer account. Returns status, ship date, service, destination and dated scan events per number, plus the delivery estimate when UPS shows one. Numbers with no data are not charged."
+  },
+  "urban-dictionary-definitions-scraper": {
+    "title": "Urban Dictionary API Scraper — Slang Definitions",
+    "gives": "Look up Urban Dictionary slang definitions in bulk: definition, usage example, author, date and source URL for up to 25 terms."
+  },
+  "us-census-bureau-scraper": {
+    "title": "US Census Bureau Data API Scraper",
+    "gives": "Query official US Census Bureau Data API datasets such as ACS and the Decennial Census by year, variables and geography. Returns structured rows with variable values, geography identifiers, the query URL and retrieval time."
+  },
+  "us-foods-catalog-scraper": {
+    "title": "US Foods Catalog Scraper — Product List & Product IDs",
+    "gives": "Export the public US Foods catalog by category: product names, US Foods Product IDs and page URLs for foodservice sourcing lists."
+  },
+  "us-intercity-rail-bus-scraper": {
+    "title": "Greyhound Bus Tickets, Megabus & Amtrak Scraper",
+    "gives": "Compare Greyhound bus tickets and Megabus fares with the Amtrak schedule on US routes: times, transfers, duration and booking links. Greyhound rows add seats left when few remain; Amtrak rows have no fares."
+  },
+  "us-power-outages-by-county-scraper": {
+    "title": "US Power Outage Tracker — Current Outages by County",
+    "gives": "Get current US power outages by county, state and utility: customers affected, outage count, cause, start and estimated restoration. Reporting utilities only."
+  },
+  "usa-data-gov-datasets-scraper": {
+    "title": "US Government Datasets Scraper — Data.gov Catalog & Links",
+    "gives": "Search Data.gov for US government datasets and export titles, publishers, tags, formats and download or API links for analysts."
+  },
+  "usa-scientific-lab-equipment-scraper": {
+    "title": "USA Scientific Lab Equipment Scraper — Prices & Specs",
+    "gives": "Scrape USA Scientific lab supplies and equipment: item numbers, USD web prices, list prices, specs, brands and images for procurement."
+  },
+  "usaspending-awards-scraper": {
+    "title": "USAspending Awards Scraper — Federal Contracts & Grants API",
+    "gives": "Search USAspending federal awards by recipient, agency, state, keyword or amount and export contracts and grants as JSON."
+  },
+  "vestiaire-collective-scraper": {
+    "title": "Vestiaire Collective Scraper",
+    "gives": "Scrape Vestiaire Collective products, prices, brands, conditions, sellers, and images for resale research, monitoring, and market analysis data."
+  },
+  "vettedbiz-franchise-scraper": {
+    "title": "Vetted Biz Franchise Scraper — Franchise Cost & Fee Data",
+    "gives": "Extract franchise cost data from Vetted Biz: franchise fee, investment range, minimum cash, industry and unit count for up to 1,000 brands a run."
+  },
+  "vialibri-books-scraper": {
+    "title": "viaLibri Scraper — Rare & Antiquarian Book Listings, Prices",
+    "gives": "Scrape viaLibri for rare and antiquarian book listings with prices, sellers, marketplaces and condition notes for dealers and collectors."
+  },
+  "vintage-photo-restorer": {
+    "title": "Old Photo Restoration — Restore Old Photos in Bulk",
+    "gives": "Restore old photos in bulk from image URLs: dust and scratch repair, denoising, contrast recovery, before/after previews."
+  },
+  "virginia-contractor-license-lookup": {
+    "title": "Virginia Contractor License Lookup — Class A, B & C Lists",
+    "gives": "Look up Virginia contractor licenses in bulk: export DPOR Class A, B, C and temporary contractors with specialties, expiry dates and emails."
+  },
+  "virginia-dpor-professional-license-scraper": {
+    "title": "DPOR License Lookup — Virginia Professional Licenses",
+    "gives": "Search the Virginia DPOR license lookup by name or license number for professional licenses: board, rank, DBA names, expiration date."
+  },
+  "wallapop-listings-scraper": {
+    "title": "Wallapop Scraper & API — Second-Hand Listings & Prices",
+    "gives": "Scrape Wallapop second-hand listings by keyword, search URL or item URL: title, EUR price, photos, city, category and shipping flag."
+  },
+  "walmart-price-checker-scraper": {
+    "title": "Walmart Price Checker & Product Scraper",
+    "gives": "Check Walmart prices, stock, fulfillment, seller and ratings by item ID, link or keyword on Walmart US, Canada, Mexico, Costa Rica and Bodega Aurrera, per store or ZIP."
+  },
+  "waqi-air-quality-scraper": {
+    "title": "Extract WAQI Air Quality Data with Forecasts",
+    "gives": "Extract real-time WAQI AQI, pollutant readings, weather, station coordinates, attribution, and forecasts for cities, stations, searches, and map bounds."
+  },
+  "washington-contractor-directory-leads-scraper": {
+    "title": "Washington Contractor License Lookup & Leads (L&I)",
+    "gives": "Look up Washington contractor licenses in the L&I registry by name, license or UBI: status, phone, address, owners, bond, insurance."
+  },
+  "washington-state-ev-population-scraper": {
+    "title": "Electric Vehicle Population Data — Washington Registrations",
+    "gives": "Export Washington electric vehicle population data: one row per registered BEV or PHEV with make, model, year, county, city and range."
+  },
+  "we-work-remotely-jobs-scraper": {
+    "title": "We Work Remotely Jobs Scraper — Remote Jobs API",
+    "gives": "Export We Work Remotely jobs to JSON or CSV: title, company, region, skills, category, job type, description and dates."
+  },
+  "webstaurantstore-scraper": {
+    "title": "WebstaurantStore Product Scraper",
+    "gives": "Scrape public WebstaurantStore product pages, search results, and catalog listings for product names, SKUs, brands, prices, availability, ratings, images, and descriptions."
+  },
+  "werk-nl-job-scraper": {
+    "title": "Werk.nl Job Scraper — Vacancies & Contacts",
+    "gives": "Scrape public Werk.nl job vacancies by keyword, location, filters, or detail URL. For Dutch recruitment and labor-market research, not candidate profiles, CV data, or applications. Returns flat job, employer, salary, contact, date, and apply fields."
+  },
+  "whatclinic-clinic-scraper": {
+    "title": "WhatClinic Scraper — Clinic Lists, Reviews and Prices",
+    "gives": "Export WhatClinic clinics for any city: address, ServiceScore, rating, reviews and treatment prices for dental tourism research."
+  },
+  "wildberries-scraper": {
+    "title": "Wildberries API Scraper — Product Cards & Sellers",
+    "gives": "Get Wildberries product cards by ID or URL without a seller API key: name, brand, seller, specs, description and images, plus weekly RUB price history for some products. No current price, stock, rating or review count."
+  },
+  "wisconsin-franchise-search-scraper": {
+    "title": "Wisconsin Franchise Search — DFI Active Registrations",
+    "gives": "Search Wisconsin franchise registrations: export DFI active franchisors with name, status and expiration date, filtered by name."
+  },
+  "wnba-stats-scraper": {
+    "title": "WNBA Stats Scraper",
+    "gives": "Collect structured WNBA scoreboard games, teams, and rosters for sports analytics, dashboards, and AI workflows."
+  },
+  "working-nomads-scraper": {
+    "title": "Working Nomads Remote Jobs Scraper: Category & Tag Filters",
+    "gives": "Export Working Nomads remote jobs from the public feed: title, company, category, tags, location, date, clean description, URL."
+  },
+  "worldwide-dentist-scraper": {
+    "title": "Dentist Leads Scraper — Email List, Phones & Ratings",
+    "gives": "Build a dentist email list from Google Maps: practice name, phone, website, email, address, rating and hours for any city worldwide."
+  },
+  "wuzzuf-jobs-scraper": {
+    "title": "Wuzzuf Jobs Scraper — Egypt Job Listings, Skills & Salary",
+    "gives": "Scrape Wuzzuf jobs in Egypt by keyword: title, company, city, salary, skills, experience and dates. Built for recruiters, HR analysts and job-market research."
+  },
+  "yahoo-finance": {
+    "title": "Yahoo Finance API — Stock Quotes & Historical Data",
+    "gives": "Get Yahoo Finance data by API: stock quotes, historical OHLCV price bars and ticker search for stocks, ETFs, indices and crypto."
+  },
+  "yallamotor-gcc-car-scraper": {
+    "title": "YallaMotor Scraper — Used & New Car Prices, GCC & Egypt",
+    "gives": "Scrape YallaMotor used and new car listings in the UAE, Saudi Arabia, 4 more GCC markets and Egypt: prices, mileage, specs and dealers for market research."
+  },
+  "yandex-maps-reviews-scraper": {
+    "title": "Yandex Maps Reviews Scraper & API",
+    "gives": "Scrape Yandex Maps reviews for any business: rating, full text, date, reviewer, owner response and likes. Yandex reviews API alternative."
+  },
+  "yandex-search-parser": {
+    "title": "Yandex (Яндекс) Search Results Parser",
+    "gives": "Parse public Yandex search results for SEO and market research. Query by keyword or URL and export titles, URLs, snippets, domains, ads, pagination, region, and language metadata."
+  },
+  "yatco-yacht-listing-scraper": {
+    "title": "YATCO Scraper — Yachts for Sale, Prices & Brokers",
+    "gives": "Scrape YATCO yachts for sale: asking price, currency, year, builder, length, location, specs, photo and broker."
+  },
+  "yellow-pages-au-scraper": {
+    "title": "Yellow Pages Australia Scraper — Business Leads",
+    "gives": "Scrape Yellow Pages Australia listings with business names, phones, websites, addresses, categories, ratings, and local lead data."
+  },
+  "yellow-pages-ca-scraper": {
+    "title": "Yellow Pages Canada Scraper — Business Leads & Phones",
+    "gives": "Scrape Yellow Pages Canada for business leads by category and city: name, phone, website, address, postal code and rating."
+  },
+  "yellow-pages-us-scraper": {
+    "title": "Yellow Pages Scraper USA — Business Leads",
+    "gives": "Scrape YellowPages.com US business listings by keyword, city/ZIP, or direct URL. Extract business name, phone, website, address, rating, hours, years in business, BBB rating, and customer reviews for local lead generation."
+  },
+  "yelp-scraper": {
+    "title": "Yelp Business Scraper",
+    "gives": "Build local lead lists from Yelp searches or business URLs: business name and Yelp link for each result, plus phone and address where shown. Ratings, review counts, categories, websites and reviews are not returned, because Yelp refuses those pages."
+  },
+  "youtube-thumbnail-downloader": {
+    "title": "YouTube Thumbnail Downloader — HD Images",
+    "gives": "Download YouTube video thumbnails in available resolutions using video URLs or IDs for content workflows, archives, previews, and automation."
+  },
+  "youtube-transcript-extractor": {
+    "title": "YouTube Transcript Extractor — Manual & Auto Captions",
+    "gives": "Extract YouTube transcripts from video links or IDs: timed segments and full text, manual or auto-generated captions, any language."
+  },
+  "youtube-video-channel-scraper": {
+    "title": "YouTube Scraper — Video Metadata, Channel Stats & Search",
+    "gives": "Scrape YouTube video metadata, channel stats and search results: views, likes, comments, tags, upload dates, subscribers and latest uploads from links, @handles or keywords."
+  },
+  "zameen-com-scraper": {
+    "title": "Zameen.com Scraper — Pakistan Property Listings & Prices",
+    "gives": "Scrape Zameen.com property listings in Pakistan: PKR price, location, beds, baths, marla or kanal area and URL."
+  }
+}

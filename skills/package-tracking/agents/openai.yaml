@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Package tracking"
+  short_description: "Track parcels and containers, and sort out late ones"
+  brand_color: "#F26A21"
+  default_prompt: "Use $package-tracking. Track 1Z999AA10123456784 and tell me when it arrives."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Vehicle and equipment market"
+  short_description: "Used cars, auctions, EV specs and heavy equipment"
+  brand_color: "#F26A21"
+  default_prompt: "Use $used-cars-and-equipment. Is 24,000 dollars a fair price for a 2019 RAV4 with 45,000 miles?"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

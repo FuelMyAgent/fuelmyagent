@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Write this repository's two marketplace files, and versions.json, from the plugins' own manifests.
+"""Write this repository's two marketplace files, and versions.json, from the plugins' own manifests, and build the
+all-in-one plugin `fuelmyagent` at the root of this repository (tools/all_in_one.py).
 
   .claude-plugin/marketplace.json    read by Claude Code, the Claude app and GitHub Copilot CLI
   .agents/plugins/marketplace.json   read by OpenAI Codex
   versions.json                      each plugin's version, so that a release changes this repository too
+  everything else of `fuelmyagent`   see tools/all_in_one.py; its first entry in both marketplace files is "source": "./"
 
 Usage, with the plugin repositories checked out next to this one:
   python3 tools/build.py             write the files
@@ -17,6 +19,7 @@ read the new version there, but the Claude app keeps its copy of a plugin until 
 
 Never rename this repository: the Claude app and Factory Droid show its name as the marketplace's name.
 """
+import importlib.util
 import json
 import sys
 from pathlib import Path
@@ -41,6 +44,14 @@ CLAUDE_APP = "https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2F
 OWNER = {"name": "FuelMyAgent", "email": "info@fuelmyagent.com", "url": "https://fuelmyagent.com"}
 
 
+def all_in_one():
+    """tools/all_in_one.py, loaded by its path: the release script runs this file with python3 -I."""
+    spec = importlib.util.spec_from_file_location("all_in_one", Path(__file__).resolve().parent / "all_in_one.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def load(repo, rel):
     return json.loads((REPOS / repo / rel).read_text(encoding="utf-8"))
 
@@ -50,8 +61,10 @@ def neutral(text):
     return text.replace(", inside Claude", "").replace(" inside Claude", "")
 
 
-def build():
-    claude, codex, versions = [], [], {}
+def build(unified):
+    """unified: the all-in-one plugin's files and its first marketplace entries, from tools/all_in_one.py."""
+    files, info, (claude_first, codex_first) = unified
+    claude, codex, versions = [claude_first], [codex_first], {"fuelmyagent": info["version"]}
     for repo in PLUGINS:
         plugin = load(repo, ".claude-plugin/plugin.json")
         entry = load(repo, ".claude-plugin/marketplace.json")["plugins"][0]
@@ -78,6 +91,7 @@ def build():
             "category": codex_entry["category"],
         })
     return {
+        **files,
         ".claude-plugin/marketplace.json": {
             "name": NAME,
             "description": "All FuelMyAgent plugins: free, open-source plugins that give your AI agent live web data.",
@@ -96,12 +110,22 @@ def build():
 def main():
     check = "--check" in sys.argv[1:]
     problems = []
-    for rel, data in build().items():
-        path, text = ROOT / rel, json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    a = all_in_one()
+    try:
+        files, info = a.generate()
+    except a.Stop as e:
+        sys.exit(f"tools/all_in_one.py stopped: {e}")
+    entries = a.marketplace_entries(info["version"], info["counts"])
+    for line in a.unmade(files, write=not check):  # files of the all-in-one plugin that are no longer made
+        problems.append(line) if check else print("removed", line.split(" is ")[0])
+    for rel, data in build((files, info, entries)).items():
+        text = data if isinstance(data, str) else json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+        path = ROOT / rel
         if path.exists() and path.read_text(encoding="utf-8") == text:
             continue
         if check:
             problems.append(f"{rel} is out of date: run python3 tools/build.py")
+            continue
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
@@ -113,7 +137,9 @@ def main():
             problems.append(f"README.md needs a row with {row}")
     if problems:
         sys.exit("\n".join(problems))
-    print(f"{len(PLUGINS)} plugins, files and README in step")
+    c = info["counts"]
+    print(f"{len(PLUGINS)} plugins and fuelmyagent {info['version']} ({c['skills']} skills, {c['guides']} guides, "
+          f"{c['scrapers']} scrapers): files and README in step")
 
 
 if __name__ == "__main__":

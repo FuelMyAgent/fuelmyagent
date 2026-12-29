@@ -8,6 +8,35 @@
   },
   "plugins": [
     {
+      "name": "fuelmyagent",
+      "displayName": "FuelMyAgent: every job in one plugin",
+      "description": "FuelMyAgent, all in one: package tracking, business leads, competitor ads, product prices, AI visibility, real estate, business verification, jobs, travel fares, used cars, resale prices and live data from other websites, with 359 scrapers in all. One install, one Apify sign-in. Pay per result on Apify.",
+      "source": "./",
+      "category": "productivity",
+      "tags": [
+        "live web data",
+        "web scraping",
+        "all in one",
+        "package tracking",
+        "lead generation",
+        "competitor ads",
+        "price comparison",
+        "ai visibility",
+        "real estate",
+        "job search",
+        "travel",
+        "used cars"
+      ],
+      "homepage": "https://github.com/FuelMyAgent/fuelmyagent#readme",
+      "repository": "https://github.com/FuelMyAgent/fuelmyagent",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
       "name": "trackbuddy-parcel-tracker",
       "displayName": "Package Tracker: DHL, FedEx, UPS & 17TRACK",
       "description": "Package Tracker: DHL, FedEx, UPS, Aramex, Amazon Shipping, GOFO, SPX, Pakistani couriers and 1,000+ more via 17TRACK, plus Maersk containers. Pay per record on Apify.",

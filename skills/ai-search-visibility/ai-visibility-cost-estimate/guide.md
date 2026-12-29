@@ -1,0 +1,20 @@
+# AI visibility cost estimate
+
+Prices are in `ai-visibility-check/references/actor-contracts.md` (FREE-tier Apify Store prices, verified 2026-12-11). Use that file as the single source; do not quote other numbers.
+
+The paid Actors priced here are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
+
+## How billing works (explain in two or three sentences when asked)
+
+The guide is free. Each Actor is a pay-per-event Actor on Apify Store, billed to the user's own Apify account: one event per result row (a prompt checked on one engine, an AI answer, a page audited, a store audited, a Google query, a Reddit post) plus a small start event per run. The rank tracker has two optional add-on events per check, citation extraction and sentiment. The AI model usage behind the checks is included in the event price, so the user needs no AI accounts. Checks that fail are not charged. Free Apify accounts include monthly usage credit; paid plans get tiered discounts of up to 20 percent.
+
+## Estimate
+
+1. Work out the units: prompts × engines for the rank tracker; prompts × assistants for raw answers; pages for each page auditor; stores for the agentic commerce audit; queries for Google; posts for Reddit.
+2. Cost per Actor = runs × start fee + units × per-unit price. The rank tracker's per-check price depends on the depth: USD 0.060 mention-only, USD 0.110 with citation extraction, and USD 0.050 more for each check that mentions the brand when sentiment is on. FuelMyAgent sends both add-ons off unless the user asked for citations or sentiment.
+3. Total = sum. Present a small table (Actor, units, per unit, subtotal) and the total as "about USD X". Mention that failed checks and unreachable pages are not charged.
+4. Reference figures: quick look (one prompt, four engines) USD 0.25, or USD 0.07 on one engine; standard visibility check (10 prompts, 4 engines, mention-only) USD 2.41; full check with citations and the GEO score USD 4.41, up to USD 6.41 with sentiment; 30 raw answers (10 prompts on ChatGPT, Gemini and Google AI Mode) USD 0.22; 10-page content plus readiness audit USD 1.01; agentic commerce audit USD 0.03 for one store and USD 0.41 for 20; 25 Google queries USD 0.13; 50 Reddit posts USD 0.26.
+5. Cheaper options when asked: fewer engines (ChatGPT and Perplexity only halves the cost), 5 prompts for a first pass, the one-prompt quick look for a yes/no answer, mention-only instead of the full check when citations are not needed, raw answers at USD 0.007 each when the user wants to read answers rather than score them, readiness auditor alone for technical questions.
+6. Add the rough time: the rank tracker runs four checks at a time, so 40 checks take a few minutes; raw answers take 12 to 40 seconds each from Google AI Mode, up to 2 minutes from Gemini and up to 6 minutes from ChatGPT; a page audit about 10 seconds; a store audit 10 to 15 seconds; up to a minute per Google query; under 2 minutes for a Reddit run. Runs for different Actors happen in parallel.
+
+Do not run any Actor from this guide. If the user then says to go ahead, hand over to `ai-visibility-check/guide.md`, `geo-site-audit/guide.md` or `ai-overview-check/guide.md`.

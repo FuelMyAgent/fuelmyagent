@@ -1,0 +1,332 @@
+# Things people ask for that FuelMyAgent has no scraper for, written to skills/live-web-data/catalog/not-covered.md, so
+# that the AI tells the user plainly instead of starting a scraper that does not fit.
+#
+# id        a short name
+# kinds     the kinds of data this gap is about (keys of kinds.toml); ["*"] = every kind
+# words     what people ask for, in their words
+# exact     optional: more ways people ask for it
+# sites     websites we do not read. The build stops if a scraper card names one of them.
+# say       one honest sentence
+# instead   optional: what we have instead, as a sentence. "skill <guide>" becomes a link to that guide.
+# scrapers  optional: scrapers that are a real substitute
+
+[[gap]]
+id = "weather"
+kinds = ["news-events", "travel", "government"]
+words = ["weather", "rain forecast", "temperature forecast", "snow forecast", "tide times", "tide table", "wind forecast", "pollen forecast"]
+sites = ["weather.com", "AccuWeather", "Met Office", "Weather Underground"]
+say = "FuelMyAgent has no scraper for weather, tides, wind or pollen forecasts."
+instead = "waqi-air-quality-scraper gives air quality with the current temperature, humidity, pressure and wind its stations report, and optional air quality forecasts; gdacs-disaster-alerts-scraper gives earthquake, flood and storm alerts."
+scrapers = ["waqi-air-quality-scraper", "gdacs-disaster-alerts-scraper"]
+
+[[gap]]
+id = "flight-status"
+kinds = ["travel", "news-events"]
+words = ["flight status", "flight tracking", "flight tracker", "flight arrival", "flight delay", "live flight", "departure board"]
+sites = ["FlightAware", "Flightradar24"]
+say = "FuelMyAgent has no scraper for live flight status, delays or arrivals."
+instead = "For flight fares there are google-flights-scraper-api and momondo-flight-prices-scraper (skill fare-compare)."
+
+[[gap]]
+id = "movies"
+kinds = ["entertainment"]
+words = ["movie rating", "film rating", "movie review", "film review", "box office", "movie cast", "television show rating", "tv show ratings"]
+sites = ["IMDb", "Rotten Tomatoes", "Letterboxd", "Metacritic"]
+say = "FuelMyAgent has no scraper for films, TV shows or their ratings."
+
+[[gap]]
+id = "streaming"
+kinds = ["entertainment", "product"]
+words = ["streaming service", "streaming catalog", "streaming releases", "streaming series", "netflix", "tv series"]
+sites = ["Netflix", "Disney+", "Prime Video", "Hulu", "HBO Max", "JustWatch"]
+say = "FuelMyAgent has no scraper for streaming services or what they show."
+
+[[gap]]
+id = "music"
+kinds = ["entertainment"]
+words = ["music chart", "song chart", "song ranking", "music streams", "album chart", "spotify", "playlist"]
+sites = ["Spotify", "Billboard", "Apple Music", "SoundCloud", "Last.fm"]
+say = "FuelMyAgent has no scraper for music charts, songs or playlists."
+
+[[gap]]
+id = "podcasts"
+kinds = ["entertainment", "social-media"]
+words = ["podcast", "podcast episode", "podcast chart"]
+sites = ["Apple Podcasts", "Podchaser"]
+say = "FuelMyAgent has no scraper for podcasts."
+
+[[gap]]
+id = "lottery"
+kinds = ["entertainment", "news-events", "government"]
+words = ["lottery", "lottery result", "lotto", "powerball", "jackpot"]
+sites = ["Powerball", "National Lottery"]
+say = "FuelMyAgent has no scraper for lottery numbers or results."
+
+[[gap]]
+id = "betting"
+kinds = ["entertainment", "finance"]
+words = ["betting odds", "bookmaker odds", "odds comparison"]
+sites = ["Bet365", "Oddschecker", "DraftKings", "FanDuel"]
+say = "FuelMyAgent has no scraper for betting odds."
+instead = "For match results and fixtures there is flashscore-match-results-scraper."
+
+[[gap]]
+id = "fuel-prices"
+kinds = ["product", "vehicle", "local-business", "travel", "government"]
+words = ["petrol price", "gas price", "gas station price", "fuel price", "diesel price", "gasoline price"]
+sites = ["GasBuddy", "PetrolPrices"]
+say = "FuelMyAgent has no scraper for petrol, diesel or gas station prices."
+
+[[gap]]
+id = "holiday-rentals"
+kinds = ["travel", "property"]
+words = ["holiday rental", "vacation rental", "airbnb", "short term rental", "holiday home"]
+sites = ["Airbnb", "Vrbo", "HomeAway"]
+say = "FuelMyAgent has no scraper for Airbnb, Vrbo or other holiday rentals."
+instead = "For hostels there is hostelz-hostel-listings-scraper, and for hotel ratings tripadvisor-review-hospitality-leads (skill stay-finder); neither gives holiday rentals."
+
+[[gap]]
+id = "hotel-prices"
+kinds = ["travel", "local-business"]
+words = ["hotel room price", "hotel price", "hotel rate", "hotel availability", "hotel booking"]
+sites = ["Booking.com", "Expedia", "Hotels.com", "Agoda", "Trivago"]
+say = "FuelMyAgent has no scraper for hotel room prices or availability."
+instead = "Hotel ratings and reviews come from tripadvisor-review-hospitality-leads, and hostel prices from hostelz-hostel-listings-scraper (skill stay-finder)."
+scrapers = ["tripadvisor-review-hospitality-leads", "hostelz-hostel-listings-scraper"]
+
+[[gap]]
+id = "zillow"
+kinds = ["property"]
+words = ["zestimate", "zillow"]
+sites = ["Zillow", "Redfin"]
+say = "No FuelMyAgent scraper reads Zillow or Redfin."
+instead = "US homes for sale come from Trulia, Compass, HAR (Texas) and other sites in the skill property-search."
+scrapers = ["trulia-scraper", "compass-scraper"]
+
+[[gap]]
+id = "indeed"
+kinds = ["job"]
+words = ["indeed", "ziprecruiter"]
+sites = ["Indeed", "ZipRecruiter", "Monster", "SimplyHired", "CareerBuilder"]
+say = "No FuelMyAgent scraper reads Indeed, ZipRecruiter or Monster."
+instead = "Jobs come from Glassdoor, Dice and other boards in the skill job-search."
+scrapers = ["glassdoor-jobs-scraper", "dice-jobs-scraper"]
+
+[[gap]]
+id = "visa"
+kinds = ["government", "travel"]
+words = ["visa", "visa rule", "visa requirement", "immigration rule", "entry requirement", "passport requirement", "work permit rule"]
+sites = ["VisaHQ", "iVisa"]
+say = "FuelMyAgent has no scraper for visa or immigration rules."
+
+[[gap]]
+id = "booking"
+kinds = ["travel", "local-business", "entertainment", "news-events"]
+words = ["book table", "table reservation", "book ticket", "buy ticket", "book flight", "book hotel", "book room", "book appointment"]
+say = "FuelMyAgent scrapers only read public pages: none books, reserves or buys anything."
+instead = "They can find options, for example restaurants with opentable-scraper or fares with the skill fare-compare, so that the user books them."
+
+[[gap]]
+id = "sending"
+kinds = ["contact", "social-media"]
+words = ["send email", "send message", "send sms", "send newsletter", "email campaign"]
+say = "FuelMyAgent scrapers only read public pages: none sends email or messages, or posts anything."
+instead = "email-address-validator checks addresses without sending mail."
+
+[[gap]]
+id = "twitter"
+kinds = ["social-media", "opinion", "news-events", "contact"]
+words = ["tweet", "twitter", "x post"]
+sites = ["Twitter", "X.com", "x.com"]
+say = "No FuelMyAgent scraper reads X (Twitter)."
+instead = "Public posts come from Threads (threads-posts-profiles-search-scraper), Truth Social (truth-social-scraper) and Reddit (skill social-content-research)."
+
+[[gap]]
+id = "tiktok-videos"
+kinds = ["social-media", "opinion", "entertainment"]
+words = ["tiktok video", "tiktok creator", "tiktok follower", "tiktok view", "tiktok trend"]
+say = "FuelMyAgent has no scraper for TikTok videos or creator figures."
+instead = "For TikTok there are tiktok-ads-library-scraper (ads) and tiktok-shop-product-scraper (shop products), and for short videos instagram-trending-reels-research-scraper."
+
+[[gap]]
+id = "messaging-groups"
+kinds = ["social-media", "opinion", "news-events"]
+words = ["telegram", "whatsapp", "discord", "telegram channel", "discord server"]
+sites = ["Telegram", "WhatsApp", "Discord", "Signal"]
+say = "FuelMyAgent has no scraper for Telegram, WhatsApp or Discord."
+
+[[gap]]
+id = "pinterest"
+kinds = ["social-media", "search-ai"]
+words = ["pinterest", "pinterest pin"]
+sites = ["Pinterest"]
+say = "No FuelMyAgent scraper reads Pinterest."
+
+[[gap]]
+id = "people"
+kinds = ["*"]
+words = ["home address", "private address", "personal phone", "criminal record", "arrest record", "whereabouts", "people search engine", "person background check"]
+sites = ["Whitepages", "Spokeo", "TruePeopleSearch", "BeenVerified"]
+exact = ["person phone", "person phone number", "private phone", "private phone number"]
+say = "FuelMyAgent does not look up private people: no home addresses, phone numbers, whereabouts or criminal records."
+instead = "Business listings and public licenses of businesses and licensed professionals are covered (topics business-leads and business-verification)."
+
+[[gap]]
+id = "rides"
+kinds = ["travel", "local-business"]
+words = ["uber", "lyft", "taxi fare", "ride price", "ride share", "taxi price"]
+sites = ["Uber", "Lyft", "Bolt", "Careem"]
+say = "FuelMyAgent has no scraper for taxi or ride-hailing prices."
+instead = "For trains, buses and flights there is the skill fare-compare."
+
+[[gap]]
+id = "horoscope"
+kinds = ["entertainment", "news-events"]
+words = ["horoscope", "astrology", "zodiac"]
+say = "FuelMyAgent has no scraper for horoscopes."
+
+[[gap]]
+id = "patents"
+kinds = ["company-check", "government", "education-research"]
+words = ["patent", "patent search", "trademark search", "trademark"]
+sites = ["Google Patents", "USPTO", "Espacenet", "WIPO"]
+say = "FuelMyAgent has no scraper for patents or trademarks."
+instead = "For research papers there are google-scholar-scraper, semantic-scholar-scraper and openalex-scholarly-works-scraper."
+
+[[gap]]
+id = "etsy"
+kinds = ["product", "supplier"]
+words = ["etsy"]
+sites = ["Etsy"]
+say = "No FuelMyAgent scraper reads Etsy."
+instead = "Other marketplaces are in the skill product-research (Amazon, eBay, Walmart and more)."
+
+[[gap]]
+id = "facebook-marketplace"
+kinds = ["product", "vehicle", "property"]
+words = ["facebook marketplace"]
+sites = ["Facebook Marketplace"]
+say = "No FuelMyAgent scraper reads Facebook Marketplace."
+instead = "For local second-hand listings in the US there are craigslist-scraper and offerup-us-marketplace-scraper (skill classifieds-search)."
+scrapers = ["craigslist-scraper", "offerup-us-marketplace-scraper"]
+
+[[gap]]
+id = "supermarkets"
+kinds = ["product"]
+words = ["supermarket price", "grocery price", "grocery delivery", "supermarket offer"]
+sites = ["Tesco", "Sainsbury's", "Aldi", "Lidl", "Kroger", "Costco", "Instacart", "Carrefour", "Asda"]
+say = "No FuelMyAgent scraper reads supermarkets such as Tesco, Aldi, Kroger or Costco."
+instead = "Walmart (walmart-price-checker-scraper) and Target (target-price-checker-scraper) sell groceries too."
+scrapers = ["walmart-price-checker-scraper", "target-price-checker-scraper"]
+
+[[gap]]
+id = "home-stores"
+kinds = ["product"]
+words = ["home depot", "ikea", "wayfair"]
+sites = ["Home Depot", "IKEA", "Wayfair"]
+say = "No FuelMyAgent scraper reads Home Depot, IKEA or Wayfair."
+instead = "For home improvement prices there are lowes-products-scraper and menards-products-scraper."
+scrapers = ["lowes-products-scraper", "menards-products-scraper"]
+
+[[gap]]
+id = "beauty-stores"
+kinds = ["product"]
+words = ["sephora", "ulta"]
+sites = ["Sephora", "Ulta", "Boots"]
+say = "No FuelMyAgent scraper reads beauty stores such as Sephora or Ulta."
+instead = "Amazon, Walmart and Target carry beauty products (skill price-check)."
+
+[[gap]]
+id = "video-games"
+kinds = ["entertainment", "software"]
+words = ["steam game", "steam sale", "playstation store", "video game price", "video game deal"]
+sites = ["Steam", "Epic Games", "PlayStation Store", "Xbox Store", "Nintendo eShop"]
+say = "FuelMyAgent has no scraper for game stores such as Steam or the PlayStation Store."
+instead = "Boxed games and consoles are sold at Amazon, Best Buy, Walmart and Target (skill price-check); Roblox games come from roblox-games-scraper."
+
+[[gap]]
+id = "cinema"
+kinds = ["entertainment", "local-business", "news-events", "travel"]
+words = ["cinema showtime", "movie showtime", "movie ticket", "cinema ticket", "film screening"]
+sites = ["Fandango", "AMC Theatres", "Odeon", "Cineworld"]
+say = "FuelMyAgent has no scraper for cinema showtimes or tickets."
+instead = "For local events there are eventbrite-event-scraper and google-events (skill activity-finder)."
+
+[[gap]]
+id = "concert-tickets"
+kinds = ["entertainment", "news-events", "product", "travel"]
+words = ["concert ticket", "event ticket", "ticket resale", "stadium ticket"]
+sites = ["Ticketmaster", "StubHub", "SeatGeek", "Viagogo", "Live Nation"]
+say = "FuelMyAgent has no scraper for Ticketmaster, StubHub or other ticket sellers."
+instead = "Events and their dates come from eventbrite-event-scraper and google-events (skill activity-finder)."
+scrapers = ["eventbrite-event-scraper", "google-events"]
+
+[[gap]]
+id = "wikipedia"
+kinds = ["education-research", "entertainment"]
+words = ["wikipedia", "encyclopedia"]
+sites = ["Wikipedia", "Wikidata"]
+say = "FuelMyAgent has no scraper for Wikipedia."
+instead = "Read the page with your own web search, or turn one public page into a table with ai-web-extractor."
+
+[[gap]]
+id = "seo-metrics"
+kinds = ["search-ai", "software", "company-check"]
+words = ["backlink", "search volume", "domain authority", "whois", "domain owner", "website traffic"]
+sites = ["Ahrefs", "Semrush", "Moz", "Similarweb"]
+say = "FuelMyAgent has no scraper for backlinks, keyword search volumes, website traffic, domain authority or WHOIS records."
+instead = "seo-site-checkup audits pages, bing-search-results-scraper and yandex-search-parser give search results, and google-trends-api gives relative search interest."
+
+[[gap]]
+id = "review-sites"
+kinds = ["opinion", "company-check", "software"]
+words = ["trustpilot", "trustpilot review", "g2 review", "capterra review"]
+sites = ["Trustpilot", "G2", "Capterra", "Sitejabber"]
+say = "No FuelMyAgent scraper reads Trustpilot, G2 or Capterra."
+instead = "App reviews come from apple-app-store-review-intelligence and google-play-reviews-scraper, business complaints from bbb-business-scraper, and software alternatives from alternativeto-scraper."
+
+[[gap]]
+id = "traffic"
+kinds = ["travel", "news-events", "government", "local-business"]
+words = ["road traffic", "traffic jam", "road closure", "parking availability", "live traffic", "traffic condition"]
+sites = ["Waze", "INRIX"]
+say = "FuelMyAgent has no scraper for road traffic, road closures or parking."
+
+[[gap]]
+id = "energy-prices"
+kinds = ["product", "local-business", "government"]
+words = ["electricity price", "electricity tariff", "energy tariff", "gas tariff"]
+say = "FuelMyAgent has no scraper for electricity or gas tariffs."
+instead = "For US economic series, including energy price indexes, there is fred-economic-data-scraper."
+scrapers = ["fred-economic-data-scraper"]
+
+[[gap]]
+id = "insurance-quotes"
+kinds = ["finance", "vehicle", "health", "product", "property", "travel"]
+words = ["car insurance", "insurance quote", "home insurance", "life insurance", "travel insurance"]
+sites = ["Compare the Market", "GoCompare", "Policygenius"]
+say = "FuelMyAgent has no scraper for insurance quotes."
+instead = "US health insurance plans on HealthCare.gov come from healthcare-gov-plan-scraper."
+scrapers = ["healthcare-gov-plan-scraper"]
+
+[[gap]]
+id = "india-trains"
+kinds = ["travel"]
+words = ["irctc", "indian railway", "indian train"]
+sites = ["IRCTC", "Indian Railways", "RailYatri"]
+say = "FuelMyAgent has no scraper for trains in India."
+
+[[gap]]
+id = "translation"
+kinds = ["convert"]
+words = ["translate", "translation", "language translation"]
+sites = ["Google Translate", "DeepL"]
+say = "FuelMyAgent has no translation scraper: translate with your own knowledge."
+
+[[gap]]
+id = "amazon-reviews"
+kinds = ["opinion"]
+words = ["amazon review", "amazon customer review", "amazon review text"]
+say = "FuelMyAgent has no scraper for the review texts of Amazon products."
+instead = "amazon-product-offers-bestsellers-scraper gives product details, offers, sellers and best-seller ranks; aliexpress-products-reviews-sellers gives AliExpress reviews."
+scrapers = ["amazon-product-offers-bestsellers-scraper", "aliexpress-products-reviews-sellers"]

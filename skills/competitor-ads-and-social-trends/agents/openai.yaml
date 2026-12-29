@@ -1,0 +1,14 @@
+# Made by tools/all_in_one.py from tools/all-in-one/jobs.toml; edit it there.
+interface:
+  display_name: "Social media and ad research"
+  short_description: "Competitor ads, social trends and customer voice"
+  brand_color: "#F26A21"
+  default_prompt: "Use $competitor-ads-and-social-trends. What ads is Notion running on Meta and LinkedIn right now?"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fuelmyagent"
+      description: "Apify's hosted MCP server: runs FuelMyAgent's scrapers on your Apify account (sign in with Apify)"
+      transport: "streamable_http"
+      url: "https://mcp.apify.com/?tools=call-actor,fetch-actor-details"

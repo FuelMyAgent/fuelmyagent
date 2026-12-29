@@ -1,0 +1,13 @@
+# Scrapers that appear in no text and no catalog of this plugin. One name per line.
+# The build stops when a card, a text or a catalog line names one of them.
+ai-image-watermark-remover
+facebook-events-scraper
+gofundme-scraper
+gsc-ga4-clarity-mcp-server
+harris-county-court-records
+home-assistant-mcp-server
+normalize-australian-vehicle-data
+redfin-export-parser
+skillshare-course-scraper
+weather-mcp-server
+weedmaps-scraper

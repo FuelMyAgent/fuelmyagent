@@ -1,0 +1,206 @@
+# The 12 skills of the all-in-one plugin: one [[job]] per single FuelMyAgent plugin, and [catalog] for the skill that
+# finds any of our scrapers. tools/all_in_one.py reads this file.
+#
+# name         the skill's name and folder. It must not be the name of a guide or of a single plugin's command.
+# title        the heading of the skill
+# repo         the single plugin the guides come from
+# short        a few words for the list of skills in live-web-data and the README
+# covers       one sentence on what the job covers, for the Codex interface
+# ask          an example question
+# description  what makes an agent open the skill: 350 characters at most (all 12 together 4,200), main use first,
+#              no colon followed by a space, no line breaks
+# guides       one row per skill of that plugin, in the order shown: its name, then "When the user wants ..."
+
+[[job]]
+name = "package-tracking"
+title = "Package tracking"
+repo = "trackbuddy-parcel-tracker"
+short = "Track parcels and containers, and sort out late ones"
+covers = "Track parcels from DHL, FedEx, UPS, Amazon Shipping, Maersk and 1,000+ carriers via 17TRACK, and flag the late ones in a whole list"
+ask = "Track 1Z999AA10123456784 and tell me when it arrives."
+description = '''Track parcels, orders and sea containers by number, and sort out late or lost ones, with DHL, FedEx, UPS, Amazon Shipping, Maersk, postal parcels and 1,000+ carriers. Use instead of a web search for "where is my package", customs holds or the nearest drop-off point. Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["track-package", "The status, history or delivery date of one or a few tracking numbers, from any carrier"],
+  ["bulk-tracking-report", "A list, CSV or order export checked at once, with late and failed parcels first"],
+  ["track-container", "A Maersk container, bill of lading or booking"],
+  ["delivery-exceptions", "Help with a late, held, failed or returned parcel: what to do, what to write, how to claim"],
+  ["find-shipping-location", "A USPS, UPS or FedEx counter, drop-off or pickup point near a US ZIP code"],
+  ["tracking-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "local-business-leads"
+title = "Business leads"
+repo = "local-business-leads"
+short = "Local business lists with phones, sites and emails"
+covers = "Build lead lists for any business type in any city, with phones, websites, ratings and, for five niches, business emails"
+ask = "Find 20 dentists in Denver with phone, website and rating."
+description = '''Find businesses of any type in any place with phone, website, address, rating and often email, clean a lead list, or check if a company is trustworthy. Use instead of a web search for "find leads", "dentists in Denver", "list of plumbers", "is this company legit". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["find-business-leads", "A list of businesses of one type in a place, with contact details"],
+  ["lead-list-cleanup", "A list they already have cleaned, merged, deduplicated, email-checked or made ready for a CRM"],
+  ["business-trust-check", "To know whether a business is reputable: BBB profile, complaints, Google Maps and Yelp ratings"],
+  ["leads-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "competitor-ads-and-social-trends"
+title = "Social media and ad research"
+repo = "social-media-ad-research"
+short = "Competitor ads, social trends and customer voice"
+covers = "See what a brand advertises on Meta, TikTok, LinkedIn and Google, what trends on YouTube and Reels, and what Reddit says"
+ask = "What ads is Notion running on Meta and LinkedIn right now?"
+description = '''See which ads a brand runs on Meta, TikTok, LinkedIn and Google, what gets attention on YouTube, Reels, Threads and Reddit, and what customers say in their own words. Use instead of a web search for "competitor ads", "ad library", "trending videos", "video transcript". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["competitor-ad-research", "The ads a brand or niche runs on Meta, TikTok, LinkedIn or Google"],
+  ["social-content-research", "What gets attention on YouTube, Reels, Threads, LinkedIn, Reddit or in the news, channel numbers, or a link-in-bio page"],
+  ["audience-insights", "What people say about a product or problem in their own words, or the transcript of a video"],
+  ["social-research-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "product-prices-and-suppliers"
+title = "E-commerce product research"
+repo = "ecommerce-product-research"
+short = "Prices, best sellers, store audits and suppliers"
+covers = "Find where a product is cheapest across Amazon, Walmart, Target, eBay and Google Shopping, audit a Shopify store, find Alibaba suppliers"
+ask = "Where is the Sony WH-1000XM5 cheapest right now, and is it in stock?"
+description = '''Compare prices, sellers and stock across Amazon, Walmart, Target, eBay, Google Shopping and more, find best sellers, audit a Shopify store or find Alibaba suppliers. Use instead of a web search for "where is it cheapest", "price check", "winning products", "find suppliers". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["price-check", "Where one product is cheapest now, who sells it, and whether it is in stock"],
+  ["product-research", "Products for a keyword or category, best sellers, or a marketplace comparison"],
+  ["competitor-store-audit", "The catalog, prices, sales, apps or best sellers of one Shopify, TikTok Shop or Amazon store"],
+  ["product-sourcing", "Suppliers, wholesale prices and margins from Alibaba and AliExpress"],
+  ["ecommerce-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "ai-search-visibility"
+title = "AI visibility and GEO audit"
+repo = "ai-visibility-geo-audit"
+short = "See if AI assistants mention your brand, and fix it"
+covers = "See whether ChatGPT, Gemini, Perplexity and Claude mention your brand, which sources they cite instead, and what to fix"
+ask = "Does ChatGPT mention my brand when people ask for the best tools in my category?"
+description = '''Check whether ChatGPT, Gemini, Perplexity and Claude mention a brand, which sources they cite, and whether a site is ready for AI search. Use instead of a web search for "does ChatGPT mention my brand", "AI visibility", "GEO audit", "AI Overview". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["ai-visibility-check", "Whether AI assistants mention, rank and cite a brand, or what they answer to a question"],
+  ["ai-overview-check", "Which Google searches show an AI Overview, what Google AI Mode answers, or buyer questions on Reddit"],
+  ["geo-site-audit", "A page, site or store checked for AI search and AI shopping agents, with a list of fixes"],
+  ["ai-visibility-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "homes-and-property-data"
+title = "Real estate research"
+repo = "real-estate-research"
+short = "Homes, sold prices, records and neighborhoods"
+covers = "Find homes for sale and to rent in 11 countries, check sold prices and comps, pull property records, get US neighborhood reports"
+ask = "Find 3-bed homes under 500,000 dollars in Austin, TX and compare the price per square foot."
+description = '''Find homes and commercial property for sale or rent in the US, Europe, Australia, New Zealand, the UAE and Pakistan, and check sold prices, property records, neighborhoods and agents. Use instead of a web search for "houses for sale in", "what is my house worth", "is this area safe". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["property-search", "Homes or commercial property for sale or to rent"],
+  ["sold-price-check", "What homes sold for, comparable sales, whether an asking price is fair, or rental yield"],
+  ["property-records", "Assessed value, parcel, tax, deed or building-permit records for a US address"],
+  ["neighborhood-report", "Crime, schools, air quality, internet providers and census figures for a US place"],
+  ["agent-broker-leads", "Real estate agents, agencies or brokers with contact details"],
+  ["real-estate-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "license-and-company-checks"
+title = "Business verification"
+repo = "business-verification"
+short = "Licenses, company records and UK sanctions"
+covers = "Check contractor and professional licenses, company registry records and UK sanctions, and build due-diligence reports from public records"
+ask = "Is this contractor licensed in California? License 1000001."
+description = '''Check contractor and professional licenses, company registrations, filings and UK sanctions in public records, or run a full vendor check. Use instead of a web search for "is this contractor licensed", "is this LLC active", "vet this company". Not for screening people. Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["contractor-license-check", "A contractor's state license, bond, insurance and discipline"],
+  ["professional-license-check", "A licensed professional or regulated business, such as a CPA, broker, nurse, trucking company or daycare"],
+  ["company-records-check", "A company's registration, officers, filings, nonprofit status or insolvency entries"],
+  ["sanctions-screening", "A company, person or ship checked against the UK Sanctions List"],
+  ["vendor-due-diligence", "One report on a vendor or contractor that combines these checks"],
+  ["business-verification-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "jobs-and-salaries"
+title = "Job market research"
+repo = "job-market-research"
+short = "Open jobs, company hiring and pay ranges"
+covers = "Search jobs on 13 boards, see what a company is hiring for, benchmark pay, send job digests"
+ask = "Find 20 remote Python jobs posted this week, with pay where it is published."
+description = '''Search open jobs on 13 job boards, see who is hiring, compare pay for a role or re-run a saved job search. Use instead of a web search for "find jobs", "remote Python jobs", "is Stripe hiring", "salary range for", "is this offer fair". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["job-search", "Open jobs by role, place or remote"],
+  ["company-hiring-check", "What one company is hiring for, its pay ranges and its rating as an employer"],
+  ["salary-research", "Pay for a role in a place, whether an offer is fair, or which skills are in demand"],
+  ["job-alert-digest", "A saved job search that is run again later and shows only what is new"],
+  ["skills-to-learn", "Courses for the skills a role asks for"],
+  ["job-market-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "travel-fares-and-trips"
+title = "Travel fares and trips"
+repo = "travel-fare-finder"
+short = "Train, bus and flight fares, and whole trip plans"
+covers = "Compare train, bus and flight fares, find the cheapest day and plan trips. Never books"
+ask = "Compare train and bus from Berlin to Munich next Friday."
+description = '''Compare train, bus and flight fares, find the cheapest day, and plan trips with hostels, restaurants, events, hikes and EV chargers. Use instead of a web search for "train or bus from Berlin to Munich", "flights to", "where to eat in". Never books. Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["fare-compare", "Train, bus and flight fares for a route and date"],
+  ["flexible-dates", "The cheapest day to travel on a route"],
+  ["stay-finder", "Hostels, or hotels by rating"],
+  ["restaurant-finder", "Places to eat"],
+  ["activity-finder", "Events, hikes and attractions"],
+  ["ev-charging-check", "EV chargers near a stop or along a route"],
+  ["trip-planner", "A whole trip in one plan"],
+  ["travel-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "used-cars-and-equipment"
+title = "Vehicle and equipment market"
+repo = "vehicle-equipment-market"
+short = "Used cars, auctions, EV specs and heavy equipment"
+covers = "Search used cars in the US, Europe, New Zealand and the Gulf, check a fair price, follow auctions, price heavy equipment. Never bids or buys"
+ask = "Is 24,000 dollars a fair price for a 2019 RAV4 with 45,000 miles?"
+description = '''Find used cars, car auctions, junkyard cars, EV specs and heavy equipment, and check if a price is fair against similar listings. Use instead of a web search for "used RAV4 near", "is this a fair price", "Copart", "used excavators". Never bids or buys. Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["used-car-search", "Cars for sale by make, model and place"],
+  ["fair-price-check", "Whether the price of a car or machine is fair against comparable listings"],
+  ["car-auctions", "Lots and results on Cars & Bids, Bring a Trailer and Copart"],
+  ["salvage-yard-search", "A car at a self-service junkyard to pull parts from"],
+  ["ev-specs", "Range, charging, battery and list prices of electric cars compared"],
+  ["equipment-prices", "Heavy equipment and machines for sale or at auction, or Caterpillar specs"],
+  ["listing-watch", "A saved search that is run again later and shows only what changed"],
+  ["vehicle-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[[job]]
+name = "second-hand-and-resale"
+title = "Resale and classifieds"
+repo = "resale-classifieds"
+short = "Second-hand listings and resale prices"
+covers = "Search second-hand listings in eight countries, compare used phone prices, check resale and collectibles prices. Never buys, bids or contacts sellers"
+ask = "What should I ask for a used Herman Miller Aeron in Seattle?"
+description = '''Search second-hand listings on Craigslist, OfferUp, Kijiji, Gumtree and more, and see what used phones, designer items, antiques and rare books sell for. Use instead of a web search for "used desk in Seattle", "what should I ask for my", "estate sales". Never buys or contacts sellers. Runs paid FuelMyAgent scrapers on the user's Apify account.'''
+guides = [
+  ["classifieds-search", "Used items for sale on local classifieds"],
+  ["resale-price-check", "What an item sells for second-hand, or whether a price is fair"],
+  ["used-device-prices", "Used phone prices by model and condition"],
+  ["fashion-resale", "Resale prices of designer clothes, shoes, bags and streetwear"],
+  ["collectibles-auctions", "Art, antiques, jewelry, watches and coins at auction, and past results"],
+  ["rare-book-search", "First editions, signed and out-of-print books"],
+  ["estate-sale-finder", "Estate, moving and garage sales in US cities"],
+  ["resale-watch", "A saved search that is run again later and shows only what changed"],
+  ["resale-cost-estimate", "The cost on Apify before anything runs"],
+]
+
+[catalog]
+name = "live-web-data"
+title = "Live web data from any source"
+short = "Any other website or public source"
+ask = "Get the newest 50 reviews of my app on Google Play."
+description = '''Get live rows from 359 FuelMyAgent scrapers for any other website or public source, such as news, reviews, apps, recipes, finance, government, health, research and sports. Use instead of a web search for current lists, prices or records, and when the user names FuelMyAgent or asks what it can do. Runs paid scrapers on the user's Apify account.'''
