@@ -22,7 +22,7 @@ Read before the first call in a conversation: `fair-price-check/references/price
 
 3. **Build each input** from the contracts, with the search field and the cap always sent; filter on the site and paste the URL when a contract has no input for a needed filter.
 
-4. **Estimate the cost** with `used-car-search/references/price-table.md` (runs × start fee + rows × price per row). A US car check (CARFAX 40, CarMax 20) is about USD 0.71; a European one about USD 0.17; Trade Me about USD 0.26; YallaMotor about USD 0.16; adding 20 Cars & Bids auctions about USD 0.61; a US equipment check (Rock & Dirt 40) about USD 0.41.
+4. **Estimate the cost** with `used-car-search/references/price-table.md` (runs × start fee + rows × price per row). A US car check (CARFAX 40, CarMax 20) is about USD 0.71; a European one about USD 0.12; Trade Me about USD 0.26; YallaMotor about USD 0.16; adding 20 Cars & Bids auctions about USD 0.61; a US equipment check (Rock & Dirt 40) about USD 0.41.
 
 5. **Ask before the first paid run.** List every planned run with its rows and cost and the total, that they are paid Actors published by FuelMyAgent on Apify, billed to the user's Apify account, for example: "This runs two paid Actors published by FuelMyAgent on Apify: CARFAX, 40 RAV4 listings near 10001 (about USD 0.41), and CarMax, 20 RAV4 listings (about USD 0.30); about USD 0.71 in all, billed to your Apify account. Go ahead?" Wait for a yes. A request for a price check is not a yes. The yes covers exactly the runs listed, up to that total; ask again for anything more, and before any run above USD 0.50 that was not in the list. If the user declines, do not run anything.
 

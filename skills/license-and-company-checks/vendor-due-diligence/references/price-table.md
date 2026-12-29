@@ -1,8 +1,8 @@
 # Price table
 
-This is the only price list for this topic. Every skill works out costs from this file. Paths in this file are relative to the skill folder. The prices are Apify Store pay-per-event prices on the FREE tier, read from each Actor's live listing on 2026-12-17 and compared again on 2026-12-24, with no change. Paid Apify plans pay the same or less: up to about 20 percent less on the top tiers for most Actors, about a third less for Florida DBPR and Minnesota franchises, up to 40 to 60 percent less for NASBA, Colorado and Connecticut, and only about 12 percent less for FMCSA. All Actors belong to Apify user `muhammadafzal`.
+This is the only price list for this topic. Every skill works out costs from this file. Paths in this file are relative to the skill folder. The prices are Apify Store pay-per-event prices on the FREE tier, read from each Actor's live listing on 2026-12-29. Paid Apify plans pay the same or less: up to about 20 percent less on the top tiers for most Actors, about a third less for Florida DBPR and Minnesota franchises, up to 40 to 60 percent less for NASBA, Colorado and Connecticut, and only about 12 percent less for FMCSA. All Actors belong to Apify user `muhammadafzal`.
 
-A record is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's default memory: one event for every Actor below except `az-roc-contractor-license-scraper` (2 GB, two events) and `sec-form-d-scraper` (4 GB, four events); `minnesota-franchise-registrations-scraper` has no start event. The start fee column below is the total per run, with those extra events already included. A lookup that finds nothing normally charges only the start fee. Not documented either way: whether the Impressum Actor bills the empty record it writes for a site without a legal notice, and whether Arizona rows removed by its status and classification filters are billed.
+A record is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's default memory: one event for every Actor below except `sec-form-d-scraper` (4 GB, four events); `minnesota-franchise-registrations-scraper` has no start event. The start fee column below is the total per run, with those extra events already included. A lookup that finds nothing normally charges only the start fee. Not documented either way: whether the Impressum Actor bills the empty record it writes for a site without a legal notice, and whether Arizona rows removed by its status and classification filters are billed.
 
 Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those are Apify's internal platform usage, not what the run is billed at, so never report them as the cost.
 
@@ -10,7 +10,7 @@ Always estimate as **runs × start fee + records × price per record**. A run re
 
 | Actor (tool slug) | Source | Charged per | Price per record | Start fee per run | Result cap field (default) | Example |
 |---|---|---|---|---|---|---|
-| `az-roc-contractor-license-scraper` | Arizona Registrar of Contractors | license | **USD 0.134377** | USD 0.012502 | `maxResults` (100) | 1 license: about USD 0.15 |
+| `az-roc-contractor-license-scraper` | Arizona Registrar of Contractors | license | **USD 0.134377** | USD 0.006251 | `maxResults` (100) | 1 license: about USD 0.14 |
 | `cslb-california-scraper` | California Contractors State License Board | license | USD 0.025001 | USD 0.006251 | `maxResults` (100) | 1 license: about USD 0.03 |
 | `colorado-contractor-leads` | Colorado DORA (electrical and plumbing contractors) | license | USD 0.01 | USD 0.005 | `maxResults` (25) | 1 license: about USD 0.02 |
 | `connecticut-contractor-directory-leads-scraper` | Connecticut DCP eLicense | credential | USD 0.0009 | USD 0.005 | `maxResults` (25) | 3 credentials: about USD 0.01 |
@@ -65,7 +65,7 @@ Always estimate as **runs × start fee + records × price per record**. A run re
 
 ## Typical checks
 
-- One contractor license on most state boards: about USD 0.01 to 0.03. Arizona: about USD 0.15 a license.
+- One contractor license on most state boards: about USD 0.01 to 0.03. Arizona: about USD 0.14 a license.
 - Several Virginia licenses: one run for every 10 numbers, because DPOR refuses longer runs. 25 licenses in 3 runs: about USD 0.17.
 - One professional license (CPA, broker, California or Illinois board, daycare, cannabis license, USDOT number): about USD 0.01 to 0.04.
 - One company record (state registry, SEC, nonprofit, KRS): about USD 0.01 to 0.06.
