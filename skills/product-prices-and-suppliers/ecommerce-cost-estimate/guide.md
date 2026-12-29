@@ -1,6 +1,6 @@
 # E-commerce research cost estimate
 
-Prices are in `product-research/references/actor-contracts.md` (FREE-tier Apify Store prices, verified 2026-12-11). Use that file as the only source; do not quote other numbers.
+Prices are in `product-research/references/actor-contracts.md` (FREE-tier Apify Store prices, verified 2026-12-29). Use that file as the only source; do not quote other numbers.
 
 The paid Actors priced here are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -25,7 +25,7 @@ The guide is free. Each source is a pay-per-event Actor on Apify Store, billed t
 | MercadoLibre | USD 0.025 | none | USD 0.083 |
 | Magazine Luiza | USD 0.002 | USD 0.0015 per product page | USD 0.005 |
 | Rakuten Japan | USD 0.005 | none | USD 0.006 |
-| Daraz | USD 0.0056 | none | USD 0.006 |
+| Daraz | USD 0.0015 | none | USD 0.005 |
 | Wildberries | USD 0.005 | none | USD 0.006 |
 | AliExpress | USD 0.004 per product, review or seller row | none | USD 0.005 |
 | Alibaba | USD 0.0025 | USD 0.002 per product page | USD 0.005 |
@@ -35,7 +35,7 @@ The guide is free. Each source is a pay-per-event Actor on Apify Store, billed t
 1. Turn the request into runs with the routing in `product-research/guide.md`, `price-check/guide.md`, `competitor-store-audit/guide.md` or `product-sourcing/guide.md`: one run per marketplace (several keywords, IDs or stores fit in one run), one per Amazon mode, and one per store number at Lowe's or Menards.
 2. Cost per Actor = runs × start fee + rows × per-row price + extra fees.
 3. Present a small table (Source, rows, runs, per row, subtotal) and the total as "about USD X". Say that the real charge is lower when a search returns fewer rows than requested.
-4. Reference figures: 20 products on each of Amazon, Walmart, Target, eBay, Google Shopping and TikTok Shop about USD 0.67; a typical single-product price check about USD 0.38; a 100-product Shopify audit with apps about USD 0.52; a default sourcing check (20 each from Alibaba, AliExpress, Amazon and Google Shopping) about USD 0.30; a weekly price monitor of 50 products on Amazon and Walmart by ID about USD 0.26 per week; 10 MercadoLibre products about USD 0.33; 20 search rows at one Lowe's or Menards store about USD 0.045 each, and 10 product pages about USD 0.055 at Lowe's or USD 0.06 at Menards; 20 Magazine Luiza search rows about USD 0.045; 20 Rakuten or Wildberries products about USD 0.11; 10 Daraz products about USD 0.06.
+4. Reference figures: 20 products on each of Amazon, Walmart, Target, eBay, Google Shopping and TikTok Shop about USD 0.67; a typical single-product price check about USD 0.38; a 100-product Shopify audit with apps about USD 0.52; a default sourcing check (20 each from Alibaba, AliExpress, Amazon and Google Shopping) about USD 0.30; a weekly price monitor of 50 products on Amazon and Walmart by ID about USD 0.26 per week; 10 MercadoLibre products about USD 0.33; 20 search rows at one Lowe's or Menards store about USD 0.045 each, and 10 product pages about USD 0.055 at Lowe's or USD 0.06 at Menards; 20 Magazine Luiza search rows about USD 0.045; 20 Rakuten or Wildberries products about USD 0.11; 10 Daraz products about USD 0.02.
 5. Add the rough time: seconds for Amazon, Walmart, Google Shopping, TikTok Shop, Lazada, Magazine Luiza and Wildberries; a minute or two for an eBay or Lowe's run; up to a minute or so per Target product page; half a minute to three minutes per Alibaba search; 60 to 100 seconds per MercadoLibre product; Shopify with reviews about 15 seconds per product; Daraz 5 to 45 seconds per product link.
 
 Do not run any Actor from this guide. If the user then says to go ahead, hand over to the matching skill.
