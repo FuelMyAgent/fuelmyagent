@@ -2,6 +2,10 @@
 
 The all-in-one plugin `fuelmyagent`. Each version names the single plugins it was made from.
 
+## 1.0.6
+
+Made from trackbuddy-parcel-tracker 1.3.8, local-business-leads 1.3.7, social-media-ad-research 1.1.4, ecommerce-product-research 1.2.6, ai-visibility-geo-audit 1.3.4, real-estate-research 1.0.3, business-verification 1.0.5, job-market-research 1.0.3, travel-fare-finder 1.0.4, vehicle-equipment-market 1.0.4, resale-classifieds 1.0.3.
+
 ## 1.0.5
 
 Made from trackbuddy-parcel-tracker 1.3.8, local-business-leads 1.3.7, social-media-ad-research 1.1.4, ecommerce-product-research 1.2.5, ai-visibility-geo-audit 1.3.4, real-estate-research 1.0.3, business-verification 1.0.5, job-market-research 1.0.3, travel-fare-finder 1.0.4, vehicle-equipment-market 1.0.4, resale-classifieds 1.0.3.

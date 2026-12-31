@@ -25,14 +25,14 @@ Input (one `mode` per run; each mode reads only its own list):
   "mode": "search",
   "searchQueries": ["espresso machine"],
   "marketplace": "com",
-  "sortBy": "featured",
   "minPrice": 100,
   "maxPrice": 600,
   "maxPages": 1,
   "maxResults": 20
 }
 ```
-- `mode`: `search` (`searchQueries`, up to 50 keywords; `sortBy`: `featured` | `price_low_to_high` | `price_high_to_low` | `average_review` | `most_recent` | `bestsellers`; optional `minPrice`, `maxPrice`), `product` (`asins` or `productUrls`, up to 500), `offers` (`asins`: every seller's offer), `sellers` (`sellerIds` starting with `A` or seller page links), `bestsellers` (`categoryIds` such as `172282` or a Best Sellers link; 50 per page, `maxPages: 2` for the top 100).
+- `mode`: `search` (`searchQueries`, up to 50 keywords; optional `minPrice`, `maxPrice`), `product` (`asins` or `productUrls`, up to 500), `offers` (`asins`: every seller's offer), `sellers` (`sellerIds` starting with `A` or seller page links), `bestsellers` (`categoryIds` such as `172282` or a Best Sellers link; 50 per page, `maxPages: 2` for the top 100).
+- `sortBy` (search only, optional): leave it out, and Amazon puts the closest match first. With any value (`featured` | `price_low_to_high` | `price_high_to_low` | `average_review` | `most_recent` | `bestsellers`) it lists other products first, so never send it to find one product.
 - `marketplace`: `com`, `ca`, `com.mx`, `com.br`, `co.uk`, `ie`, `de`, `fr`, `it`, `es`, `nl`, `com.be`, `se`, `pl`, `com.tr`, `ae`, `sa`, `eg`, `in`, `co.jp`, `sg`, `com.au`, `co.za`. Links always use their own storefront.
 - `postalCode`: optional buyer location for local price, stock and delivery (`10001` on amazon.com). `currency`: optional display currency the storefront offers (for example `EUR` on amazon.co.uk); leave it out for the storefront's own currency. `maxPages`: 1 to 20 pages per input (search 20 to 80 products per page, offers 10 per page).
 
