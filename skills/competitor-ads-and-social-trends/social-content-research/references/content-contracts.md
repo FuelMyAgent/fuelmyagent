@@ -9,7 +9,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 ## Shared rules
 
 - Always set the Actor's result cap (`maxResults`, `maxResultsPerQuery`, `maxPostsPerCompany`, `maxComments`, `maxProfiles`) to what the user asked for, never leave the default.
-- Always compute a cost from the prices in this file. A run response or summary record can include usage, credit or cost fields (`usageTotalUsd`, `estimatedResultCostUsd`, `providerCredits`); those are internal figures, not what the user is billed, so never report them as the cost.
+- Always compute a cost from the prices in this file. A run response or summary record can include usage, credit or cost fields (`usageTotalUsd`, `estimatedResultCostUsd`, `providerCredits`); those depend on the account or are internal figures, so never report them as the cost.
 - Inputs that return nothing (a video without captions, a missing channel) are not charged; the summary record lists them.
 - Counts such as likes, views and followers can arrive as numbers or numeric strings; convert before sorting or adding.
 

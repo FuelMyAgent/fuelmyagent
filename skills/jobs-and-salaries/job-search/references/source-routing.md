@@ -1,6 +1,6 @@
 # Source routing
 
-Pick the Actor from the country and the need with the first matching row. "Actor" names the tool on Apify. Prices are in `job-search/references/price-table.md`; inputs in `job-search/references/job-board-contracts.md`, `company-hiring-check/references/company-contracts.md` and `skills-to-learn/references/course-contract.md`. Paths in this file are relative to the skill folder.
+Pick the Actor from the country and the need with the first matching row. "Actor" names the scraper to run with `call-actor`. Prices are in `job-search/references/price-table.md`; inputs in `job-search/references/job-board-contracts.md`, `company-hiring-check/references/company-contracts.md` and `skills-to-learn/references/course-contract.md`. Paths in this file are relative to the skill folder.
 
 ## Jobs by role and place
 

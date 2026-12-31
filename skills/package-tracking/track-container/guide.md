@@ -1,6 +1,6 @@
 # Track a Maersk container
 
-You track Maersk ocean shipments by running the `maersk-container-tracking-scraper` Actor on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You track Maersk ocean shipments by running the `maersk-container-tracking-scraper` Actor on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -24,7 +24,7 @@ Read the Maersk section of `track-package/references/actor-contracts.md` before 
 
 One table: Number, Type (container, B/L or booking), Status (Maersk's event name), Latest event (local time, location, terminal, vessel and voyage), Next planned event (with its estimated time), Route (origin → destination), Arrival date, Notes. Put delayed and cancelled shipments first. For a bill of lading with several containers, add one sub-row per container with its type and latest event.
 
-Then one line: "Apify cost: about USD X for N shipments in M runs, billed to your Apify account." Work it out as runs × USD 0.005 + shipments found × USD 0.008. Never quote the usage or cost figures that a run response carries: they are Apify's internal platform usage, not what the lookup is billed at.
+Then one line: "Apify cost: about USD X for N shipments in M runs, billed to your Apify account." Work it out as runs × USD 0.005 + shipments found × USD 0.008. Never quote the usage or cost figures that a run response carries: they depend on the account and its plan.
 
 Rules:
 - `arrivalDate` and every planned event are Maersk's estimates; call them "estimated" until the event has happened.

@@ -50,6 +50,7 @@ claude plugin install fuelmyagent@fuelmyagent
 1. [Add FuelMyAgent to Claude](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=fuelmyagent), or press **Add** beside a single plugin in [the table below](#plugins). Claude's **Add marketplace** window comes up with the address filled in.
 2. Press **Sync**.
 3. Choose the plugin and press **Add**.
+4. Add the FuelMyAgent connector once. In the Claude app, open **Customize > Connectors**, choose **Add custom connector**, name it `FuelMyAgent` and paste `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`. On a Team or Enterprise plan, an owner adds it once for the organization in **Organization settings > Connectors**, and each member then presses **Connect**. That one connector serves `fuelmyagent` and every single plugin, and Apify's own connector can stay on beside it.
 
 To do it by hand, open **Customize > Plugins**, choose **Add > Add marketplace > Add from a repository** and enter `FuelMyAgent/fuelmyagent`.
 
@@ -146,7 +147,7 @@ Connect the plugin's server. Your browser opens, and you sign in to Apify there.
 | Agent | Connect the server |
 |---|---|
 | Claude Code | run `/mcp`, choose `fuelmyagent`, then **Authenticate** |
-| Claude app | open the plugin's **Connectors** tab |
+| Claude app | open **Customize > Connectors**, choose the FuelMyAgent connector and press **Connect** |
 | OpenAI Codex | `codex mcp login fuelmyagent` |
 | GitHub Copilot CLI | run `/mcp auth fuelmyagent` in a session |
 | Gemini CLI and Qwen Code | run `/mcp auth fuelmyagent` in a session |
@@ -200,7 +201,7 @@ A scraper run costs money on your Apify account, a web search does not. Your AI 
 
 - The plugins are free. The scraper runs are paid: each run is billed to your own Apify account, and FuelMyAgent, which publishes the scrapers on Apify, is paid for every run.
 - Before the first run of a scraper, your AI reads its live price. When all runs for a request together can cost more than USD 0.50, it shows the steps with the total and waits for your yes. Every run gets a spending limit, and Apify stops charging there.
-- The skills run only FuelMyAgent's own scrapers. They never run Actors of other publishers.
+- The plugin's connection can start any Actor on Apify. The skills tell your AI to run only FuelMyAgent's own scrapers, never Actors of other publishers.
 - The prices of each job: the "Pricing" part of each single plugin's README, linked in [the table above](#plugins).
 
 ## Data and privacy

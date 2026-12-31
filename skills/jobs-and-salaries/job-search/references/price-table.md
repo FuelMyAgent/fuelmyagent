@@ -4,7 +4,7 @@ This is the only price list for this topic. Every skill works out costs from thi
 
 A row is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's memory (one event at the default memory for every Actor here). The start fee column is the total per run at the default memory. For `werk-nl-job-scraper` and `naukri-jobs-scraper` the default memory is not published; live runs on 2026-12-17 ran at 1 GB, so one start event. Rows are charged only when written, so a search that finds nothing charges only the start fee.
 
-Always estimate as **runs × start fee + rows × price per row**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those are Apify's internal platform usage, not what the run is billed at, so never report them as the cost.
+Always estimate as **runs × start fee + rows × price per row**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those depend on the account and its plan, so never report them as the cost.
 
 ## Job boards
 

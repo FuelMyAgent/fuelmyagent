@@ -1,6 +1,6 @@
 # Audience insights
 
-You mine public conversations by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Match tools on the start of the Actor slug: `reddit-buyer-intent` (Reddit search), `reddit-comment` (comments of given posts), `youtube-video-channel` (find videos), `youtube-transcript` (transcripts of given videos), `threads-posts` (Threads search and replies). Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You mine public conversations by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool: `reddit-buyer-intent-brand-monitor` (Reddit search), `reddit-comment-scraper` (comments of given posts), `youtube-video-channel-scraper` (find videos), `youtube-transcript-extractor` (transcripts of given videos) and `threads-posts-profiles-search-scraper` (Threads search and replies).
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -40,7 +40,7 @@ Quote content, not people: do not show Reddit or Threads usernames unless the us
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A video has no transcript: the transcript record lists it as `noCaptions` or `languageNotAvailable`, and it is not charged. Name the videos skipped; offer another language with `language` or `captionSource: "autoOnly"`.
 - Reddit search returns off-topic posts: drop them, say how many, and refine the phrases or add `subreddits`.
 - Few comments: the posts were small. Say so and offer more posts or a wider `timeframe`.

@@ -1,6 +1,6 @@
 # Neighborhood report
 
-You collect neighborhood data with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You collect neighborhood data with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. Most of the underlying sources (FBI Crime Data Explorer, GreatSchools, AQICN, the Census Bureau) can be browsed free by hand.
 
@@ -58,7 +58,7 @@ Then the cost line: "Apify cost: about USD X for N records in M runs, billed to 
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Air quality returns a Shanghai row: `locations` was empty or coordinates were sent, and the Actor fell back to its default. Leave the row out (it was charged) and do not rerun by coordinates.
 - Air quality by city name returns no row: aqicn.org has no page for that city while the publisher's WAQI token is unset. Say no current reading is available; do not retry.
 - FBI rows are all for California: `stateCode` was missing. Rerun with the right state after the user agrees.

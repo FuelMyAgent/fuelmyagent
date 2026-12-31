@@ -1,6 +1,6 @@
 # Social content research
 
-You research public social content by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You research public social content by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -13,13 +13,13 @@ Read `social-content-research/references/content-contracts.md` for the exact inp
 2. **Route** with the contracts file:
    - topic on YouTube: video Actor with `searchQueries`, `sortBy: "view_count"` for "most viewed", `uploadDate` for "recent";
    - YouTube creators or competitors: video Actor with `channelHandles` and `latestVideos` (subscriber, view and upload figures, newest uploads);
-   - what a video says: transcript Actor (hand over to the `audience-insights/guide.md` guide for analysis across several videos);
+   - what a video says: transcript Actor (hand over to the `audience-insight-research/guide.md` guide for analysis across several videos);
    - Instagram: trending Reels sample only. It cannot search Instagram or read an account; say so before running when the user asks for a specific account or hashtag, and offer the trending sample with `captionContains` as a filter;
    - Threads: `mode: "search"` for a topic, `posts` for an account's recent posts, `profiles` for account stats, `post` with `includeReplies` for one post's replies;
    - LinkedIn: the company posts Actor with `companyUrls`, for what one or more companies post on their own pages (up to 20 companies in one run). It takes company page links (`https://www.linkedin.com/company/<slug>/`) only: no topic search, no personal profiles, and no likes or comments on the rows. Use the link the user gives or the page of a well-known brand, and say which page you used. For a company's paid posts, use the `competitor-ad-research/guide.md` guide;
    - news: the Google News Actor with `searchQueries` (a brand name in quotes, or topic words) and always a `timePeriod` (`7d` for "this week", `30d` by default), for press coverage of a brand, a competitor or a topic. One run per brand keeps the counts even;
    - link-in-bio pages: the link-in-bio Actor with `startUrls`, for what a creator or brand links to from Linktree, Beacons, Komi and eight similar sites, their other social accounts, and the email or phone the page itself publishes. It has no search: use the links the user gives, or a link-in-bio link found in a YouTube channel row's `links[]` or a Threads profile row's `bioLinks[]`;
-   - Reddit: the search Actor with `sort: "relevance"` and a `timeframe`; read comments only when the user asks what people say (then use `audience-insights/guide.md`).
+   - Reddit: the search Actor with `sort: "relevance"` and a `timeframe`; read comments only when the user asks what people say (then use `audience-insight-research/guide.md`).
 
 3. **Estimate the cost** with the price table in the contracts file. If the estimate is USD 0.50 or less, run now and report the cost afterwards. Above USD 0.50, show the estimate as one line and run only after the user agrees.
 
@@ -35,7 +35,7 @@ Read `social-content-research/references/content-contracts.md` for the exact inp
 
 One table per platform, up to 15 rows in chat: YouTube (Title, Channel, Views, Published, Length, Link), channels (Channel, Subscribers, Videos, Total views, Joined, Country, Link), Instagram (Caption start, Creator, Plays, Likes, Comments, Published, Link), Threads (Text start, Account, Likes, Replies, Reposts, Published, Link), LinkedIn (Text start, Company, Published, Link), Reddit (Title, Subreddit, Upvotes, Comments, Posted, Link), Google News (Headline, Publisher, Published, Link), link-in-bio pages (Creator, Site, Links, Social accounts, Published email, Link). Then "Patterns": three to six observations tied to the rows, and two to five content ideas built on them. Then one line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account", worked out from the price table (runs × start fee + charged rows × per-row price). Never quote the usage, credit or cost figures that a run response or record carries.
 
-Offer the next step: transcripts or comments to learn what the audience says (`audience-insights/guide.md`), the competitor's ads (`competitor-ad-research/guide.md`), or a CSV of all rows.
+Offer the next step: transcripts or comments to learn what the audience says (`audience-insight-research/guide.md`), the competitor's ads (`competitor-ad-research/guide.md`), or a CSV of all rows.
 
 ## Responsible use
 
@@ -43,7 +43,7 @@ Everything here is public content. Show account names for creators, brands and c
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - YouTube search rows have `null` likes or exact dates: those fields come only from a video's own page. Run the video Actor with `videoUrls` for the top results if they matter.
 - Instagram returns fewer Reels than asked with `captionContains`: the filter applies to a trending sample; report the count, then offer `batches: 3` or dropping the filter.
 - Threads `EMPTY`: the account is private or has no recent public posts, or the search window has nothing; say which, from the record.

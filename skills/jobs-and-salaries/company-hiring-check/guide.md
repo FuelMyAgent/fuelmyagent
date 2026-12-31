@@ -1,6 +1,6 @@
 # Company hiring check
 
-You look at one company as an employer: what it is hiring for and how it rates, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You look at one company as an employer: what it is hiring for and how it rates, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also open the company's careers page, Glassdoor or Blind by hand, without Apify.
 
@@ -57,7 +57,7 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A board run returns no jobs: the token may be wrong, the board may redirect to the company's own site, or the company has no open roles. Say which is likely, do not guess another token, and ask the user for the careers page link.
 - Rows from Anthropic's or Ashby's own board, or Microsoft on Blind: the company field was not sent and the Actor used its default. Leave those rows out and tell the user the run was charged.
 - Greenhouse stops at about 125 to 240 jobs or lists skipped jobs in `SUMMARY`: Greenhouse limited the requests; skipped jobs were not charged. Report the count and offer a listings-only run (`includeDescription: false`) for the full count; that mode returns titles and links only, with no location, department or dates to group by.

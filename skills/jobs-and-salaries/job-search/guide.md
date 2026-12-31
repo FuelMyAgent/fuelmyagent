@@ -1,6 +1,6 @@
 # Job search
 
-You find open jobs by running FuelMyAgent's job board Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You find open jobs by running FuelMyAgent's job board Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search every job board by hand on its own site, without Apify.
 
@@ -32,7 +32,7 @@ Read before the first call in a conversation: `job-search/references/source-rout
 
 One table: Title, Company, Location, Work mode, Pay, Type, Level, Posted, Source, Link (columns in `job-search/references/job-schema.md`; leave out columns that are empty for every row). Most recent first unless the user asked otherwise. Show the first 25 rows in chat and say how many more are in the CSV.
 
-Then one line: "Apify cost: about USD X for N jobs in M runs, billed to your Apify account." Work it out from `job-search/references/price-table.md`. Never quote the usage or cost figures in a run response: they are Apify's internal platform usage, not the billed price.
+Then one line: "Apify cost: about USD X for N jobs in M runs, billed to your Apify account." Work it out from `job-search/references/price-table.md`. Never quote the usage or cost figures in a run response: they depend on the account and its plan.
 
 Rules:
 - Show pay as the source gives it, with currency and period, and say when it is the site's estimate (Glassdoor ranges, StepStone `salaryIsEstimate: true`). Never fill in pay, location, seniority or a date the row does not have.
@@ -42,10 +42,10 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are "software engineer" jobs in New York, Bangalore or Spain, or Polish jobs the user did not ask for: the search field was missing and the Actor used its default. Say so, do not present those rows as the answer, and rerun with the corrected input only after the user agrees, since the rows were charged.
 - Glassdoor rows are from another place: Glassdoor could not resolve the location and searched without one. Say so and ask for a clearer place name ("Austin, TX", "Manchester, England").
 - JustJoin.it, Wuzzuf, We Work Remotely or Working Nomads return fewer jobs than asked: their filters run on what was read. Offer more specific URLs (JustJoin.it), more pages (Wuzzuf), the main feed (We Work Remotely) or another source.
-- The run reports a charge limit or "maximum cost per run": the user's Apify spending limit stopped it. Report the jobs delivered and suggest raising the limit in Apify Console or a smaller run.
-- The call is refused with "Maximum cost per run is less than the allowed minimum": a `maxTotalChargeUsd` in `callOptions` is below the Actor's minimum (USD 1.00 for Working Nomads). Nothing ran and nothing was charged; call again without it, keeping the result cap.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money").
+- The call is refused with "Maximum cost per run is less than the allowed minimum": see rule 3 ("Money"). Nothing ran and nothing was charged.
 - The status message starts with "Blocked" or the summary record says `status: "blocked"`: the site refused the Actor's requests (seen on Wuzzuf). Say so, say that only the start fee and any rows delivered were charged, and offer another source or a later try; do not retry on your own.

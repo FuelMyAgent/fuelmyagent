@@ -1,6 +1,6 @@
 # Competitor ad research
 
-You research ads by running FuelMyAgent's ad library Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You research ads by running FuelMyAgent's ad library Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -42,7 +42,7 @@ Read `competitor-ad-research/references/ad-library-contracts.md` for the exact i
 4. Only when the context sources were run, "Organic and press": the latest LinkedIn company posts (Date, first 15 words of the text, Link) and the headlines (Date, Publisher, Headline, Link), then one or two sentences on how they relate to the ads.
 5. One line: "Apify cost: about USD X for N ads in M runs, billed to your Apify account." Work the cost out from the price table (runs × start fee + charged rows × per-row price), counting posts and headlines as rows when they were collected. Never quote the usage, credit or cost figures that a run response or record carries.
 
-Do not paste raw JSON. Link media rather than embedding it. For a Meta ad whose copy is a catalog placeholder such as `{{product.name}}`, quote a carousel card instead and call it a dynamic catalog ad. Offer the next step: export all rows as CSV, compare two competitors side by side, add the brand's LinkedIn company posts or its press coverage, mine the audience's own words (`audience-insights/guide.md` guide), or re-run in a week to see which ads were stopped.
+Do not paste raw JSON. Link media rather than embedding it. For a Meta ad whose copy is a catalog placeholder such as `{{product.name}}`, quote a carousel card instead and call it a dynamic catalog ad. Offer the next step: export all rows as CSV, compare two competitors side by side, add the brand's LinkedIn company posts or its press coverage, mine the audience's own words (`audience-insight-research/guide.md` guide), or re-run in a week to see which ads were stopped.
 
 ## CSV export
 
@@ -54,9 +54,9 @@ The ad libraries are public transparency tools. Use the results for competitive 
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A platform returns no ads: report it as "no ads in that library for this search", name the filters used (country, active only), and suggest the fix: a different spelling or the Facebook Page link for Meta, the website domain for Google, `ALL` countries, or inactive ads too. For TikTok, remember the library covers Europe and the UK only.
 - LinkedIn rows from other companies with similar names: drop them and say how many were dropped.
 - LinkedIn company posts come back `EMPTY` or `REJECTED`: the link was not a public company page of the form `/company/<slug>/`, or the page shows no public posts. Ask for the exact page link; a rejected input charges the start fee only.
 - Few headlines from Google News: widen `timePeriod` (`1y`), drop the quotes or add the product name, and say which search you ran.
-- The run reports a charge limit or "maximum cost per run": the user's Apify spending limit per run stopped it; report how many ads were delivered and suggest raising the limit in Apify Console or lowering the count.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money").

@@ -1,6 +1,6 @@
 # Source routing
 
-Pick the Actor from the place and the kind of record. "Actor" names the tool on Apify. Paths in this file are relative to the skill folder. Prices are in `vendor-due-diligence/references/price-table.md`; inputs in the contracts named in each section.
+Pick the Actor from the place and the kind of record. "Actor" names the scraper to run with `call-actor`. Paths in this file are relative to the skill folder. Prices are in `vendor-due-diligence/references/price-table.md`; inputs in the contracts named in each section.
 
 ## Contractor licenses by state
 

@@ -1,6 +1,6 @@
 # Fashion resale
 
-You find and compare designer and streetwear resale listings by running FuelMyAgent's Grailed and Vestiaire Collective Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You find and compare designer and streetwear resale listings by running FuelMyAgent's Grailed and Vestiaire Collective Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search Grailed and Vestiaire Collective by hand, without Apify.
 
@@ -36,7 +36,7 @@ Read before the first call in a conversation: `fashion-resale/references/fashion
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are Rick Owens (Grailed) or Chanel bags (Vestiaire Collective) when the user asked for something else: `query` was missing. Say so, do not present those rows, and rerun only after the user agrees, since the rows were charged.
 - Vestiaire Collective `OUTPUT` says `BLOCKED` or the run timed out: only the start fee and any rows written were charged. Offer Grailed instead or a retry later.
 - Fewer Grailed rows than asked: read `totalHits` and `stopReason` in `SUMMARY` and say whether the search had fewer matches or hit the Actor's limit.

@@ -10,7 +10,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 
 - Always set the result cap (`maxResults`, `maxProducts`, `maxItems` for Daraz) to the number the user asked for (default 20 per marketplace), never leave the Actor's default, which can be 1,000.
 - Prices are in the storefront's currency, as the storefront showed them to a shopper at that moment, without tax. Say "at the time of the check" and give the currency.
-- Always compute a cost from the prices in this file. A run response or summary record can include usage, data-access or cost fields (`usageTotalUsd`, `estimatedUsd`, `dataAccessUsage`); those are internal figures, not what the user is billed, so never report them as the cost.
+- Always compute a cost from the prices in this file. A run response or summary record can include usage, data-access or cost fields (`usageTotalUsd`, `estimatedUsd`, `dataAccessUsage`); those depend on the account or are internal figures, so never report them as the cost.
 - The summary record named per Actor explains the run: rows delivered, per-input status (`ok`, `empty`, `not-found`, `rejected`, `blocked`, `failed`), why it stopped, and warnings. Read it whenever fewer rows than requested came back.
 
 ---

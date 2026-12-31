@@ -9,7 +9,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 ## Shared rules
 
 - `maxResults` is the spending control. Always set it to the number the user asked for (default 20 ads per platform), never leave the Actor's default.
-- Always compute a cost from the prices in this file. A run response or summary record can include usage, credit or cost fields (`usageTotalUsd`, `estimatedCostUsd`, `providerCredits`); those are Apify's or a data provider's internal figures, not what the user is billed, so never report them as the cost.
+- Always compute a cost from the prices in this file. A run response or summary record can include usage, credit or cost fields (`usageTotalUsd`, `estimatedCostUsd`, `providerCredits`); those depend on the account or are a data provider's internal figures, so never report them as the cost.
 - The summary record named per Actor explains the run: rows delivered, why it stopped, and warnings. Read it whenever fewer rows than requested came back.
 - These are public transparency libraries. Spend and reach figures exist only where the platform publishes them (political and issue ads, ads shown in the EU); `null` means the platform did not publish a figure, not zero.
 - A brand's unpaid activity is not in these libraries. Its LinkedIn company page posts (`linkedin-company-posts-scraper`) and its press coverage (`google-news-scraper`) are on the same server; their contracts are in `social-content-research/references/content-contracts.md`, a path relative to this skill's folder.

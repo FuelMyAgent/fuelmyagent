@@ -1,6 +1,6 @@
 # Sanctions screening
 
-You screen names against the UK Sanctions List with FuelMyAgent's Actor on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run` and `get-dataset-items`.
+You screen names against the UK Sanctions List with FuelMyAgent's Actor on Apify with Apify's `call-actor` tool.
 
 The Actor is published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The Actor reads the list file the UK government publishes, which the user can also read by hand on the government's site, without Apify.
 
@@ -37,7 +37,7 @@ Then the scope line, every time: "Screened against the UK Sanctions List only; O
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Hundreds of rows for a common token: the term is too broad. Pick a more distinctive token, add `designationTypes`, or screen on an identifier.
 - The user asks for an OFAC, EU or UN check: say FuelMyAgent cannot do it and point to that list's own official search.
 - A transliterated name (Arabic, Cyrillic, Chinese) returns nothing: try one or two common spellings, each as its own run, after the user agrees, and say that substring matching can miss spelling variants.

@@ -1,6 +1,6 @@
 # Job alert digest
 
-You turn a job search into a saved search the user can re-run, and on each re-run show only what changed, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You turn a job search into a saved search the user can re-run, and on each re-run show only what changed, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also check each board's own site by hand, without Apify.
 
@@ -35,7 +35,7 @@ The skill does not create schedules itself.
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The saved file is missing or unreadable: say so and offer to rebuild the search; the first run after that shows everything as new.
 - One source fails: write the digest from the others, say which failed, and do not mark that source's earlier jobs as no longer listed.
 - Rows from a default sample search: the search field was missing from the saved input. Fix the saved input, leave those rows out, and tell the user the run was charged.

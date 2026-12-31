@@ -199,7 +199,7 @@ kinds = ["product", "supplier"]
 words = ["etsy"]
 sites = ["Etsy"]
 say = "No FuelMyAgent scraper reads Etsy."
-instead = "Other marketplaces are in the skill product-research (Amazon, eBay, Walmart and more)."
+instead = "Other marketplaces are in the skill marketplace-product-research (Amazon, eBay, Walmart and more)."
 
 [[gap]]
 id = "facebook-marketplace"
@@ -234,7 +234,7 @@ kinds = ["product"]
 words = ["sephora", "ulta"]
 sites = ["Sephora", "Ulta", "Boots"]
 say = "No FuelMyAgent scraper reads beauty stores such as Sephora or Ulta."
-instead = "Amazon, Walmart and Target carry beauty products (skill price-check)."
+instead = "Amazon, Walmart and Target carry beauty products (skill product-price-check)."
 
 [[gap]]
 id = "video-games"
@@ -242,7 +242,7 @@ kinds = ["entertainment", "software"]
 words = ["steam game", "steam sale", "playstation store", "video game price", "video game deal"]
 sites = ["Steam", "Epic Games", "PlayStation Store", "Xbox Store", "Nintendo eShop"]
 say = "FuelMyAgent has no scraper for game stores such as Steam or the PlayStation Store."
-instead = "Boxed games and consoles are sold at Amazon, Best Buy, Walmart and Target (skill price-check); Roblox games come from roblox-games-scraper."
+instead = "Boxed games and consoles are sold at Amazon, Best Buy, Walmart and Target (skill product-price-check); Roblox games come from roblox-games-scraper."
 
 [[gap]]
 id = "cinema"

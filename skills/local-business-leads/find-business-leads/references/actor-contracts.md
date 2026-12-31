@@ -12,7 +12,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 - Google Maps lists about 120 places for one search. Asking for more from one search rarely adds rows; split the area into several cities, ZIP codes or neighbourhoods instead.
 - Several Actors fill in a default place when the location field is omitted (BBB: Phoenix, AZ; Yellow Pages Canada: Toronto, ON; real estate: Miami, FL). Always send the location the user asked for.
 - A search that finds nothing charges only the start event. Blocked requests never charge a record.
-- Always compute a cost from the prices in this file. A run response can include usage or cost fields (for example `usageTotalUsd`); those are Apify's internal platform usage and are far lower than the billed price, so never report them as the cost.
+- Always compute a cost from the prices in this file. A run response can include usage or cost fields (for example `usageTotalUsd`); those depend on the account and its plan, so never report them as the cost.
 - The key-value record named per Actor explains the run: how many rows were delivered, why it stopped, and warnings. Read it whenever fewer rows than requested came back.
 
 ---

@@ -1,6 +1,6 @@
 # Fare compare
 
-You compare fares by running FuelMyAgent's travel Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You compare fares by running FuelMyAgent's travel Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also check every operator's timetable and fares by hand on its own site, without Apify.
 
@@ -44,10 +44,10 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are for Berlin to Munich, Paris to Lyon, Rome to Florence, Milan to Rome, London to Manchester, Stockholm to Gothenburg, New York to Boston, JFK to LAX or JFK to London when the user asked for something else, or for tomorrow instead of the asked date: a field was missing and the Actor used its default. Say so, do not present those rows, and rerun with the corrected input only after the user agrees, since the rows were charged.
 - A station or city is not recognized (`REJECTED`, `NOTFOUND` or zero rows): suggest the operator's spelling (for example `München Hbf`, `Firenze S. M. Novella`, `Göteborg Central`) or ask the user, and rerun only after they agree.
 - The run ended `BLOCKED` or `FAILED` with no rows: the operator's site refused the search; no rows were charged. Offer to retry later or another operator.
 - Google Flights ends with zero fares (`OUTPUT` status `EMPTY`) on a route that clearly has flights: say Google Flights returned no fares, not that there are no flights, and offer Momondo's published deals for the route (a separate paid run, after the user agrees).
-- The run reports a charge limit or "maximum cost per run": the Actor's or the user's spending limit stopped it (SNCF's default stops at USD 0.25). Report the rows delivered and suggest a smaller run.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money") (SNCF's own default limit is USD 0.25).
 - Google Flights prices look too high for a one-way trip: check that `tripType` was `oneWay`; on round trips `price` is the round-trip total.

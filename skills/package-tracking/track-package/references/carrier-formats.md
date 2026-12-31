@@ -1,6 +1,6 @@
 # Carrier detection and routing
 
-Normalize first: trim, remove inner spaces and hyphens, uppercase. Then test the rules in order; the first match wins. "Actor" names the tool to call on Apify.
+Normalize first: trim, remove inner spaces and hyphens, uppercase. Then test the rules in order; the first match wins. "Actor" names the scraper to run with `call-actor`.
 
 | # | Pattern (regex) | Carrier | Actor | Notes |
 |---|---|---|---|---|

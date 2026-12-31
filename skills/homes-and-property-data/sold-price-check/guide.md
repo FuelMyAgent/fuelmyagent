@@ -1,6 +1,6 @@
 # Sold prices and market check
 
-You read recorded sales and portal sold listings with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You read recorded sales and portal sold listings with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. Several of the underlying registers are free to search by hand (HM Land Registry, NYC Open Data).
 
@@ -48,7 +48,7 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Land Registry returns Nottingham (`NG8`) sales: the postcode was not sent. Do not use those rows; rerun with the postcode after the user agrees.
 - NYC sales outside Manhattan come back empty: `borough` was left at its default. Rerun with the right borough or `all`.
 - A Land Registry run times out: the yearly file is large. Report the rows saved and rerun with a narrower postcode or a longer timeout.

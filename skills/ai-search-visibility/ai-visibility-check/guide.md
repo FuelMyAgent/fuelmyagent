@@ -1,6 +1,6 @@
 # AI visibility check
 
-You measure brand visibility in AI answers by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You measure brand visibility in AI answers by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -52,7 +52,7 @@ A second Actor, `ai-answers-scraper`, reads answers instead of scoring them: the
 3. A per-prompt table: Prompt (shortened), then one column per engine showing `position` (or "no" when not mentioned, "err" when failed), and the competitors that appeared.
 4. (Full) Citation leaderboard: top 10 `top_cited_domains` with count and share, with the brand's own domain highlighted, then the `citation_gap_domains` as "sites to get featured on", and the competitor domains that were cited.
 5. (Full) The GEO score's five parts from `score_breakdown`, and the three highest-severity items in `SUMMARY.recommendations` as finding, action and impact. Present them as the Actor's suggestions.
-6. One line: "Apify cost: about USD X for N checks in M runs, billed to your Apify account." Work it out from the price table in `ai-visibility-check/references/actor-contracts.md` (runs × start fee + charged checks × per-check price, where the per-check price includes the add-ons you turned on). Never quote the usage or cost figures that a run response carries: they are Apify's internal platform usage, not what the run is billed at.
+6. One line: "Apify cost: about USD X for N checks in M runs, billed to your Apify account." Work it out from the price table in `ai-visibility-check/references/actor-contracts.md` (runs × start fee + charged checks × per-check price, where the per-check price includes the add-ons you turned on). Never quote the usage or cost figures that a run response carries: they depend on the account and its plan.
 7. Three short observations and the next step, grounded in the numbers (for example "mentioned in 60 percent of answers but cited in 10 percent, so engines learn about you from third-party pages; audit your own pages next").
 
 Keep the engines' own wording when you quote `mention_context`. Do not paste raw JSON. Give `checked_at` as the run date.
@@ -71,9 +71,9 @@ Say that these answers were asked without a signed-in account and can differ fro
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - `SUMMARY.run_stop` is `provider-access` or many rows carry the same `error`: the Actor's AI access route refused requests; report the completed checks, say the rest were not charged, and offer to retry later.
 - `SUMMARY.run_stop` is `time-limit`: the run hit its timeout; rerun the missing prompts with a longer `callOptions.timeout`.
-- `SUMMARY.run_stop` is `charge-limit`: the user's Apify maximum charge per run was hit; report which prompts were skipped and suggest raising the limit in Apify Console or fewer engines.
+- `SUMMARY.run_stop` is `charge-limit`: see rule 3 ("Money"), and name any prompts that were skipped.
 - Only 20 rows came back from a larger request on a free Apify account: the Actor has capped free accounts at 20 results per run; say so and split into runs of 20 or suggest a paid plan.
 - The brand is a common word and mentions look wrong: rerun with the full product name (for example "Notion app") and tell the user why.

@@ -1,6 +1,6 @@
 # Used device prices
 
-You find and compare used phone listings on Swappa by running FuelMyAgent's Swappa Actor on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You find and compare used phone listings on Swappa by running FuelMyAgent's Swappa Actor on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also browse Swappa by hand, without Apify.
 
@@ -36,7 +36,7 @@ Read before the first call in a conversation: `used-device-prices/references/swa
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are unlocked iPhone 15 listings when the user asked for another model: `startUrls` was missing and the Actor ran its default page. Say so, do not present those rows, and rerun only after the user agrees, since the rows were charged.
 - Zero rows, rows of another model, or an error that the URL was rejected: the address built for the iPhone may not exist, or the URL may be a search or account page rather than a product page (`swappa.com/listings/...`). Ask the user to paste the model's product page; rerun only after they agree.
 - The run failed or was blocked with no rows: only the start fee was charged. Offer to retry later.

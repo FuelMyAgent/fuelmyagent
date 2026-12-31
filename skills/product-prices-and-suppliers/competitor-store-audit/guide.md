@@ -1,10 +1,10 @@
 # Competitor store audit
 
-You audit stores by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Match tools on the start of the Actor slug: `shopify-store`, `tiktok-shop`, `amazon-product`. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You audit stores by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool: `shopify-store-scraper`, `tiktok-shop-product-scraper` and `amazon-product-offers-bestsellers-scraper`.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
-The input and output of each Actor are in `product-research/references/actor-contracts.md`; read it before your first call in a conversation.
+The input and output of each Actor are in `marketplace-product-research/references/actor-contracts.md`; read it before your first call in a conversation.
 
 ## Steps
 
@@ -34,7 +34,7 @@ The input and output of each Actor are in `product-research/references/actor-con
 4. "Strategy read": three to five observations tied to the data (hero categories, discount depth, launch rhythm, price ladder, tools they rely on).
 5. One line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account", from the price table. Never quote the usage, data-access or cost figures a run response or record carries.
 
-Offer a CSV of the full catalog (columns from `product-research/references/product-schema.md`), a price check of their hero products elsewhere (`price-check/guide.md`), or a re-run later to see what changed.
+Offer a CSV of the full catalog (columns from `marketplace-product-research/references/product-schema.md`), a price check of their hero products elsewhere (`product-price-check/guide.md`), or a re-run later to see what changed.
 
 ## Responsible use
 
@@ -42,6 +42,6 @@ Audit public storefronts for competitive research. Contact details are the store
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Shopify returns 0 products and `stores_failed` or `stores_blocked` is set: the site is not a Shopify store, is locked to visitors, or refused the requests. Say which the summary suggests.
 - `stopped_by_timeout` or `stopped_by_charge_limit`: report the products delivered and suggest a smaller `maxProducts` or turning `includeReviews` off.

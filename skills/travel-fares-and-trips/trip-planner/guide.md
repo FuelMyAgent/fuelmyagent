@@ -1,6 +1,6 @@
 # Trip planner
 
-You put together a trip plan by combining the other skills of this topic, running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool as described in the guide `fare-compare/guide.md` (`get-actor-run`, `get-dataset-items`, `get-key-value-store-record`).
+You put together a trip plan by combining the other skills of this topic, running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run, and each run is billed to the user's own Apify account. The user can also plan by hand on each operator's and site's own pages, without Apify.
 
@@ -40,4 +40,4 @@ The chat version from `trip-planner/references/trip-plan-format.md`, always endi
 
 - A part fails or returns nothing: keep the rest of the plan, say which part is missing and why, and offer to retry it (a new run needs a yes).
 - The route has no operator in this topic (see the routing file): say so, plan the other parts, and suggest checking the operator's own site.
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.

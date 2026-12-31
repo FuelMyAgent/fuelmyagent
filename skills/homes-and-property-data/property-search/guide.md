@@ -1,6 +1,6 @@
 # Property search
 
-You find property listings by running FuelMyAgent's listing Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You find property listings by running FuelMyAgent's listing Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The portals themselves are free to browse.
 
@@ -32,7 +32,7 @@ Read before the first call in a conversation: `property-search/references/source
 
 One table: Address (or area), Price (with currency and period), Beds, Baths, Size, Price per sq ft or m² (sale only), Type, Status, Agent (name and phone when the source gives them), Link. Sort by price unless the user asked otherwise. Show the first 25 rows in chat and say how many more are in the CSV. For a comparison of a few homes, use one column per home as described in `property-search/references/property-schema.md`.
 
-Then one line: "Apify cost: about USD X for N listings in M runs, billed to your Apify account." Work it out from `property-search/references/price-table.md`. Never quote the usage or cost figures in a run response: they are Apify's internal platform usage, not the billed price.
+Then one line: "Apify cost: about USD X for N listings in M runs, billed to your Apify account." Work it out from `property-search/references/price-table.md`. Never quote the usage or cost figures in a run response: they depend on the account and its plan.
 
 Rules:
 - Show prices as the source gives them, with the source's wording when the price is withheld ("Auction", "Contact agent", "Offers over"). Never fill in a price, size or bedroom count the row does not have.
@@ -43,10 +43,10 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A run returns rows from the wrong city (Boston, London, Madrid, Rome, Lahore, Dubai): the place field was missing or not recognised, and the Actor used its default. Say so, do not present those rows as the answer, and rerun with the corrected place only after the user agrees, since the rows were charged.
 - Idealista returns nothing for a location: the slug is wrong. Ask the user for an Idealista search URL and send it in `startUrls`.
 - A run fails, or ends with no rows and a blocked message (`BLOCKED`, HTTP 403 or 503, "refused every attempt"): the portal refused the Actor on every route, and only the start fee was charged. HAR, Idealista and Zameen each did this in a test run on 2026-12-17. Say so, offer to retry later, and offer the next source in the routing table (Compass or Trulia for Texas; Immobiliare.it for Italy).
 - Trulia, Idealista, Domain or Dubizzle return fewer rows with blocked-page warnings: the portal refused some pages and they were not charged. Report what came back and offer the next source in the routing table.
-- The run reports a charge limit or "maximum cost per run": the user's Apify spending limit stopped it. Report the rows delivered and suggest raising the limit in Apify Console or a smaller run.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money").
 - Compass stops at the timeout with fewer rows: the rows saved so far were charged and are in the dataset. Report them and offer a second run with a longer `callOptions.timeout`.

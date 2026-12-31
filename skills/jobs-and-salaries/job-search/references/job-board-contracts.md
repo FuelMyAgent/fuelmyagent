@@ -4,7 +4,7 @@ Inputs and outputs of the job board Actors, read from each Actor's live input sc
 
 All Actors belong to Apify user `muhammadafzal`. Run a scraper with Apify's `call-actor` tool: `actor` is `muhammadafzal/<scraper name>` and `input` is the JSON this text describes. Read its live input form and price with `fetch-actor-details` first when you are not sure of a field. Collect results with `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`. Each tool returns the run (`runId`, `status`, `storages.datasets.default.id`, `storages.keyValueStores.default.id`), not the rows. If a tool response already includes dataset items, use them; otherwise fetch them with `get-dataset-items`.
 
-Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOptions`, never inside `input`. A `maxTotalChargeUsd` below an Actor's own minimum makes Apify refuse the run before it starts (Working Nomads requires at least USD 1.00); the result cap in the input is what bounds the cost. Send only the input fields listed here: several of these Actors reject unknown fields.
+Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOptions`, never inside `input`. A `maxTotalChargeUsd` below an Actor's own minimum makes Apify refuse the run before it starts; the result cap in the input is what bounds the cost. Send only the input fields listed here: several of these Actors reject unknown fields.
 
 ## Shared rules
 
@@ -270,6 +270,6 @@ Input:
 - `categories`: Working Nomads category names ("Development", "Design", "Marketing", "Customer Success"). `tags`: job tags ("python", "sales", "SEO"). Matching rules are not documented.
 - `maxResults`: 1 to 50, **default 50, which is the whole feed.** Always send it.
 - `startUrls`: leave empty (only the feed URL is accepted). `includeDescriptionHtml` (default false), `maxRequestRetries`: leave at the defaults.
-- The Actor refuses to start when `callOptions.maxTotalChargeUsd` is below USD 1.00 (error "Maximum cost per run is less than the allowed minimum of $1.00"). Leave `maxTotalChargeUsd` out for this Actor or send at least 1.00; `maxResults` bounds the cost, and the whole feed (about 40 jobs) costs about USD 0.11.
+- `maxResults` bounds the cost; the whole feed (about 40 jobs) costs about USD 0.11.
 
 Dataset row: `jobId`, `title`, `company`, `category`, `tags[]`, `location` (eligibility text, can be long), `publishedAt`, `description`, `descriptionHtml`, `jobUrl`, `sourceApiUrl`, `scrapedAt`. No pay, employment type or apply link.

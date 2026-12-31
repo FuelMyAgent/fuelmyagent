@@ -1,6 +1,6 @@
 # Salary research
 
-You estimate pay ranges and hiring demand for a role from job postings and employee-reported data, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You estimate pay ranges and hiring demand for a role from job postings and employee-reported data, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also read the postings on each board's own site, without Apify.
 
@@ -52,9 +52,9 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Few rows have pay: say how many, show what there is, and offer a second source with published pay or a wider place.
 - Rows from a default sample search ("software engineer" in New York, Bangalore or Spain, the whole Polish market): the search field was not sent. Leave them out, say the run was charged, and rerun only after the user agrees.
 - Periods or currencies cannot be read from a source's pay text: leave those rows out of the figures and say how many.
-- The run reports a charge limit: the user's Apify spending limit stopped it. Report what arrived and suggest raising the limit in Apify Console.
+- The run reports a charge limit: see rule 3 ("Money").
 - A run's status message starts with "Blocked": the site refused the Actor's requests. Say so, base the figures on the other sources, and say which source is missing.

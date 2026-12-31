@@ -4,7 +4,7 @@ This is the only price list for this topic. Every skill works out costs from thi
 
 A record is charged when it is written to the dataset. Every run also charges one start event per started GB of the Actor's default memory, and every Actor below uses one event at its default memory. A search that finds nothing charges only the start event. Several Actors say they skip duplicate or invalid records without charging, but not all document it, so estimate on the full count.
 
-Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those are Apify's internal platform usage, not what the run is billed at, so never report them as the cost.
+Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those depend on the account and its plan, so never report them as the cost.
 
 ## Listings
 

@@ -1,6 +1,6 @@
 # Google AI Overview, AI Mode and Reddit buyer-intent check
 
-Three Actors on Apify cover this: `muhammadafzal/google-ai-overviews-scraper` (one row per Google query), `muhammadafzal/ai-answers-scraper` with its `googleAiMode` assistant (one row per Google AI Mode answer) and `muhammadafzal/reddit-buyer-intent-brand-monitor` (one row per Reddit post). Read `ai-visibility-check/references/actor-contracts.md` for their exact input and output before the first call in a conversation.
+Three FuelMyAgent Actors on Apify cover this: `google-ai-overviews-scraper` (one row per Google query), `ai-answers-scraper` with its `googleAiMode` assistant (one row per Google AI Mode answer) and `reddit-buyer-intent-brand-monitor` (one row per Reddit post). Read `ai-visibility-check/references/actor-contracts.md` for their exact input and output before the first call in a conversation.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -58,7 +58,7 @@ Do not paste raw JSON. Quote Overview text, AI Mode answers and post text in sho
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Most Google queries could not be checked: Google is refusing automated requests at the moment; report the queries that did return, say the others were not charged, and suggest retrying in an hour or splitting into smaller runs.
 - The Google run timed out with queries left: rerun the missing queries with `callOptions.timeout: 1800`.
 - Reddit returns few relevant posts: widen `timeframe` to `year`, drop the subreddit filter, or rewrite the phrases in the words buyers use; `sort: "new"` returns unrelated recent posts, so never use it for intent listening.

@@ -1,6 +1,6 @@
 # Find business leads
 
-You build lead lists by running FuelMyAgent's listing Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You build lead lists by running FuelMyAgent's listing Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -16,7 +16,7 @@ Read `find-business-leads/references/actor-contracts.md` for the exact input and
 
 4. **Estimate the cost** with the price table in `find-business-leads/references/actor-contracts.md`. If the estimate is USD 0.50 or less, run now and report the cost afterwards. Above USD 0.50, show the estimate as one line ("about USD 1.25 for 25 contractor leads with emails, billed to your Apify account") and run only after the user agrees. For a list over 200 rows, suggest a 20-row sample first so the user can check quality.
 
-5. **Run the Actors.** Call each tool with the input shape from the contract file; never add fields the contract does not list. For the contractor Actor, pass `callOptions.maxTotalChargeUsd` as `maxResults` × 0.05 + 0.01, so that the start fee and every lead fit (1.26 for 25 leads). Pass `callOptions.timeout: 600` for restaurant runs over 40 rows, `900` for Yellow Pages Canada runs with `extractDetails` and `1200` for contractor runs over 100 leads. The auto dealer, lawyer and Yellow Pages Australia Actors work through one business at a time (about 40, 30 and 15 seconds each): pass the `callOptions.timeout` their contract gives, and keep a single run to about 25 rows.
+5. **Run the Actors.** Call each tool with the input shape from the contract file; never add fields the contract does not list. For the contractor Actor, pass `callOptions.maxTotalChargeUsd` as `maxResults` × 0.05 + 0.11, so that the start fee, every lead and two more fit (1.36 for 25 leads). Pass `callOptions.timeout: 600` for restaurant runs over 40 rows, `900` for Yellow Pages Canada runs with `extractDetails` and `1200` for contractor runs over 100 leads. The auto dealer, lawyer and Yellow Pages Australia Actors work through one business at a time (about 40, 30 and 15 seconds each): pass the `callOptions.timeout` their contract gives, and keep a single run to about 25 rows.
 
 6. **Wait for every run to finish.** A tool response with status `RUNNING` or `READY` is not a result. Call `get-actor-run` with the `runId` and `waitSecs: 45`, repeat until the status is `SUCCEEDED`, `FAILED`, `ABORTED` or `TIMED-OUT`, up to 8 times (up to 30 times for the auto dealer, lawyer and Yellow Pages Australia Actors, and tell the user the list takes several minutes). Never report a run as done while it is still running, and never invent rows.
 
@@ -31,7 +31,7 @@ Read `find-business-leads/references/actor-contracts.md` for the exact input and
 
 ## Answer format
 
-Give one table with these columns: Name, Phone, Website, Email (only when the source returns emails), Address, Rating (with review count), Notes. Sort by rating and review count unless the user asked otherwise. Keep it to the first 25 rows in chat and say how many more are in the CSV. Then one line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account." Work the cost out from the price table in `find-business-leads/references/actor-contracts.md` (runs × start fee + charged rows × per-row price). Never quote the usage or cost figures that a run response carries: they are Apify's internal platform usage, not what the run is billed at. When fewer rows came back than requested, say why in one sentence using the summary record.
+Give one table with these columns: Name, Phone, Website, Email (only when the source returns emails), Address, Rating (with review count), Notes. Sort by rating and review count unless the user asked otherwise. Keep it to the first 25 rows in chat and say how many more are in the CSV. Then one line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account." Work the cost out from the price table in `find-business-leads/references/actor-contracts.md` (runs × start fee + charged rows × per-row price). Never quote the usage or cost figures that a run response carries: they depend on the account and its plan. When fewer rows came back than requested, say why in one sentence using the summary record.
 
 Show the data as the source gives it. Do not paste raw JSON. Do not show management or owner names from BBB rows unless the user asks who runs the business. Mark an email as "unverified" unless the email validator returned `valid`: the sources' own statuses (`mx_only`, `dns_only`, `deliverable`, `unknown`, `unverified`, `not_verified`, and the auto dealer `email_verified` flag) confirm at most that the domain accepts mail. Mark a contractor email whose `email_verified` is `false` as "no mail server": it cannot receive mail. Rows from the Yelp search-snippet fallback (`_warnings` is filled) are marked "partial" in Notes.
 
@@ -41,10 +41,10 @@ These are business listings published for customers to find the business. Use th
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
-- The run reports `charge_limit`, `chargeLimitReached`, `REJECTED` or "maximum cost per run": the user's Apify spending limit per run stopped it; report how many rows were delivered and suggest raising the limit in Apify Console or splitting the request.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
+- The run reports `charge_limit`, `chargeLimitReached`, `REJECTED` or "maximum cost per run": see rule 3 ("Money").
 - The record says `BLOCKED`, `blocked` or every request failed: Google or the directory refused the lookups; nothing was charged for missing rows. Offer to retry once, or switch source (Yellow Pages for the US, Canada and Australia, Gelbe Seiten for Germany, Google Maps for everything else).
-- The contractor Actor refuses to start with a message about the maximum charge: the limit is below USD 0.05005, the start fee plus one lead. Pass `callOptions.maxTotalChargeUsd` as `maxResults` × 0.05 + 0.01.
+- The contractor Actor refuses to start with a message about the maximum charge: the limit is below USD 0.05005, the start fee plus one lead. Pass `callOptions.maxTotalChargeUsd` as `maxResults` × 0.05 + 0.11.
 - Google Maps rows have `null` phone or website: Google did not show them. Offer Yellow Pages, Gelbe Seiten or Yelp as a second source to fill the gaps.
 - A lawyer, auto dealer or Yellow Pages Australia run ends `TIMED-OUT` or stops early for its time limit: the rows saved so far are in the dataset and were charged. Report them and offer a second run for the rest with fewer rows or a longer `callOptions.timeout`.
 - Yellow Pages Australia rows are from the wrong city or state: say so, do not present them as the requested list, and use Google Maps with `countryCode: "au"`.

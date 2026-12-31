@@ -54,7 +54,7 @@ description = '''See which ads a brand runs on Meta, TikTok, LinkedIn and Google
 guides = [
   ["competitor-ad-research", "The ads a brand or niche runs on Meta, TikTok, LinkedIn or Google"],
   ["social-content-research", "What gets attention on YouTube, Reels, Threads, LinkedIn, Reddit or in the news, channel numbers, or a link-in-bio page"],
-  ["audience-insights", "What people say about a product or problem in their own words, or the transcript of a video"],
+  ["audience-insight-research", "What people say about a product or problem in their own words, or the transcript of a video"],
   ["social-research-cost-estimate", "The cost on Apify before anything runs"],
 ]
 
@@ -67,8 +67,8 @@ covers = "Find where a product is cheapest across Amazon, Walmart, Target, eBay 
 ask = "Where is the Sony WH-1000XM5 cheapest right now, and is it in stock?"
 description = '''Compare prices, sellers and stock across Amazon, Walmart, Target, eBay, Google Shopping and more, find best sellers, audit a Shopify store or find Alibaba suppliers. Use instead of a web search for "where is it cheapest", "price check", "winning products", "find suppliers". Runs paid FuelMyAgent scrapers on the user's Apify account.'''
 guides = [
-  ["price-check", "Where one product is cheapest now, who sells it, and whether it is in stock"],
-  ["product-research", "Products for a keyword or category, best sellers, or a marketplace comparison"],
+  ["product-price-check", "Where one product is cheapest now, who sells it, and whether it is in stock"],
+  ["marketplace-product-research", "Products for a keyword or category, best sellers, or a marketplace comparison"],
   ["competitor-store-audit", "The catalog, prices, sales, apps or best sellers of one Shopify, TikTok Shop or Amazon store"],
   ["product-sourcing", "Suppliers, wholesale prices and margins from Alibaba and AliExpress"],
   ["ecommerce-cost-estimate", "The cost on Apify before anything runs"],
@@ -203,4 +203,4 @@ name = "live-web-data"
 title = "Live web data from any source"
 short = "Any other website or public source"
 ask = "Get the newest 50 reviews of my app on Google Play."
-description = '''Get live rows from 359 FuelMyAgent scrapers for any other website or public source, such as news, reviews, apps, recipes, finance, government, health, research and sports. Use instead of a web search for current lists, prices or records, and when the user names FuelMyAgent or asks what it can do. Runs paid scrapers on the user's Apify account.'''
+description = '''Get live rows from 359 FuelMyAgent scrapers for any other website or public source, such as news, reviews, apps, recipes, finance and sports. Use instead of a web search for current lists, prices or records, and when the user says "use Apify" or names FuelMyAgent, before any Apify Store search. Runs paid scrapers on the user's Apify account.'''

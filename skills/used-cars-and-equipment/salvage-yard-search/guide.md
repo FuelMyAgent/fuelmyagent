@@ -1,6 +1,6 @@
 # Salvage yard search
 
-You find cars at self-service salvage yards by running FuelMyAgent's Row52 Actor on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You find cars at self-service salvage yards by running FuelMyAgent's Row52 Actor on Apify with Apify's `call-actor` tool.
 
 The Actor is published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search row52.com or the yard's own site by hand, without Apify.
 
@@ -38,6 +38,6 @@ Read before the first call in a conversation: `salvage-yard-search/references/ro
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Rows of every make at every yard came back: neither `make` nor `zipCode` was sent. Say so, and rerun with the corrected input only after the user agrees.
 - Zero rows: no matching car within the radius right now. Offer a wider radius or year range, or a saved watch to re-run later (`listing-watch/guide.md` guide), with the cost, after a yes.

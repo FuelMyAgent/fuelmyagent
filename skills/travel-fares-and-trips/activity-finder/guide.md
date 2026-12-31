@@ -1,6 +1,6 @@
 # Activity finder
 
-You find things to do by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool, as described in the guide `fare-compare/guide.md` (`get-actor-run`, `get-dataset-items`, `get-key-value-store-record`).
+You find things to do by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run, and each run is billed to the user's own Apify account. The user can also browse Eventbrite, Google, AllTrails and Tripadvisor by hand, without Apify.
 
@@ -45,4 +45,4 @@ Offer the next step: restaurants nearby (`restaurant-finder/guide.md` guide), pl
 - Eventbrite returned events from a sample page: `startUrls` was not sent as `[]`. Say so; the rows were charged. Rerun with `startUrls: []` after the user agrees.
 - Google Events returned events outside the window: its date filter is a hint; filter them out and say so.
 - AllTrails returned a state's top trails instead of a park: the mode or source was wrong. Rerun with the right mode after the user agrees.
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.

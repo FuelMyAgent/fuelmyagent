@@ -1,6 +1,6 @@
 # Source routing
 
-Pick the Actor from the country and the need with the first matching row. "Actor" names the tool on Apify. Prices are in `property-search/references/price-table.md`; inputs in `property-search/references/listing-contracts.md` and the contracts named in each section. Paths in this file are relative to the skill folder.
+Pick the Actor from the country and the need with the first matching row. "Actor" names the scraper to run with `call-actor`. Prices are in `property-search/references/price-table.md`; inputs in `property-search/references/listing-contracts.md` and the contracts named in each section. Paths in this file are relative to the skill folder.
 
 ## Homes for sale or to rent
 

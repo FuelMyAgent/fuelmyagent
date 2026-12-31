@@ -1,6 +1,6 @@
 # Fair price check
 
-You compare one vehicle's or machine's price with comparable listings by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You compare one vehicle's or machine's price with comparable listings by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also compare listings by hand on each site, without Apify.
 
@@ -50,7 +50,7 @@ Never write "worth", "market value", "you should pay" or "a good deal". Say how 
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Fewer than 5 comparables: list them, say the sample is too small for a range, and offer one more run on a second site or with a wider year or mileage window (with its cost, after a yes).
 - Rows of another model or a sample search came back: a field was missing or a URL was misspelled. Say so, leave them out of the figures, and rerun only after the user agrees.
 - The country or category is not covered: say so (see the routing file) and offer what is covered, or a manual comparison on a site the user names.

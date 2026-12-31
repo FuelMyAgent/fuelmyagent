@@ -1,6 +1,6 @@
 # Contractor license check
 
-You check contractor licenses on state boards with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You check contractor licenses on state boards with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search each board's public license lookup by hand, without Apify.
 
@@ -39,7 +39,7 @@ A license card per license:
 
 For several licenses, a table: License, Holder, State, Type, Status, Expires, Bond, Workers' comp, Discipline, Link.
 
-Then one line: "Apify cost: about USD X for N records in M runs, billed to your Apify account." Work it out from the price table. Never quote the usage or cost figures in a run response: they are Apify's internal platform usage, not the billed price.
+Then one line: "Apify cost: about USD X for N records in M runs, billed to your Apify account." Work it out from the price table. Never quote the usage or cost figures in a run response: they depend on the account and its plan.
 
 End with: "This is the public license record as the board publishes it, not a certified verification; confirm on the board's page before you sign." When the license is fine, do not add advice the record does not support.
 
@@ -51,7 +51,7 @@ End with: "This is the public license record as the board publishes it, not a ce
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are for license 45183 (Louisiana), CS-067262 (Massachusetts), 2101209706 (Michigan), 0014202 (Nevada) or a "Doe" search (Tennessee): the search value was not sent. Do not present them; they were charged, so rerun with the right value only after the user agrees.
 - Florida returns only Miami CGC licenses, or nothing for a license that should exist: the defaults were not cleared. Rerun with `cities`, `licenseTypes` and `statuses` as `[]` and `onlyBusinessLeads: false` after the user agrees.
 - Michigan returns nothing: the `licenseType` probably does not match the credential. Ask the user for the type, or offer one more run with the likely type.
@@ -61,4 +61,4 @@ End with: "This is the public license record as the board publishes it, not a ce
 - Tennessee returns companies you did not ask about: its search matches any word of the name. Keep the row whose name fits, and ask for the license number when none does.
 - Texas finds nothing for a license number: TDLR numbers carry a prefix (an air conditioning contractor license looks like `TACLA00028749C`). Offer a business-name search under the right program before reporting "not found".
 - CSLB ZIP searches return nothing: that search no longer works at CSLB. Use the license number or name.
-- The run reports a charge limit or "maximum cost per run": the user's Apify spending limit stopped it. Report the rows delivered and suggest raising the limit in Apify Console or a smaller run.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money").

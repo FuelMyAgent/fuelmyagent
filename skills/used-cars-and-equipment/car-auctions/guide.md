@@ -1,6 +1,6 @@
 # Car auctions
 
-You look up car auctions by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You look up car auctions by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also browse each auction site by hand, without Apify; Bring a Trailer's model pages (for example bringatrailer.com/porsche/911/) list past results for free.
 
@@ -50,7 +50,7 @@ If the user wants to bid or buy, give the lot link and say that registration, bi
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are Hondas (Cars & Bids), a mixed featured-vehicle list (Copart) or the general live page (BaT) when the user asked for something else: a field was missing and the Actor ran its sample. Say so, do not present those rows, and rerun with the corrected input only after the user agrees.
 - Cars & Bids returns zero rows, or its SUMMARY says a model slug does not exist: the words or slug did not match the site. Try shorter keywords (for example the model alone) after the user agrees, or ask them to paste the URL from the site.
 - The user wants BaT past results by model: say the Actor cannot search BaT's archive; offer their pasted listing links (one row each) or BaT's free model page by hand.

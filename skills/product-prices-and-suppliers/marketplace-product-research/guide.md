@@ -1,10 +1,10 @@
 # Product research
 
-You research products by running FuelMyAgent's marketplace Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You research products by running FuelMyAgent's marketplace Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
-Read `product-research/references/actor-contracts.md` for the exact input and output of every Actor before your first call in a conversation, and `product-research/references/product-schema.md` for normalized columns, matching rules and CSV export.
+Read `marketplace-product-research/references/actor-contracts.md` for the exact input and output of every Actor before your first call in a conversation, and `marketplace-product-research/references/product-schema.md` for normalized columns, matching rules and CSV export.
 
 ## Steps
 
@@ -27,7 +27,7 @@ Read `product-research/references/actor-contracts.md` for the exact input and ou
 
 6. **Fetch the results**, whatever the run status was: `get-dataset-items` with the run's default `datasetId` and `limit` equal to the cap, and `get-key-value-store-record` with the record named in the contract (`OUTPUT` for most, `SUMMARY` for Shopify, Rakuten and Wildberries, `RUN_SUMMARY` for MercadoLibre). The record's per-input status explains empty or short results.
 
-7. **Normalize** with `product-research/references/product-schema.md`, mark sponsored rows, and analyze: price range and median per marketplace, the best-rated products with enough reviews (at least 50), demand signals (Amazon `salesVolume` and best-seller rank, eBay and TikTok Shop `soldCount`, Lazada and Daraz `soldCount`), brands that appear on several marketplaces, and gaps (a product type that is common on one marketplace and missing on another).
+7. **Normalize** with `marketplace-product-research/references/product-schema.md`, mark sponsored rows, and analyze: price range and median per marketplace, the best-rated products with enough reviews (at least 50), demand signals (Amazon `salesVolume` and best-seller rank, eBay and TikTok Shop `soldCount`, Lazada and Daraz `soldCount`), brands that appear on several marketplaces, and gaps (a product type that is common on one marketplace and missing on another).
 
 ## Answer format
 
@@ -36,7 +36,7 @@ Read `product-research/references/actor-contracts.md` for the exact input and ou
 3. "What stands out": three to five observations tied to the rows (price clusters, dominant brands, under-served price bands, review gaps).
 4. One line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account." Work it out from the price table (runs × start fee + charged rows × per-row price, plus listed fees). Never quote the usage, data-access or cost figures that a run response or record carries.
 
-Prices are what the storefront showed at the time of the check, in its currency, before tax. Offer the next step: compare one product's price everywhere (`price-check/guide.md`), audit a competitor's store (`competitor-store-audit/guide.md`), find suppliers and margins (`product-sourcing/guide.md`), or a CSV of all rows.
+Prices are what the storefront showed at the time of the check, in its currency, before tax. Offer the next step: compare one product's price everywhere (`product-price-check/guide.md`), audit a competitor's store (`competitor-store-audit/guide.md`), find suppliers and margins (`product-sourcing/guide.md`), or a CSV of all rows.
 
 ## Responsible use
 
@@ -44,11 +44,11 @@ This is public storefront data. Use it for market research, pricing and assortme
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - An input comes back `empty`, `not-found` or `rejected` in the record: name it and the reason from `inputs[].detail`; suggest a broader keyword or the right storefront.
 - `blocked` or `failed` inputs: the marketplace refused the lookups; nothing is charged for missing rows. Offer one retry or another marketplace.
 - Mexican Walmart sites take item IDs or links only; TikTok Shop, Target, Lowe's and Menards are US only; MercadoLibre does not cover Brazil (use Magazine Luiza there). Say so instead of running a search that cannot work.
 - Lowe's or Menards without a store number: the run cannot start. Ask for the store number or the store's page link; an unknown number stops the run with a message and no charge.
 - Daraz or Wildberries without product links or IDs: neither can search by keyword. Ask for the links or IDs, or use another marketplace for discovery.
 - MercadoLibre stops with "run time limit reached": report the products delivered and offer a re-run with a longer `callOptions.timeout` or fewer products.
-- The run reports a charge limit or "maximum cost per run": the user's Apify spending limit per run stopped it; report the rows delivered and suggest raising the limit in Apify Console or lowering the count.
+- The run reports a charge limit or "maximum cost per run": see rule 3 ("Money").

@@ -1,6 +1,6 @@
 # Restaurant finder
 
-You find restaurants by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool, as described in the guide `fare-compare/guide.md` (`get-actor-run`, `get-dataset-items`, `get-key-value-store-record`).
+You find restaurants by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run, and each run is billed to the user's own Apify account. The user can also browse OpenTable, Tabelog and Tripadvisor by hand, without Apify.
 
@@ -41,4 +41,4 @@ Offer the next step: things to do nearby on the travel dates (`activity-finder/g
 - Tabelog returned Shibuya ramen when the user asked for something else: `startUrls` was missing. Say so and rerun with the user's URL after they agree.
 - OpenTable returned restaurants from another city: the search term did not include the place. Rerun with the place in the term after the user agrees.
 - Tabelog `warnings` mention a challenge page: Tabelog refused some pages; report what came back.
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.

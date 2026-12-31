@@ -1,10 +1,10 @@
 # Product sourcing
 
-You source products by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Match tools on the start of the Actor slug: `alibaba`, `aliexpress`, and for retail prices `amazon-product`, `walmart`, `google-shopping`, `mercadolibre`, `magazineluiza`, `rakuten-japan`. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You source products by running FuelMyAgent's Actors on Apify with Apify's `call-actor` tool: `alibaba-products-suppliers-scraper`, `aliexpress-products-reviews-sellers`, and for retail prices `amazon-product-offers-bestsellers-scraper`, `walmart-price-checker-scraper`, `google-shopping-scraper`, `mercadolibre-product-seller-scraper`, `magazineluiza-products-scraper` and `rakuten-japan-product-scraper`.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
-The input and output of each Actor are in `product-research/references/actor-contracts.md`; read it before your first call in a conversation.
+The input and output of each Actor are in `marketplace-product-research/references/actor-contracts.md`; read it before your first call in a conversation.
 
 ## Steps
 
@@ -35,7 +35,7 @@ Margins here are rough, before freight, duties, fees and returns; say so every t
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - AliExpress `OUTPUT.status` is `PARTIAL`: products came from search data without seller details or localized prices; use the prices with that caveat.
 - Alibaba returns only the first page: later pages are best-effort; refine the keyword instead.
 - No matching retail rows: give the supplier table and say the benchmark is missing, rather than guessing a retail price.

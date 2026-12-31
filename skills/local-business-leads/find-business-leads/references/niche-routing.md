@@ -1,6 +1,6 @@
 # Niche and country routing
 
-Pick the Actor from the user's niche and country with the first matching row. "Actor" names the tool to call on Apify.
+Pick the Actor from the user's niche and country with the first matching row. "Actor" names the scraper to run with `call-actor`.
 
 | # | User asks for | Country | Actor | Why |
 |---|---|---|---|---|

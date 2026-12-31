@@ -1,14 +1,14 @@
 # Price check
 
-You check prices by running FuelMyAgent's marketplace Actors on Apify with Apify's `call-actor` tool. Match tools on the start of the Actor slug (`amazon-product`, `walmart`, `target`, `lowes`, `menards`, `ebay`, `google-shopping`, `tiktok-shop`, `lazada`, `mercadolibre`, `magazineluiza`, `rakuten-japan`, `daraz`, `wildberries`). Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You check prices by running FuelMyAgent's marketplace Actors on Apify with Apify's `call-actor` tool: `amazon-product-offers-bestsellers-scraper`, `walmart-price-checker-scraper`, `target-price-checker-scraper`, `lowes-products-scraper`, `menards-products-scraper`, `ebay-scraper`, `google-shopping-scraper`, `tiktok-shop-product-scraper`, `lazada-products-scraper`, `mercadolibre-product-seller-scraper`, `magazineluiza-products-scraper`, `rakuten-japan-product-scraper`, `daraz-product-scraper` and `wildberries-scraper`.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
-The input and output of each Actor are in `product-research/references/actor-contracts.md`, and the matching and comparison rules in `product-research/references/product-schema.md`; read both before your first call in a conversation.
+The input and output of each Actor are in `marketplace-product-research/references/actor-contracts.md`, and the matching and comparison rules in `marketplace-product-research/references/product-schema.md`; read both before your first call in a conversation.
 
 ## Steps
 
-1. **Identify the product exactly.** Best: identifiers or links (ASIN, Walmart item ID, TCIN, Lowe's product ID, Menards SKU, UPC, store links). Otherwise brand plus model number ("De'Longhi EC685"). A vague name ("a good espresso machine") is product research, not a price check: hand over to `product-research/guide.md`. Note the country, condition (new, used, refurbished) and buyer ZIP or postal code if the user gives one.
+1. **Identify the product exactly.** Best: identifiers or links (ASIN, Walmart item ID, TCIN, Lowe's product ID, Menards SKU, UPC, store links). Otherwise brand plus model number ("De'Longhi EC685"). A vague name ("a good espresso machine") is product research, not a price check: hand over to `marketplace-product-research/guide.md`. Note the country, condition (new, used, refurbished) and buyer ZIP or postal code if the user gives one.
 
 2. **Plan the lookups** (one run per marketplace; several products fit in one run):
    - Amazon: `mode: "product"` with the ASIN for the listing, plus `mode: "offers"` with the same ASIN for every seller's price (`maxPages: 1` gives up to 10 offers). Without an ASIN, `mode: "search"` with brand and model, `maxResults` 5, then take the matching ASIN.
@@ -24,9 +24,9 @@ The input and output of each Actor are in `product-research/references/actor-con
 
 3. **Estimate the cost** with the price table. A typical check (Amazon product + offers, Walmart, Target search, Google Shopping, eBay) is about USD 0.38. If the estimate is USD 0.50 or less, run now and report the cost afterwards; above it, run only after the user agrees.
 
-4. **Run, wait and fetch** as in `product-research/guide.md`: start the runs together, call `get-actor-run` with `waitSecs: 45` until each run is terminal (up to 8 times), then `get-dataset-items` and the summary record. Never invent a price or a seller.
+4. **Run, wait and fetch** as in `marketplace-product-research/guide.md`: start the runs together, call `get-actor-run` with `waitSecs: 45` until each run is terminal (up to 8 times), then `get-dataset-items` and the summary record. Never invent a price or a seller.
 
-5. **Match** rows to the product with the rules in `product-research/references/product-schema.md`. Drop accessories, bundles and other models; count what you dropped. Keep possible matches separately and mark them.
+5. **Match** rows to the product with the rules in `marketplace-product-research/references/product-schema.md`. Drop accessories, bundles and other models; count what you dropped. Keep possible matches separately and mark them.
 
 ## Answer format
 
@@ -38,7 +38,7 @@ The input and output of each Actor are in `product-research/references/actor-con
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Amazon offers come back empty: the listing has a single seller or offers are hidden for the storefront; use the product row's price and seller.
 - A marketplace has no matching product: say "not found at <merchant>" rather than showing a different model.
 - Prices differ by store or ZIP code: say which store or ZIP each price came from (Walmart `storeCity`, Target `storeName`, Lowe's and Menards `storeName`).

@@ -13,7 +13,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 - AI answers change between runs and days. Report one run as a snapshot and only call something a trend after two or more runs with the same `trackingId` and the same prompt list.
 - A row whose `error` field is filled was not charged. Count it as "check failed", never as "not mentioned".
 - Free Apify accounts were capped at 20 result rows per run on the rank tracker and the content auditor (observed 2026-11-04; the current READMEs no longer state a cap). If exactly 20 rows come back from a larger request on a free account, treat it as that cap.
-- Always compute a cost from the prices in this file. A run response can include usage or cost fields (for example `usageTotalUsd`); those are Apify's internal platform usage and are far lower than the billed price, so never report them as the cost.
+- Always compute a cost from the prices in this file. A run response can include usage or cost fields (for example `usageTotalUsd`); those depend on the account and its plan, so never report them as the cost.
 
 ---
 

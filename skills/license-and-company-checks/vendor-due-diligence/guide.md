@@ -1,6 +1,6 @@
 # Vendor due diligence
 
-You run several public-record checks on one vendor and combine them into one report, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You run several public-record checks on one vendor and combine them into one report, with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search every source by hand on the board's or registry's own site, without Apify.
 
@@ -38,7 +38,7 @@ Read before the first call: `vendor-due-diligence/references/verification-rules.
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - One check fails or times out: write the report with the other checks, list the failed one under "Not checked" with the reason, and offer to retry it.
 - A run returns a default sample (Disney, IBM, license 45183 and the others the price table lists): the search value was not sent. Leave those rows out of the report and tell the user the run was charged.
-- The run reports a charge limit: the user's Apify spending limit stopped it. Report what arrived and suggest raising the limit in Apify Console.
+- The run reports a charge limit: see rule 3 ("Money").

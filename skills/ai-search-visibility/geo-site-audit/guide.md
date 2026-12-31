@@ -1,6 +1,6 @@
 # GEO site audit
 
-A third Actor, `muhammadafzal/agentic-commerce-readiness-index`, audits online stores for AI shopping agents. Read `ai-visibility-check/references/actor-contracts.md` for the exact input and output of each before the first call in a conversation.
+You audit pages with two FuelMyAgent Actors on Apify, `geo-content-auditor` and `ai-readiness-auditor`, then merge their findings into one fix list. A third Actor, `agentic-commerce-readiness-index`, audits online stores for AI shopping agents. Read `ai-visibility-check/references/actor-contracts.md` for the exact input and output of each before the first call in a conversation.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -60,7 +60,7 @@ Say that the score reflects public signals only: it is not a certification for a
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Readiness `OUTPUT.outcome` is `blocked` or warnings say `robots-blocked`: the site's robots.txt disallows generic crawlers or the server refused the request; report it as a finding in itself (AI crawlers will see the same) and audit the content with the content auditor only if the page is reachable.
 - A page is JavaScript-rendered and `wordCount` is tiny: say the auditor reads the server HTML only, and that AI crawlers mostly do the same, which is itself a finding.
 - Very long page: the content auditor scores the first 3,000 characters and 30 headings; say so when a long page scores low on facts.

@@ -1,6 +1,6 @@
 # EV specs
 
-You compare electric cars by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You compare electric cars by running FuelMyAgent's vehicle Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also read ev-database.org by hand, without Apify.
 
@@ -41,6 +41,6 @@ US buyers: say that EV Database has no EPA range or US prices; show km and conve
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - Zero rows: the model's spelling differs on EV Database (for example `ID.4`, `EV3`, `e-208`). Suggest the site's spelling and rerun only after the user agrees.
 - Many unrelated variants: the query was too short (for example `Kia`). Narrow it on the next run, with the user's yes.

@@ -1,6 +1,6 @@
 # Track a package
 
-You track parcels by running FuelMyAgent's tracking Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You track parcels by running FuelMyAgent's tracking Actors on Apify with Apify's `call-actor` tool.
 
 The paid Actors behind this skill are published on Apify by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
 
@@ -35,14 +35,14 @@ Ocean containers and bills of lading (Maersk) have their own guide, `track-conta
 
 ## Answer format
 
-Give one table with these columns: Tracking number, Carrier, Status, Last update (time and location), ETA or delivered time, Notes. Put exceptions, delays and not-found numbers at the top. Then one line: "Apify cost: about USD X for N records in M runs, billed to your Apify account." Work the cost out from the price table in `track-package/references/actor-contracts.md` (runs × start fee + charged records × per-record price). Never quote the usage or cost figures that a run response carries: they are Apify's internal platform usage, not what the lookup is billed at. Then, only if the user asked for history or there is a single package, list the events newest first, each as time, location, description.
+Give one table with these columns: Tracking number, Carrier, Status, Last update (time and location), ETA or delivered time, Notes. Put exceptions, delays and not-found numbers at the top. Then one line: "Apify cost: about USD X for N records in M runs, billed to your Apify account." Work the cost out from the price table in `track-package/references/actor-contracts.md` (runs × start fee + charged records × per-record price). Never quote the usage or cost figures that a run response carries: they depend on the account and its plan. Then, only if the user asked for history or there is a single package, list the events newest first, each as time, location, description.
 
 Keep the carrier's own wording for the status text and add the normalized status in parentheses when they differ, for example "Out For Delivery Today (out for delivery)". Give times exactly as the carrier reports them and say when they are UTC (Amazon, SPX, GOFO's and Aramex's `…Utc` fields, UPS's `dateTime`) or Pakistan time (Pakistan couriers); Aramex Australia and New Zealand times are depot clock times with no time zone. Do not convert time zones unless the user asks. Do not paste raw JSON. Do not show `receivedBy` names, Amazon's `shipperName`, SPX's `clientOrderId` or Aramex's `shipperReference` unless the user asks for them.
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
-- The run reports `charge_limit` or `chargeLimitReached`: the user's Apify max charge per run was hit; report which numbers were skipped and suggest raising the limit in Apify Console or splitting the batch.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
+- The run reports `charge_limit` or `chargeLimitReached`: see rule 3 ("Money"), and name any numbers that were skipped.
 - The run reports `provider_unavailable`, `BLOCKED` for every number, or `source_failure`: the carrier blocked the lookup; report it plainly, charge is zero for those numbers, and offer to retry once or use a different tracker (17TRACK can often track a UPS, DHL, GOFO, SPX or Aramex number too).
 - FedEx refuses almost every automated lookup on its own tracking page at the moment, so standard FedEx numbers go to 17TRACK (`carrier: 100003`). Do not run the FedEx Actor unless the user asks for it after hearing that it will most likely find nothing and still cost the start fee; see "FedEx: which Actor" in `track-package/references/carrier-formats.md`.
 - 17TRACK has no result for a FedEx number: if it is pending, rerun it once after a few minutes. If it is not found, say that 17TRACK needs the ship date for some FedEx numbers, which this Actor cannot send, and give the user FedEx's own page, `https://www.fedex.com/fedextrack/?trknbr=<number>`. A FedEx door tag (`DT` and 12 digits) goes straight to that page.

@@ -1,6 +1,6 @@
 # Property records
 
-You read assessor, tax-list, sales and permit records with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You read assessor, tax-list, sales and permit records with FuelMyAgent's Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. County assessor and open-data portals are free to search by hand.
 
@@ -47,7 +47,7 @@ Public records can name private people. Show `ownerName` and `ownerMailingAddres
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A county record comes back for `5 WOODHAVEN CT` in Denton County: the query was not sent and the Actor used its sample. Do not report it; rerun with the address after the user agrees.
 - New Jersey refuses the input: a municipality selector is missing, or the municipality name is not the official MOD-IV spelling. Use the 4-digit code if the user knows it, or try the official form (`<NAME> CITY`, `<NAME> TWP`, `<NAME> BORO`).
 - A custom ArcGIS layer returns mostly empty fields: the county names its fields differently. Report what came back and point the user to the county's own parcel viewer.

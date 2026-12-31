@@ -1,6 +1,6 @@
 # Skills to learn
 
-You match the skills employers ask for to edX courses, with FuelMyAgent's edX Actor on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run` and `get-dataset-items`.
+You match the skills employers ask for to edX courses, with FuelMyAgent's edX Actor on Apify with Apify's `call-actor` tool.
 
 The Actor is published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also browse edX by hand, without Apify.
 
@@ -35,6 +35,6 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - A skill returns no courses: there is no edX topic page for it. Say so and suggest a broader topic (for example `data-analysis` for a specific BI tool).
 - Python courses come back for another skill: the topic was not sent and the Actor used its default. Leave them out and tell the user the run was charged.

@@ -1,6 +1,6 @@
 # Classifieds search
 
-You find and compare second-hand listings by running FuelMyAgent's classifieds Actors on Apify with Apify's `call-actor` tool. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`, which you need to collect results.
+You find and compare second-hand listings by running FuelMyAgent's classifieds Actors on Apify with Apify's `call-actor` tool.
 
 The Actors are published on Apify Store by FuelMyAgent, who is paid for every run. Each run is billed to the user's own Apify account. The user can also search each site by hand, without Apify.
 
@@ -43,7 +43,7 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - The rows are San Francisco cars (Craigslist), iPhones (OfferUp, Ricardo, Chợ Tốt) or Canadian cars (Kijiji) when the user asked for something else: a field was missing and the Actor ran its sample search. Say so, do not present those rows, and rerun with the corrected input only after the user agrees, since the rows were charged.
 - Craigslist returns cars and trucks: `categories` was not sent. Same handling.
 - Gumtree returns nothing for `za` or names it in `blockedRegions`: South Africa is not available. Say so; nothing was charged beyond the start fee.

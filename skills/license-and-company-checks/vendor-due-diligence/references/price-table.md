@@ -4,7 +4,7 @@ This is the only price list for this topic. Every skill works out costs from thi
 
 A record is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's default memory: one event for every Actor below except `sec-form-d-scraper` (4 GB, four events); `minnesota-franchise-registrations-scraper` has no start event. The start fee column below is the total per run, with those extra events already included. A lookup that finds nothing normally charges only the start fee. Not documented either way: whether the Impressum Actor bills the empty record it writes for a site without a legal notice, and whether Arizona rows removed by its status and classification filters are billed.
 
-Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those are Apify's internal platform usage, not what the run is billed at, so never report them as the cost.
+Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those depend on the account and its plan, so never report them as the cost.
 
 ## Contractor licenses
 

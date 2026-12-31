@@ -1,6 +1,6 @@
 # Find a shipping location
 
-You find carrier locations by running the `shipping-location-finder` Actor on Apify with Apify's `call-actor` tool. The Actor is published by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run, and each run is billed to the user's own Apify account. It is not a USPS, UPS or FedEx service, and the carriers' own location finders on their websites are free. Apify also offers `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You find carrier locations by running the `shipping-location-finder` Actor on Apify with Apify's `call-actor` tool. The Actor is published by FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run, and each run is billed to the user's own Apify account. It is not a USPS, UPS or FedEx service, and the carriers' own location finders on their websites are free.
 
 Read the "Shipping locations" section of `track-package/references/actor-contracts.md` before the first call. The Actor covers the United States only and lists locations; tracking a parcel belongs to the `track-package/guide.md` guide.
 
@@ -24,7 +24,7 @@ Read the "Shipping locations" section of `track-package/references/actor-contrac
 
 One table, nearest first: Carrier, Name, Type, Address (street, city, state, ZIP), Distance in miles, Hours, Phone, Link (`sourceUrl`). When `distanceIsApproximate` is true, mark the distance as approximate; it is then measured between ZIP-code centers, so a location in the searched ZIP code shows 0.
 
-Then one line: "Apify cost: about USD X for N locations in M runs, billed to your Apify account." Work it out as runs × USD 0.006251 + locations × USD 0.065442. Never quote the usage or cost figures that a run response carries: they are Apify's internal platform usage, not what the search is billed at.
+Then one line: "Apify cost: about USD X for N locations in M runs, billed to your Apify account." Work it out as runs × USD 0.006251 + locations × USD 0.065442. Never quote the usage or cost figures that a run response carries: they depend on the account and its plan.
 
 Rules:
 - USPS `hours` are keyed by service (lobby, retail window, last collection and others). Show the hours for the service the user asked about, otherwise the main business hours, and say which they are. UPS rows carry the location's weekly hours. FedEx rows have no hours: say so and give the link.
@@ -34,6 +34,6 @@ Rules:
 
 ## When things go wrong
 
-- The fuelmyagent server is not connected, or a call returns an authorization error: tell the user to sign in to Apify (a free account works) for the fuelmyagent server in their app's connector or MCP settings, then retry. In Claude this is the plugin's Connectors tab, in Claude Code `/mcp`.
+- No connected tool can start a scraper (a connector that has only `search-actors` and `fetch-actor-details` cannot), or a call returns an authorization error: do not look for a substitute. Tell the user to add the FuelMyAgent connector, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, in their app's connector or MCP settings and to sign in to Apify (a free account works), then retry. In Claude Code this plugin brings it as the `fuelmyagent` server: sign in with `/mcp`.
 - USPS is marked `blocked` in `carrierOutcomes`: USPS refuses some automated lookups. The UPS and FedEx rows of that run are still valid and only saved locations are charged. Offer to retry USPS alone once, with `carriers: ["USPS"]`.
 - The user wants every location in a city or state: the search is capped at 25 miles and 200 locations per run. Offer one search per ZIP code, show the cost first and wait for a yes.
