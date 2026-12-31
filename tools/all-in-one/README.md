@@ -4,9 +4,10 @@ One marketplace for every [FuelMyAgent](https://fuelmyagent.com) plugin. The plu
 
 ## One plugin for everything, or one for one job
 
-- **`fuelmyagent`** has every job in one plugin: {skills} skills, {guides} guides, {workflows} ready-made workflows and {scrapers} scrapers, with one install and one Apify sign-in. Install it if you want more than one job.
+- **`fuelmyagent`** has the jobs of the first eleven single plugins in one: {skills} skills, {guides} guides, {workflows} ready-made workflows and {scrapers} scrapers, with one install and one Apify sign-in. Install it if you want more than one job.
 - **A single plugin** from [the table below](#plugins) does one job. Install it if you want just that job.
-- **Not both.** With `fuelmyagent` and a single plugin installed together, your AI sees the same skills twice. Install one or the other.
+- **Four single plugins are newer** and not part of `fuelmyagent` yet: `finance-markets-data`, `software-market-research`, `b2b-prospecting` and `scholarly-research`. `fuelmyagent` can start their scrapers through its `live-web-data` skill, but it does not have their detailed guides.
+- **Not both.** With `fuelmyagent` and one of the first eleven installed together, your AI sees the same skills twice. Install one or the other. The four newer plugins can be installed beside `fuelmyagent`.
 
 The skills of `fuelmyagent`:
 
@@ -175,6 +176,10 @@ A scraper run costs money on your Apify account, a web search does not. Your AI 
 | Plugin | Install name | Server | Claude app | What your agent can do |
 |---|---|---|---|---|
 {plugin_rows}
+| [Finance & Markets Data](https://github.com/FuelMyAgent/finance-markets-data) | `finance-markets-data` | `market-data` | [Add](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=finance-markets-data) | Look up stock, ETF and crypto quotes, FRED and IMF economic figures, 13F holdings, fund ratings and market news. Data only: no advice, no trading |
+| [Software Market Research](https://github.com/FuelMyAgent/software-market-research) | `software-market-research` | `software-market-data` | [Add](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=software-market-research) | Turn App Store and Google Play reviews into counted themes, list software alternatives, find GitHub repositories, see what developers ask, get tech news |
+| [B2B Prospecting](https://github.com/FuelMyAgent/b2b-prospecting) | `b2b-prospecting` | `prospecting-data` | [Add](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=b2b-prospecting) | Look up LinkedIn company pages from your links, shortlist agencies on Clutch, add company data and a fit score to your lead list, flag throwaway email domains. Never sends messages |
+| [Scholarly Research](https://github.com/FuelMyAgent/scholarly-research) | `scholarly-research` | `scholarly-data` | [Add](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=scholarly-research) | Find papers on OpenAlex, Semantic Scholar and Google Scholar, check citation counts, write literature overviews with a source for each claim |
 
 ## What it costs
 

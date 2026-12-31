@@ -369,6 +369,125 @@
         "email": "info@fuelmyagent.com",
         "url": "https://fuelmyagent.com"
       }
+    },
+    {
+      "name": "finance-markets-data",
+      "displayName": "Finance & Markets Data: Quotes, Economy, Funds and 13F Holdings",
+      "description": "Finance & Markets Data: look up stock, ETF, index and crypto quotes and price history, FRED and IMF economic figures, Morningstar fund ratings, SEC 13F holdings, and market headlines, articles and trader ideas. Every figure shows its source and date. Data only, with no investment advice and no trading. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/finance-markets-data.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "stock quotes",
+        "price history",
+        "crypto prices",
+        "economic data",
+        "fred",
+        "imf",
+        "etf",
+        "mutual funds",
+        "13f holdings",
+        "market news"
+      ],
+      "homepage": "https://github.com/FuelMyAgent/finance-markets-data",
+      "repository": "https://github.com/FuelMyAgent/finance-markets-data",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "software-market-research",
+      "displayName": "Software Market Research: App Reviews, Alternatives and Developer Trends",
+      "description": "Software Market Research: turn App Store and Google Play reviews into counted themes, search iPad App Store listings, list software alternatives from AlternativeTo, find GitHub repositories, see what developers ask on Stack Overflow and devRant, and get tech news briefs from Techmeme and Slashdot. Never shows user names. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/software-market-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "app reviews",
+        "app store",
+        "google play",
+        "software alternatives",
+        "competitor research",
+        "github",
+        "stack overflow",
+        "developer research",
+        "tech news"
+      ],
+      "homepage": "https://github.com/FuelMyAgent/software-market-research",
+      "repository": "https://github.com/FuelMyAgent/software-market-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "b2b-prospecting",
+      "displayName": "B2B Prospecting: Company Lookup, Agencies and Lead Enrichment",
+      "description": "B2B Prospecting: look up LinkedIn company pages and public business profiles from links you supply, shortlist agencies on Clutch with rates and ratings, find pain points in agency reviews you may use, add AI company data and a fit score to a lead list, and flag throwaway email domains. Lawful B2B use only; never searches for people, screens candidates, guesses emails or sends messages. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/b2b-prospecting.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "b2b prospecting",
+        "lead enrichment",
+        "linkedin company data",
+        "agency finder",
+        "clutch",
+        "icp score",
+        "account research",
+        "agency reviews",
+        "disposable email",
+        "crm enrichment"
+      ],
+      "homepage": "https://github.com/FuelMyAgent/b2b-prospecting",
+      "repository": "https://github.com/FuelMyAgent/b2b-prospecting",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
+    },
+    {
+      "name": "scholarly-research",
+      "displayName": "Scholarly Research: Papers, Citations and Literature Reviews",
+      "description": "Scholarly Research: find papers on OpenAlex, Semantic Scholar and Google Scholar, check citation counts by DOI on OpenCitations, write literature overviews with a source for each claim, and search open access books, NASA technical reports, gene symbols and drug targets. Cites only works it fetched, with a DOI or link. Pay per result on Apify.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/scholarly-research.git"
+      },
+      "category": "productivity",
+      "tags": [
+        "academic papers",
+        "literature review",
+        "citations",
+        "google scholar",
+        "semantic scholar",
+        "openalex",
+        "open access books",
+        "nasa reports",
+        "gene symbols",
+        "drug targets"
+      ],
+      "homepage": "https://github.com/FuelMyAgent/scholarly-research",
+      "repository": "https://github.com/FuelMyAgent/scholarly-research",
+      "license": "MIT",
+      "author": {
+        "name": "FuelMyAgent",
+        "email": "info@fuelmyagent.com",
+        "url": "https://fuelmyagent.com"
+      }
     }
   ]
 }

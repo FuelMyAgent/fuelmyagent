@@ -158,6 +158,58 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Data & Analytics"
+    },
+    {
+      "name": "finance-markets-data",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/finance-markets-data.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "software-market-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/software-market-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "b2b-prospecting",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/b2b-prospecting.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "scholarly-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/FuelMyAgent/scholarly-research.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
     }
   ]
 }

@@ -38,7 +38,13 @@ PLUGINS = [
     "travel-fare-finder",
     "vehicle-equipment-market",
     "resale-classifieds",
+    "finance-markets-data",
+    "software-market-research",
+    "b2b-prospecting",
+    "scholarly-research",
 ]
+# Plugins without a page on fuelmyagent.com yet: their homepage is the repository. Take a name out once its page is live.
+NO_PAGE = {"finance-markets-data", "software-market-research", "b2b-prospecting", "scholarly-research"}
 NAME = "fuelmyagent"  # the part after @ in an install id: never change it, or installed plugins stop updating in Codex
 CLAUDE_APP = "https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin="
 OWNER = {"name": "FuelMyAgent", "email": "info@fuelmyagent.com", "url": "https://fuelmyagent.com"}
@@ -79,7 +85,7 @@ def build(unified):
             "source": {"source": "url", "url": url},
             "category": entry["category"],
             "tags": entry["tags"],
-            "homepage": f"https://fuelmyagent.com/plugins/{repo}",
+            "homepage": f"https://github.com/FuelMyAgent/{repo}" if repo in NO_PAGE else f"https://fuelmyagent.com/plugins/{repo}",
             "repository": f"https://github.com/FuelMyAgent/{repo}",
             "license": plugin["license"],
             "author": OWNER,

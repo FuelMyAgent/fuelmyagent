@@ -1,6 +1,6 @@
 {
   "name": "fuelmyagent",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Every FuelMyAgent job in one plugin: package tracking, business leads, competitor ads and social trends, product prices and suppliers, AI search visibility, homes and property, license and company checks, jobs and salaries, travel fares, used cars and equipment, second-hand prices, and live data from other websites and public sources, with 359 scrapers in all. One install and one Apify sign-in. Runs paid FuelMyAgent scrapers on your own Apify account.",
   "author": {
     "name": "FuelMyAgent",
