@@ -1,8 +1,8 @@
 # Price table
 
-This is the only price list for this topic. Every skill works out costs from this file. Paths in this file are relative to the skill folder. The prices are Apify Store pay-per-event prices on the FREE tier, read from each Actor's live listing on 2026-12-29. Paid Apify plans pay the same or less: up to about 20 percent less on the top tiers for most Actors, about a third less for Florida DBPR and Minnesota franchises, up to 40 to 60 percent less for NASBA, Colorado and Connecticut, and only about 12 percent less for FMCSA. All Actors belong to Apify user `muhammadafzal`.
+This is the only price list for this topic. Every skill works out costs from this file. Paths in this file are relative to the skill folder. The prices are Apify Store pay-per-event prices on the FREE tier, read from each Actor's live listing on 2027-01-02. Paid Apify plans pay the same or less: up to about 20 percent less on the top tiers for most Actors, about a third less for Florida DBPR and Minnesota franchises, up to 40 to 60 percent less for NASBA, Colorado and Connecticut, and only about 12 percent less for FMCSA. All Actors belong to Apify user `muhammadafzal`.
 
-A record is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's default memory: one event for every Actor below except `sec-form-d-scraper` (4 GB, four events); `minnesota-franchise-registrations-scraper` has no start event. The start fee column below is the total per run, with those extra events already included. A lookup that finds nothing normally charges only the start fee. Not documented either way: whether the Impressum Actor bills the empty record it writes for a site without a legal notice, and whether Arizona rows removed by its status and classification filters are billed.
+A record is charged when it is written to the dataset. Every run also charges a start event for each started GB of the Actor's default memory: one event for every Actor below except `sec-form-d-scraper` (4 GB, four events); `minnesota-franchise-registrations-scraper` has no start event. The start fee column below is the total per run, with those extra events already included. A lookup that finds nothing normally charges only the start fee. Arizona rows removed by its status, type and classification filters are not charged. Not documented either way: whether the Impressum Actor bills the empty record it writes for a site without a legal notice.
 
 Always estimate as **runs × start fee + records × price per record**. A run response can include usage or cost fields (for example `usageTotalUsd`). Those depend on the account and its plan, so never report them as the cost.
 
@@ -10,7 +10,7 @@ Always estimate as **runs × start fee + records × price per record**. A run re
 
 | Actor (tool slug) | Source | Charged per | Price per record | Start fee per run | Result cap field (default) | Example |
 |---|---|---|---|---|---|---|
-| `az-roc-contractor-license-scraper` | Arizona Registrar of Contractors | license | **USD 0.134377** | USD 0.006251 | `maxResults` (100) | 1 license: about USD 0.14 |
+| `az-roc-contractor-license-scraper` | Arizona Registrar of Contractors | license | USD 0.003 | USD 0.006251 | `maxResults` (100) | 1 license: about USD 0.01 |
 | `cslb-california-scraper` | California Contractors State License Board | license | USD 0.025001 | USD 0.006251 | `maxResults` (100) | 1 license: about USD 0.03 |
 | `colorado-contractor-leads` | Colorado DORA (electrical and plumbing contractors) | license | USD 0.01 | USD 0.005 | `maxResults` (25) | 1 license: about USD 0.02 |
 | `connecticut-contractor-directory-leads-scraper` | Connecticut DCP eLicense | credential | USD 0.0009 | USD 0.005 | `maxResults` (25) | 3 credentials: about USD 0.01 |
@@ -65,12 +65,12 @@ Always estimate as **runs × start fee + records × price per record**. A run re
 
 ## Typical checks
 
-- One contractor license on most state boards: about USD 0.01 to 0.03. Arizona: about USD 0.14 a license.
+- One contractor license on any of the 16 state boards: about USD 0.01 to 0.03.
 - Several Virginia licenses: one run for every 10 numbers, because DPOR refuses longer runs. 25 licenses in 3 runs: about USD 0.17.
 - One professional license (CPA, broker, California or Illinois board, daycare, cannabis license, USDOT number): about USD 0.01 to 0.04.
 - One company record (state registry, SEC, nonprofit, KRS): about USD 0.01 to 0.06.
 - One sanctions name screen: about USD 0.01 to 0.11, depending on how many rows match.
-- A standard vendor check (one license, one registry record, a sanctions screen of the company and up to two named principals with up to 50 rows each, and up to 20 recent court opinions naming the company): about USD 0.05 to 0.60; an Arizona license adds about USD 0.13. Most of the range is the sanctions rows and court items actually returned: a name with no sanctions hits costs about USD 0.006.
+- A standard vendor check (one license, one registry record, a sanctions screen of the company and up to two named principals with up to 50 rows each, and up to 20 recent court opinions naming the company): about USD 0.05 to 0.60. Most of the range is the sanctions rows and court items actually returned: a name with no sanctions hits costs about USD 0.006.
 
 ## Defaults that cost money or hide records
 
@@ -80,4 +80,4 @@ Several Actors fall back to a sample value or an "active only" filter when a fie
 - **Active-only defaults to override**: Washington `activeRegistrationOnly` (send `false`), Illinois roofing `includeInactiveStatuses` (send `true`), California DCA `includeInactive` (send `true`), Colorado `licenseStatus` (send `"ALL"`), Connecticut `licenseStatus` (send `"ALL"`), California cannabis `licenseStatus` (send `"All statuses"`), Florida `statuses` (send `[]`).
 - **Narrow defaults to override**: Florida `cities` ["Miami"], `licenseTypes` ["CGC"] and `onlyBusinessLeads` true (send `[]`, `[]`, `false`); Connecticut `contractorTypes` ["HOME_IMPROVEMENT"] (send `["ALL"]`); Washington `contractorTypes` ["Construction Contractor"]; Michigan `licenseType` "Residential Builder Individual"; California DCA `agency` "professionalFiduciaries"; SEC EDGAR `formTypes` all four forms; KRS `toYear` 2025.
 - **Sources that list active records only**, so absence means "not on the active list" rather than "never licensed": Oregon CCB, New York DOS, the Oregon part of the three-state registry, Wisconsin franchises, and for Pennsylvania and Colorado the daycare datasets.
-- **Expensive per record**: Arizona ROC (USD 0.13), CSLB and TDLR (USD 0.025), Sunbiz (USD 0.016), Minnesota franchises (USD 0.015), Wisconsin franchises (USD 0.014). Send the smallest cap that answers the question.
+- **Expensive per record**: CSLB and TDLR (USD 0.025), Sunbiz (USD 0.016), Minnesota franchises (USD 0.015), Wisconsin franchises (USD 0.014). Send the smallest cap that answers the question.

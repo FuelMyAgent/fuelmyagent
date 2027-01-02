@@ -17,8 +17,7 @@ The guide is free. Each source is a pay-per-event Actor that FuelMyAgent publish
    - Look up by license number or other identifier with a cap of 1, never by name with the default cap.
    - Batch identifiers into one run where the Actor takes a list.
    - Ask only for the filings needed, for example `formTypes: ["10-K", "8-K"]` on SEC EDGAR, because every filing returned is billed.
-   - Arizona ROC at USD 0.134 a license is the most expensive lookup: check one license number at a time.
    Examples: one California contractor license about USD 0.03; one CPA lookup about USD 0.01 to 0.03; one Sunbiz company about USD 0.02 by FEI/EIN or up to USD 0.06 by name; one sanctions name about USD 0.01 with no hits, up to about USD 0.11; a standard vendor check about USD 0.05 to 0.60; 50 contractors on CSLB by license number in one run about USD 1.26.
-7. Add the rough time: about 10 to 15 seconds a license for CSLB; Arizona with detail pages is much slower; Florida is slower when DBPR blocks the direct download and the Actor falls back to a browser; Wisconsin takes longer as `maxPages` grows. Other run times are not published.
+7. Add the rough time: about 10 to 15 seconds a license for CSLB; about 3 to 4 seconds for one Arizona license; Florida is slower when DBPR blocks the direct download and the Actor falls back to a browser; Wisconsin takes longer as `maxPages` grows. Other run times are not published.
 
 If the user then says to go ahead, hand over to `contractor-license-check/guide.md`, `professional-license-check/guide.md`, `company-records-check/guide.md`, `sanctions-screening/guide.md` or `vendor-due-diligence/guide.md`, which ask for the yes before the first paid run.

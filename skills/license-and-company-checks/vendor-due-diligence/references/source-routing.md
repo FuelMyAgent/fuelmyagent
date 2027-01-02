@@ -8,7 +8,7 @@ Contracts: `contractor-license-check/references/contractor-contracts.md` (Virgin
 
 | State | Board and scope | Actor | Look up by | Notes |
 |---|---|---|---|---|
-| Arizona | Registrar of Contractors | `az-roc-contractor-license-scraper` | license number, business name, qualifying party | USD 0.134 a record; send `scrapeDetailPage: true` |
+| Arizona | Registrar of Contractors | `az-roc-contractor-license-scraper` | license number, business name, qualifying party | bond, complaints and dates need `scrapeDetailPage: true` |
 | California | Contractors State License Board | `cslb-california-scraper` | license number, business name, personnel name | bonds, workers' comp, discipline; ZIP search broken |
 | Colorado | DORA electrical and plumbing contractors only | `colorado-contractor-leads` | license number, company name | general contractors are licensed locally and are not covered |
 | Connecticut | DCP contractor credentials, 17 trades | `connecticut-contractor-directory-leads-scraper` | license number or credential code, name | send `contractorTypes: ["ALL"]` |

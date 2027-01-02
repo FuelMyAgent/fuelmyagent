@@ -8,7 +8,7 @@ Every input below rejects or ignores fields it does not list; never add fields. 
 
 ## Arizona: `az-roc-contractor-license-scraper`
 
-Arizona Registrar of Contractors (roc.az.gov), live portal through a browser. One record per license. **USD 0.134 per record**, the most expensive source in FuelMyAgent: send `maxResults` 1 for a number and at most 3 for a name, and say the price before the run.
+Arizona Registrar of Contractors (roc.az.gov), live portal. One record per license: send `maxResults` 1 for a number and 3 to 5 for a name.
 
 Input, one license with the detail page:
 ```json
@@ -18,8 +18,8 @@ By business name: `{"companyNames": ["Desert Sun Roofing"], "scrapeDetailPage": 
 - `licenseNumbers`: direct single-record lookup (leading zeros handled). `companyNames`: business names, partial match, each a separate search. `qualifyingPartyNames`: qualifying party, "First Last". `cities`: Arizona cities; can match thousands, so never use for a verification.
 - `scrapeDetailPage` (default **false**): must be `true` for a verification; without it, issue and renewal dates, bond, complaints, classifications list and personnel are empty.
 - `scrapeComplaints` (default false, needs the detail page): per-complaint records (date, type, status, summary); the portal shows only the prior two years.
-- `licenseStatus` (`ALL` default, `ACTIVE`, `SUSPENDED`, `EXPIRED`, `REVOKED`, `CANCELLED`), `licenseType` (`ALL` default, `RESIDENTIAL`, `COMMERCIAL`, `DUAL`), `licenseClassification` (code such as `B-1`, `R-11`, `C-37`): `licenseType` is chosen in the portal's search form when offered; `licenseStatus` and `licenseClassification` are applied after the search. Leave all three at the defaults for a verification.
-- `maxResults`: default **100**; 0 means no limit. `resultsPerPage` (`10`, `20`, `50`), `maxConcurrency` (1 to 20, default 3): leave as they are.
+- `licenseStatus` (`ALL` default, `ACTIVE`, `SUSPENDED`, `EXPIRED`, `REVOKED`, `CANCELLED`), `licenseType` (`ALL` default, `RESIDENTIAL`, `COMMERCIAL`, `DUAL`), `licenseClassification` (code such as `B-1`, `R-11`, `C-37`): they are applied after the search, and removed rows are not charged. Leave all three at the defaults for a verification.
+- `maxResults`: default **100**; 0 means no limit.
 
 Dataset row: `license_number`, `business_name`, `dba_name`, `qualifying_party`, `license_status` (Active, Suspended, Expired, Revoked, Cancelled), `license_type` (inferred), `entity_type`, `primary_classification`, `classification_description`, `classifications[]` {code, description}, `city`, `state`, `zip`, `business_phone`, `issued_date`, `renewed_through_date`, `bond_company`, `bond_number`, `bond_type`, `bond_amount`, `bond_status`, `bond_effective_date`, `bond_expiration_date`, `complaint_count`, `open_cases`, `resolved_cases`, `disciplined_cases`, `complaints[]` {date, type, status, summary}, `personnel[]` {name, position}, `profile_url`, `scraped_at`, `source_url`.
 
