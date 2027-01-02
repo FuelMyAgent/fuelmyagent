@@ -15,7 +15,7 @@ Read before the first call: `agent-broker-leads/references/agent-contracts.md` (
    - United States, commercial: `crexi-commercial-real-estate-scraper` listings in the city, then group by `brokerName` and `brokerCompany`.
    - UK: `rightmove-market-intelligence` with `dataTypes: ["AGENT"]`, `includeMarketReport: false`.
    - Italy: `immobiliare-it-scraper` with `/agenzie-immobiliari/<city>/`.
-   - UAE, Egypt, Bahrain, Qatar, Saudi Arabia: `propertyfinder-brokers-emails` with the market in `countries` and `maxPagesPerCountry` of `ceil(count / 19)`. The directory is not filtered by city or speciality. Never use Dubizzle's broker mode (USD 0.16 a broker).
+   - UAE, Egypt, Bahrain, Qatar, Saudi Arabia: `propertyfinder-brokers-emails` with the market in `countries` and `maxPagesPerCountry` of `ceil(count / 19)`. The directory is not filtered by city or speciality. Do not use Dubizzle's broker mode: its rows held no phone or email on 2027-01-02.
    - Australia, New Zealand, Northern Ireland, Spain, Portugal, Pakistan: no agent directory. Take the agents from a listing search in the area (`property-search/guide.md` guide) and group the rows by agent and agency.
    - The agent behind specific listings: read `agentName`, `agentPhone`, `agentEmail` or `brokerage` from those listing rows; no new run is needed when the rows are already in the conversation.
 
