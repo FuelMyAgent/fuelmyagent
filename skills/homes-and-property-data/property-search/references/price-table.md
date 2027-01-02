@@ -22,7 +22,7 @@ Always estimate as **runs × start fee + records × price per record**. A run re
 | `immowelt-property-listings-scraper` | Immowelt (Germany) | listing | USD 0.003001 | USD 0.006251 | `maxResults` (20) | 30 listings: about USD 0.10 |
 | `domain-scraper` | Domain.com.au (Australia) | listing | USD 0.002001 | USD 0.006251 | `maxListings` (20) | 20 listings: about USD 0.05 |
 | `realestate-au-nz-search` | realestate.co.nz (New Zealand) | listing | USD 0.005001 | USD 0.006251 | `maxResults` (25) | 20 listings: about USD 0.11 |
-| `dubizzle-search-detail-brokers` | Dubizzle (UAE) | listing: USD 0.012 with `fetchDetails: true`; USD 0.003 for a plain search row or a broker row | see previous column | USD 0.017069 | `maxResults` (default **1**) | 20 detailed listings: about USD 0.26 (20 plain search rows: about USD 0.08) |
+| `dubizzle-search-detail-brokers` | Dubizzle (UAE) | listing or broker profile: USD 0.012 with `fetchDetails: true`; USD 0.003 for a plain search row or a broker from the directory list | see previous column | USD 0.017069 | `maxResults` (default **1**) | 20 detailed listings: about USD 0.26 (20 plain search rows: about USD 0.08) |
 | `zameen-com-scraper` | Zameen.com (Pakistan) | listing | USD 0.005 | USD 0.005 | `maxResults` (10) | 25 listings: about USD 0.13 |
 
 ## Sold prices, records and permits

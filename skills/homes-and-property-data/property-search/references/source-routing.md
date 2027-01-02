@@ -72,7 +72,7 @@ These belong to the `agent-broker-leads/guide.md` guide; contracts in `agent-bro
 | Australia | `domain-scraper` (agent on each listing) | agent phone and email |
 | New Zealand | `realestate-au-nz-search` (agent on each listing) | agent phone, agency |
 | UAE, Egypt, Bahrain, Qatar, Saudi Arabia | `propertyfinder-brokers-emails` | brokerage email and phone |
-| UAE listing agents | `dubizzle-search-detail-brokers` (listings with `fetchDetails: true`) | agency, phone when shown |
+| UAE listing agents | `dubizzle-search-detail-brokers` (listings with `fetchDetails: true`) | agency, agent email when shown |
 | Spain, Portugal | `idealista-scraper` | agency name and Idealista page only |
 
 ## Neighborhood data (United States; air quality worldwide)

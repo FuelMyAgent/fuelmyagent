@@ -37,7 +37,7 @@ Every listing or sold row, whatever the source, is shown and exported in these c
 | Immowelt | `price`, `priceType` | `livingAreaSqm` | `agencyName` (rarely) |
 | Domain | `price` or `priceDisplay` | none (land: `landSize`, `landUnit`) | `agentName`, `agentPhone`, `agentEmail` |
 | realestate.co.nz | `price` or `priceText` | none (`landSize` is land) | `agentName`, `agentPhone`, `agencyName` |
-| Dubizzle | `price`, `currency` | `areaSqft` | `agencyName`, `sellerName`, `phone` |
+| Dubizzle | `price`, `currency` | `areaSqft` | `agencyName`, `sellerName`, `email` |
 | Zameen | `pricePkr`, `priceDisplay` | `areaSqft` | `agentName` (detail only) |
 | Crexi | `price` or `leaseRateText` | `squareFeet` | `brokerName`, `brokerCompany`, `brokerPhone` |
 
